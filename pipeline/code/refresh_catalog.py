@@ -61,6 +61,7 @@ for k, v in base.items():
 before = Counter(x[1] for v in base.values() for x in v)
 
 seen = {}; total = 0; per_prog = Counter(); byname_hits = Counter()
+unknown = []   # νέα προϊόντα (feed-6, μόνο μέτρηση): άγνωστοι κωδικοί των εμπόρων μας, με τα ελάχιστα πεδία
 for r in rows(FEED):
     total += 1
     m = prog(r); per_prog[m] += 1
@@ -69,6 +70,10 @@ for r in rows(FEED):
     elif m in before:
         alt = byname.get((m, norm(r.get('product_name', ''))))
         if alt and alt not in seen: seen[alt] = r; byname_hits[m] += 1
+        else:
+            unknown.append((m, key[1], r.get('product_name', ''), r.get('category', ''), r.get('size', ''),
+                            r.get('price', ''), r.get('in_stock', ''), bool(r.get('tracking_url')), bool(r.get('image_url')),
+                            r.get('brand_name', ''), (r.get('description') or '')[:600]))
 
 # ενημέρωση
 stats = defaultdict(Counter); changes = []
@@ -105,6 +110,26 @@ for k, items in new.items():
 # Κλειδί = έμπορος|κωδικός του καταλόγου (και όταν ταίριαξε με όνομα). Η συγχώνευση με τις χθεσινές γίνεται στο update_descriptions.py.
 descs = {f'{m}|{i}': clean_feed(r.get('description'))[:6000] for (m, i), r in seen.items()}
 json.dump(descs, open(os.path.join(OUT, 'descriptions_feed.json'), 'w', encoding='utf-8'), ensure_ascii=False, sort_keys=True)
+# Νέα προϊόντα — ΜΟΝΟ ΜΕΤΡΗΣΗ (feed-6, 14/12/2026). Τίποτα δεν μπαίνει στη μακέτα από εδώ.
+# Υποψήφιο = άγνωστος κωδικός εμπόρου μας σε ΚΑΤΗΓΟΡΙΑ του feed όπου έχουμε ήδη τουλάχιστον 1 γνωστό προϊόν.
+import gzip
+known_cats = defaultdict(Counter)
+for (m, i), r in seen.items(): known_cats[m][r.get('category', '')] += 1
+DIM = re.compile(r'(?:Φ|Ø|ø)\s*\d+|\d+(?:[.,]\d+)?\s*[xXχΧ×*]\s*\d+')
+cand = [u for u in unknown if known_cats[u[0]][u[3]] > 0]
+if len(cand) > 40000: cand = [u[:10] + (u[10][:150],) for u in cand]   # όριο μεγέθους αρχείου στο repo
+newstat = defaultdict(Counter)
+for u in unknown: newstat[u[0]]['άγνωστα'] += 1
+for u in cand:
+    s = newstat[u[0]]; s['σε κατηγορίες μας'] += 1
+    full = num(u[5]) and num(u[5]) > 0 and u[7] and u[8] and (u[6] or 'Y').strip().upper() != 'N'
+    if full: s['πλήρη'] += 1
+    if full and (DIM.search(u[2]) or DIM.search(u[4] or '')): s['πλήρη + διαστάσεις τίτλου/size'] += 1
+NEWDIR = os.environ.get('SXEDIO_NEWDIR') or os.path.join(OUT, 'new')
+os.makedirs(NEWDIR, exist_ok=True)
+with gzip.open(os.path.join(NEWDIR, 'candidates.json.gz'), 'wt', encoding='utf-8') as f:
+    json.dump(sorted(cand), f, ensure_ascii=False)
+json.dump({m: dict(c.most_common()) for m, c in known_cats.items()}, open(os.path.join(NEWDIR, 'known_categories.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
 json.dump(final, open(os.path.join(OUT, 'catalog_base.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 after = Counter(x[1] for v in final.values() for x in v)
 
@@ -119,6 +144,11 @@ for m in sorted(before, key=lambda m: -before[m]):
 L += ['', '#### Μεγαλύτερες αλλαγές τιμής', '', '| Έμπορος | Προϊόν | Πριν | Τώρα |', '| --- | --- | --- | --- |']
 for m, nm, a, b in sorted(changes, key=lambda c: -abs(c[3] - (c[2] or 0)))[:15]:
     L.append(f'| {m} | {nm[:60]} | {a:.2f} | {b:.2f} |')
+L += ['', '#### Νέα προϊόντα — μέτρηση (δεν μπαίνουν ακόμα στη μακέτα)', '',
+      'Υποψήφια = άγνωστος κωδικός σε κατηγορία του feed όπου έχουμε ήδη προϊόντα του ίδιου εμπόρου.', '',
+      '| Έμπορος | Άγνωστα | Σε κατηγορίες μας | Πλήρη | Πλήρη + διαστάσεις |', '| --- | --- | --- | --- | --- |']
+for m in sorted(newstat, key=lambda m: -newstat[m]['σε κατηγορίες μας']):
+    s = newstat[m]; L.append(f"| {m} | {s['άγνωστα']:,} | {s['σε κατηγορίες μας']:,} | {s['πλήρη']:,} | {s['πλήρη + διαστάσεις τίτλου/size']:,} |")
 L += ['', '#### Γραμμές feed ανά πρόγραμμα (top 15)', '', '| Πρόγραμμα | Γραμμές |', '| --- | --- |']
 for m, n in per_prog.most_common(15): L.append(f'| {m} | {n:,} |')
 ref = total if not held else int(os.environ.get('FEED_REF') or 0) or None   # αναφορά μόνο από πλήρη ανανέωση

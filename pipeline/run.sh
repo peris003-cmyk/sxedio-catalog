@@ -5,7 +5,7 @@ set -euo pipefail
 FEED="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 WORK="$(mktemp -d)"; cp -r "$ROOT/pipeline/." "$WORK/"
-python3 "$WORK/code/refresh_catalog.py" "$FEED" "$WORK/code/catalog_base.json" "$WORK/out"
+SXEDIO_NEWDIR="$ROOT/pipeline/new" python3 "$WORK/code/refresh_catalog.py" "$FEED" "$WORK/code/catalog_base.json" "$WORK/out"
 cp "$WORK/out/catalog_base.json" "$WORK/code/catalog_base.json"
 python3 "$WORK/update_descriptions.py" merge "$WORK"                 # φρέσκες περιγραφές πριν τους κανόνες
 ( cd "$WORK/docs" && python3 build_typoi.py "$WORK" >/dev/null && python3 set_seats_extract.py | tail -1 )
