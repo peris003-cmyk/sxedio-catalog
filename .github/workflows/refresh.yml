@@ -14,7 +14,7 @@ concurrency: refresh
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +23,7 @@ jobs:
         env: { FEED_URL: '${{ secrets.LINKWISE_FEED_URL }}' }
         run: |
           test -n "$FEED_URL" || { echo "Λείπει το secret LINKWISE_FEED_URL"; exit 1; }
-          curl -fsSL --retry 3 --retry-delay 30 -o "$RUNNER_TEMP/feed.csv" "$FEED_URL"
+          pipeline/fetch_feed.sh "$RUNNER_TEMP/feed.csv"
           ls -la "$RUNNER_TEMP/feed.csv"
       - name: Κανόνες, έλεγχοι, δημοσίευση
         env: { SXEDIO_GATE: "${{ inputs.accept_all && '0' || '0.80' }}" }

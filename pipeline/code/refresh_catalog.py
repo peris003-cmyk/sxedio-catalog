@@ -121,7 +121,8 @@ for m, nm, a, b in sorted(changes, key=lambda c: -abs(c[3] - (c[2] or 0)))[:15]:
     L.append(f'| {m} | {nm[:60]} | {a:.2f} | {b:.2f} |')
 L += ['', '#### Γραμμές feed ανά πρόγραμμα (top 15)', '', '| Πρόγραμμα | Γραμμές |', '| --- | --- |']
 for m, n in per_prog.most_common(15): L.append(f'| {m} | {n:,} |')
-json.dump({'updated': time.strftime('%Y-%m-%dT%H:%M:%S%z'), 'feed_rows': total, 'products_base': sum(after.values()),
+ref = total if not held else int(os.environ.get('FEED_REF') or 0) or None   # αναφορά μόνο από πλήρη ανανέωση
+json.dump({'updated': time.strftime('%Y-%m-%dT%H:%M:%S%z'), 'feed_rows': total, 'feed_rows_ref': ref, 'products_base': sum(after.values()),
            'held': sorted(held), 'by_name': dict(byname_hits)}, open(os.path.join(OUT, 'meta.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 open(os.path.join(OUT, 'report.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 print('\n'.join(L[:20 + len(before)]))
