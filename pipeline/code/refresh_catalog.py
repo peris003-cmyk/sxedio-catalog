@@ -1,0 +1,120 @@
+# sxedio · ανανέωση καταλόγου από το Linkwise feed (βήμα 1: γνωστά προϊόντα)
+# Χρήση: python3 refresh_catalog.py <feed.json|feed.csv> [catalog_base.json] [έξοδος_φάκελος]
+# Τι κάνει: για κάθε προϊόν που ΗΔΗ είναι στον κατάλογο (έμπορος + product_id) παίρνει από το feed
+# τιμή, link, φωτογραφία, διαθεσιμότητα. Ό,τι λείπει από το feed ή είναι εκτός αποθέματος φεύγει.
+# Ασφάλεια: αν ένας έμπορος χάσει πάνω από το 20% των προϊόντων του, κρατάμε τα χθεσινά του
+# (πιθανό σπασμένο feed) και το γράφουμε στην αναφορά. Τα άγνωστα (νέα) προϊόντα μετριούνται μόνο.
+import json, csv, sys, os, re, html, time
+from collections import Counter, defaultdict
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FEED = sys.argv[1]
+BASE = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, '..', 'catalog_base.json')
+OUT = sys.argv[3] if len(sys.argv) > 3 else os.path.join(HERE, 'out')
+GATE = float(os.environ.get('SXEDIO_GATE', '0.80'))  # 0 = αποδοχή όλων (μόνο στην πρώτη εκκίνηση)
+os.makedirs(OUT, exist_ok=True)
+
+def num(s):
+    if s in (None, ''): return None
+    s = str(s).strip().replace('.', '').replace(',', '.') if ',' in str(s) else str(s).strip()
+    try: return float(s)
+    except ValueError: return None
+
+def rows(path):
+    """Ροή γραμμών feed χωρίς να φορτωθεί όλο στη μνήμη (JSON πίνακας με εσοχές, ή CSV)."""
+    if path.endswith('.csv'):
+        with open(path, encoding='utf-8-sig', newline='') as f:
+            first = f.readline(); f.seek(0)
+            for r in csv.DictReader(f, delimiter=';' if first.count(';') > first.count(',') else ','):
+                yield r
+        return
+    # JSON πίνακας με εσοχή 4: κάθε αντικείμενο ανοίγει με «    {» και κλείνει με «    }».
+    # Όχι μέτρηση αγκίστρων: οι περιγραφές περιέχουν { } μέσα σε κείμενο.
+    buf = None
+    with open(path, encoding='utf-8') as f:
+        for line in f:
+            if buf is None:
+                if line.rstrip() == '    {': buf = [line]
+                continue
+            buf.append(line)
+            if line.startswith('    }') and not line.startswith('     '):
+                try: yield json.loads(''.join(buf).rstrip().rstrip(','))
+                except json.JSONDecodeError: pass
+                buf = None
+
+def prog(r):
+    p = r.get('program')
+    if isinstance(p, dict): return p.get('name', '')
+    return r.get('program_name', '') or ''
+
+t0 = time.time()
+base = json.load(open(BASE, encoding='utf-8'))
+def norm(s): return re.sub(r'\W+', ' ', html.unescape(s or '').lower()).strip()
+ours = {}   # (έμπορος, id) → λίστα αναφορών [κλειδί, θέση]
+byname = {} # (έμπορος, όνομα) → (έμπορος, id): εφεδρικό ταίριασμα όταν ο έμπορος αλλάζει κωδικούς
+for k, v in base.items():
+    for i, x in enumerate(v):
+        ours.setdefault((x[1], str(x[0])), []).append((k, i)); byname[(x[1], norm(x[2]))] = (x[1], str(x[0]))
+before = Counter(x[1] for v in base.values() for x in v)
+
+seen = {}; total = 0; per_prog = Counter(); byname_hits = Counter()
+for r in rows(FEED):
+    total += 1
+    m = prog(r); per_prog[m] += 1
+    key = (m, str(r.get('product_id', '')))
+    if key in ours: seen[key] = r
+    elif m in before:
+        alt = byname.get((m, norm(r.get('product_name', ''))))
+        if alt and alt not in seen: seen[alt] = r; byname_hits[m] += 1
+
+# ενημέρωση
+stats = defaultdict(Counter); changes = []
+new = {}
+for k, v in base.items():
+    keep = []
+    for x in v:
+        key = (x[1], str(x[0])); r = seen.get(key); s = stats[x[1]]
+        if r is None: s['λείπει'] += 1; keep.append(('missing', x)); continue
+        instock = (r.get('in_stock') or 'Y').strip().upper() != 'N'
+        p = num(r.get('price'))
+        if not instock: s['εκτός αποθέματος'] += 1; keep.append(('oos', x)); continue
+        if p is None or p <= 0 or not r.get('tracking_url') or not r.get('image_url'):
+            s['ελλιπές'] += 1; keep.append(('incomplete', x)); continue
+        y = list(x)
+        if abs((y[7] or 0) - p) >= 0.01: s['αλλαγή τιμής'] += 1; changes.append((x[1], x[2], y[7], p))
+        y[7] = p; y[8] = r['tracking_url']; y[9] = r['image_url']
+        s['ενημερώθηκε'] += 1; keep.append(('ok', y))
+    new[k] = keep
+
+# πύλη ασφαλείας ανά έμπορο
+held = set()
+for m, n in before.items():
+    ok = stats[m]['ενημερώθηκε'] + stats[m]['εκτός αποθέματος'] + stats[m]['ελλιπές']
+    if n and ok / n < GATE: held.add(m)
+final = {}
+for k, items in new.items():
+    old = base[k]
+    out = [old[i] for i, (st, x) in enumerate(items) if old[i][1] in held]       # σε αναμονή: όπως χθες
+    out += [x for st, x in items if st == 'ok' and x[1] not in held]             # οι υπόλοιποι: μόνο τα ενημερωμένα
+    if out: final[k] = sorted(out, key=lambda p: p[7])
+
+json.dump(final, open(os.path.join(OUT, 'catalog_base.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+after = Counter(x[1] for v in final.values() for x in v)
+
+L = [f'# Αναφορά ανανέωσης καταλόγου · {time.strftime("%Y-%m-%d %H:%M")}', '',
+     f'Feed: `{os.path.basename(FEED)}` · {total:,} γραμμές · {time.time()-t0:.0f}″', '',
+     f'Κατάλογος: **{sum(before.values()):,} → {sum(after.values()):,}** προϊόντα', '',
+     '| Έμπορος | Πριν | Ενημερώθηκαν | Αλλαγή τιμής | Λείπουν | Εκτός αποθέματος | Ελλιπή | Μετά | Πύλη |',
+     '| --- | --- | --- | --- | --- | --- | --- | --- | --- |']
+for m in sorted(before, key=lambda m: -before[m]):
+    s = stats[m]
+    L.append(f'| {m} | {before[m]} | {s["ενημερώθηκε"]} | {s["αλλαγή τιμής"]} | {s["λείπει"]} | {s["εκτός αποθέματος"]} | {s["ελλιπές"]} | {after[m]} | {"⚠ κρατήθηκαν τα χθεσινά" if m in held else "✓"} |')
+L += ['', '#### Μεγαλύτερες αλλαγές τιμής', '', '| Έμπορος | Προϊόν | Πριν | Τώρα |', '| --- | --- | --- | --- |']
+for m, nm, a, b in sorted(changes, key=lambda c: -abs(c[3] - (c[2] or 0)))[:15]:
+    L.append(f'| {m} | {nm[:60]} | {a:.2f} | {b:.2f} |')
+L += ['', '#### Γραμμές feed ανά πρόγραμμα (top 15)', '', '| Πρόγραμμα | Γραμμές |', '| --- | --- |']
+for m, n in per_prog.most_common(15): L.append(f'| {m} | {n:,} |')
+json.dump({'updated': time.strftime('%Y-%m-%dT%H:%M:%S%z'), 'feed_rows': total, 'products_base': sum(after.values()),
+           'held': sorted(held), 'by_name': dict(byname_hits)}, open(os.path.join(OUT, 'meta.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+open(os.path.join(OUT, 'report.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+print('\n'.join(L[:20 + len(before)]))

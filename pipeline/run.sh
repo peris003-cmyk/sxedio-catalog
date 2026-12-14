@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Ανανέωση καταλόγου sxedio: feed → γνωστά προϊόντα → τύποι → σετ → κατάλογος → έλεγχοι → δημοσίευση.
+# Χρήση: pipeline/run.sh <feed αρχείο>   (από τη ρίζα του repo)
+set -euo pipefail
+FEED="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+WORK="$(mktemp -d)"; cp -r "$ROOT/pipeline/." "$WORK/"
+python3 "$WORK/code/refresh_catalog.py" "$FEED" "$WORK/code/catalog_base.json" "$WORK/out"
+cp "$WORK/out/catalog_base.json" "$WORK/code/catalog_base.json"
+( cd "$WORK/docs" && python3 build_typoi.py "$WORK" >/dev/null && python3 set_seats_extract.py | tail -1 )
+( cd "$WORK/code" && python3 buildCatalog.py catalog_base.json | tail -3 )
+python3 "$WORK/check_publish.py" "$WORK/code" "$ROOT"          # αποτυχία → σταματά εδώ, τίποτα δε δημοσιεύεται
+cp "$WORK/code/"{catalog.json,sizes.json,ranges.json} "$ROOT/"
+cp "$WORK/out/meta.json" "$ROOT/meta.json"
+cat "$WORK/out/report.md" "$WORK/code/checks.md" > "$ROOT/report.md"
+cp "$WORK/code/catalog_base.json" "$ROOT/pipeline/code/catalog_base.json"   # η «χθεσινή» βάση για την επόμενη φορά
+echo "ΔΗΜΟΣΙΕΥΤΗΚΕ"
