@@ -5,6 +5,8 @@
 # Ασφάλεια: αν ένας έμπορος χάσει πάνω από το 20% των προϊόντων του, κρατάμε τα χθεσινά του
 # (πιθανό σπασμένο feed) και το γράφουμε στην αναφορά. Τα άγνωστα (νέα) προϊόντα μετριούνται μόνο.
 import json, csv, sys, os, re, html, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from desc_clean import clean_feed
 from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -99,6 +101,10 @@ for k, items in new.items():
     out += [x for st, x in items if st == 'ok' and x[1] not in held]             # οι υπόλοιποι: μόνο τα ενημερωμένα
     if out: final[k] = sorted(out, key=lambda p: p[7])
 
+# Περιγραφές εμπόρου (v29.11): φρέσκες από το ίδιο feed για κάθε γνωστό προϊόν που βρέθηκε.
+# Κλειδί = έμπορος|κωδικός του καταλόγου (και όταν ταίριαξε με όνομα). Η συγχώνευση με τις χθεσινές γίνεται στο update_descriptions.py.
+descs = {f'{m}|{i}': clean_feed(r.get('description'))[:6000] for (m, i), r in seen.items()}
+json.dump(descs, open(os.path.join(OUT, 'descriptions_feed.json'), 'w', encoding='utf-8'), ensure_ascii=False, sort_keys=True)
 json.dump(final, open(os.path.join(OUT, 'catalog_base.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 after = Counter(x[1] for v in final.values() for x in v)
 
