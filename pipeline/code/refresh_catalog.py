@@ -23,6 +23,7 @@ def num(s):
 def rows(path):
     """Ροή γραμμών feed χωρίς να φορτωθεί όλο στη μνήμη (JSON πίνακας με εσοχές, ή CSV)."""
     if path.endswith('.csv'):
+        csv.field_size_limit(1 << 30)  # μερικές περιγραφές ξεπερνούν το όριο των 128 KB
         with open(path, encoding='utf-8-sig', newline='') as f:
             first = f.readline(); f.seek(0)
             for r in csv.DictReader(f, delimiter=';' if first.count(';') > first.count(',') else ','):
