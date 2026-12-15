@@ -102,7 +102,9 @@ for k in list(out):
     for x in out[k]:
         if x[13] in ('Σετ τραπεζαρίας', 'Σετ για 2 με τραπεζάκι', 'Σετ καθιστικού'):
             e = SS.get(f"{x[1]}|{x[0]}")
-            if x[13] != 'Σετ τραπεζαρίας' or not e or not e.get('seat'): sets_out += 1; continue
+            if x[13] != 'Σετ τραπεζαρίας': sets_out += 1; continue
+            # founder 15/12: σετ τραπεζαρίας ΚΑΙ χωρίς γνωστά καθίσματα → τραπέζι + τυπικές καρέκλες (60 cm/άτομο, ζώνη 75) — αντικαθιστά το Log 363
+            if not e or not e.get('seat'): sets_in += 1; keep.append(x); continue
             if e.get('cat_table_ok') is False and e.get('table'):
                 x[4], x[5] = max(e['table']['w'], e['table']['d']), min(e['table']['w'], e['table']['d'])
             while len(x) < 16: x.append('')

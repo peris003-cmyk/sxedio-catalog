@@ -81,7 +81,7 @@ for r in rows(FEED):
         else:
             unknown.append((m, key[1], r.get('product_name', ''), r.get('category', ''), r.get('size', ''),
                             r.get('price', ''), r.get('in_stock', ''), bool(r.get('tracking_url')), bool(r.get('image_url')),
-                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or '', facts(r.get('description'))))   # [12] στοιχεία περιγραφής   # [11] φωτό: για τις σελίδες ελέγχου
+                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or '', facts(r.get('description')), r.get('tracking_url', '') or ''))   # [12] στοιχεία περιγραφής · [13] link   # [11] φωτό: για τις σελίδες ελέγχου
 
 # ενημέρωση
 stats = defaultdict(Counter); changes = []
@@ -125,6 +125,21 @@ known_cats = defaultdict(Counter)
 for (m, i), r in seen.items(): known_cats[m][r.get('category', '')] += 1
 DIM = re.compile(r'(?:Φ|Ø|ø)\s*\d+|\d+(?:[.,]\d+)?\s*[xXχΧ×*]\s*\d+')
 cand = [u for u in unknown if known_cats[u[0]][u[3]] > 0]
+# --- Νέα προϊόντα ΣΤΗ ΜΑΚΕΤΑ (feed-11, founder 15/12): βέβαια → μπαίνουν· αβέβαια → λίστα για τον founder ---
+# Ενεργό μόνο με SXEDIO_NEW=1 (στο workflow). Κανόνες: new_products.py · δοκιμή: tests/test98.py (99,6%).
+from new_products import classify
+NEW_ON = os.environ.get('SXEDIO_NEW') == '1'
+added = defaultdict(int); pending = []; have = {(x[1], str(x[0])) for v in final.values() for x in v}
+for u in cand:
+    if u[0] in held or (u[0], u[1]) in have: continue
+    st, key, shape, w, d, h, why = classify(u[2], u[4], u[3], (u[12] if len(u) > 12 else '') + ' ' + u[10])
+    p = num(u[5]); url = u[13] if len(u) > 13 else ''; img = u[11] if len(u) > 11 else ''
+    complete = p and p > 0 and url and img and (u[6] or 'Y').strip().upper() != 'N'
+    if st == 'αβέβαιο' and complete: pending.append([u[0], u[1], u[2], why, img, p])
+    if st != 'βέβαιο' or not complete or not NEW_ON: continue
+    final.setdefault(key, []).append([u[1], u[0], html.unescape(u[2]), shape, float(w), float(d), float(h), p, url, img, u[9] or '', 0, 0.0])
+    have.add((u[0], u[1])); added[key] += 1
+for k in final: final[k].sort(key=lambda q: q[7])
 if len(cand) > 40000: cand = [u[:10] + (u[10][:150],) + u[11:] for u in cand]   # όριο μεγέθους αρχείου στο repo
 newstat = defaultdict(Counter)
 for u in unknown: newstat[u[0]]['άγνωστα'] += 1
@@ -137,6 +152,7 @@ NEWDIR = os.environ.get('SXEDIO_NEWDIR') or os.path.join(OUT, 'new')
 os.makedirs(NEWDIR, exist_ok=True)
 with gzip.open(os.path.join(NEWDIR, 'candidates.json.gz'), 'wt', encoding='utf-8') as f:
     json.dump(sorted(cand), f, ensure_ascii=False)
+json.dump(sorted(pending, key=lambda x: (x[0], x[3], x[2])), open(os.path.join(NEWDIR, 'uncertain.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 json.dump({m: dict(c.most_common()) for m, c in known_cats.items()}, open(os.path.join(NEWDIR, 'known_categories.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
 json.dump(final, open(os.path.join(OUT, 'catalog_base.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 after = Counter(x[1] for v in final.values() for x in v)
@@ -157,6 +173,8 @@ L += ['', '#### Νέα προϊόντα — μέτρηση (δεν μπαίνο�
       '| Έμπορος | Άγνωστα | Σε κατηγορίες μας | Πλήρη | Πλήρη + διαστάσεις |', '| --- | --- | --- | --- | --- |']
 for m in sorted(newstat, key=lambda m: -newstat[m]['σε κατηγορίες μας']):
     s = newstat[m]; L.append(f"| {m} | {s['άγνωστα']:,} | {s['σε κατηγορίες μας']:,} | {s['πλήρη']:,} | {s['πλήρη + διαστάσεις τίτλου/size']:,} |")
+L += ['', f'**Νέα στη βάση σε αυτή την ανανέωση: {sum(added.values()):,}**' + ('' if NEW_ON else ' (ανενεργό — SXEDIO_NEW≠1)') + f' · αβέβαια σε αναμονή απόφασης: {len(pending):,} (`pipeline/new/uncertain.json`)', '']
+for k, n in sorted(added.items(), key=lambda kv: -kv[1]): L.append(f'- {k}: +{n}')
 L += ['', '#### Γραμμές feed ανά πρόγραμμα (top 15)', '', '| Πρόγραμμα | Γραμμές |', '| --- | --- |']
 for m, n in per_prog.most_common(15): L.append(f'| {m} | {n:,} |')
 ref = total if not held else int(os.environ.get('FEED_REF') or 0) or None   # αναφορά μόνο από πλήρη ανανέωση

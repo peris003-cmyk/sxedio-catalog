@@ -31,8 +31,16 @@ TYPES = [  # (όνομα, regex τίτλου)
     ('storage', r'μπαουλ|κουτι αποθηκ|κιβωτ\w* αποθηκ|ντουλαπ|ραφιερ'),
 ]
 NOTOURS = re.compile(r'μαξιλαρ|καλυμμ|καλυμα|ομπρελ|τεντ|περγκολ|κιοσκ|γλαστρ|ζαρντιν|φωτιστ|λαμπ|χαλι|ψησταρ|σπιρτ|ανταλλακτ|βαση ομπρελ|θερμαστ|πισιν|σκιαστ|δοχει|φυτ')
-def classify(name, size='', category=''):
-    t, c = norm(name), norm(category)
+LOUNGE_SET = re.compile(r'καναπ|σαλονι|καθιστικ|ξαπλ|σεζλ|γωνιακ|lounge|sofa|διθεσι|τριθεσι|τραπεζακι|υποποδι|παγκ')
+def set_table(t, size, info):
+    """Σετ τραπεζαρίας (founder 15/12): το τραπέζι από τίτλο, αλλιώς από `size` μόνο αν μοιάζει τραπέζι. None = αβέβαιο."""
+    tb = [x for x in dims(t) if x[2] and 68 <= x[2] <= 78 and x[0] >= 55]
+    if tb: return max(tb, key=lambda x: x[0] * x[1])
+    if [x for x in dims(t) if x[2] and x[2] < 60]: return 'low'
+    sz = [x for x in dims(norm(size)) if x[2] and 68 <= x[2] <= 78 and (x[0] >= 75 or (abs(x[0] - x[1]) <= 2 and x[0] >= 55))]
+    return sz[0] if sz else None
+def classify(name, size='', category='', info=''):
+    t, c, info = norm(name), norm(category), norm(info)
     if not (OUT.search(c) or OUT.search(t)): return ('εκτός', None, None, None, None, None, 'όχι εξωτερικός χώρος')
     if INDOOR.search(t) and not OUT.search(t): return ('εκτός', None, None, None, None, None, 'εσωτερικού')
     if NOTOURS.search(t) and not re.search(r'τραπεζ|καρεκλ|πολυθρον|καναπ|ξαπλωστρ|παγκ|μπαουλ', t):
@@ -40,13 +48,28 @@ def classify(name, size='', category=''):
     if re.search(r'κρεμαστ\w*\s+(?:φωλι|πολυθρον|καρεκλ|αιωρ)', t): t = t + ' πολυθρονα κρεμαστη'; t = re.sub(r'διθεσι\w*|καναπ\w*', '', t)
     if re.search(r'sectional|μεσαιοσ καναπ|γωνιακοσ καναπ\w* (?:κηπου )?(?:με|απο)|τμημα καναπ|module', t + ' ' + c):
         return ('εκτός', None, None, None, None, None, 'κομμάτι modular καναπέ')
-    # πακέτο καρεκλών/πολυθρονών («Καρέκλες Bistro 2 τεμ.») χωρίς τραπέζι = καθίσματα, όχι σετ (founder 15/12)
-    if re.search(r'(?:καρεκλ|πολυθρον)\w*', t) and not re.search(r'τραπεζ|bistro\s*σετ|\bσετ\b', t) and re.search(r'\d\s*(?:τεμ|τμχ)', t):
-        t = re.sub(r'\d\s*(?:τεμ\w*|τμχ)\.?', ' ', t)
+    # πακέτο καρεκλών/πολυθρονών: ο τίτλος ΞΕΚΙΝΑ με Καρέκλες/Πολυθρόνες και δεν λέει σετ/με τραπέζι/bistro = καθίσματα (founder 15/12)
+    if re.search(r'^(?:vidaxl\s+)?(?:\w+\s+){0,2}(?:καρεκλ|πολυθρον)', t) and not re.search(r'\bσετ\b|με\s+τραπεζι|bistro|μπιστρο', t) and re.search(r'\d\s*(?:τεμ|τμχ)', t):
+        t = re.sub(r'\d\s*(?:τεμ\w*|τμχ)\.?', ' ', t); t = re.sub(r'τραπεζαρι\w*', 'φαγητου', t)
     hits = [n for n, rx in TYPES if re.search(rx, t)]
     if not hits: return ('δεν ταιριάζει', None, None, None, None, None, 'κανένας τύπος')
     is_set = hits[0] == 'set'
     core = [h for h in hits if h != 'set']
+    if is_set:   # κανόνες σετ (founder 15/12): μόνο τραπεζαρίες, με τυπικές καρέκλες όπου δεν ξέρουμε τα καθίσματα
+        if re.search(r'μπυρ', t): return ('εκτός', None, None, None, None, None, 'σετ μπύρας')
+        if LOUNGE_SET.search(t) or 'sofa' in c or re.search(r'καναπ|γωνιακ|τραπεζακι|σεζλ|ξαπλ|υποποδι|παγκ|σαλον', info):
+            return ('εκτός', None, None, None, None, None, 'σετ καθιστικού (αργότερα)')
+        if not re.search(r'τραπεζ|bistro|μπιστρο|dining', t + ' ' + c): return ('αβέβαιο', None, None, None, None, None, 'σετ: δεν φαίνεται τραπέζι')
+        if info and not re.search(r'καρεκλ|πολυθρον', t + ' ' + info): return ('αβέβαιο', None, None, None, None, None, 'σετ: η περιγραφή δεν αναφέρει καρέκλες')
+        tb = set_table(t, size, info)
+        if tb == 'low': return ('εκτός', None, None, None, None, None, 'σετ καθιστικού (χαμηλό τραπέζι)')
+        if not tb: return ('αβέβαιο', None, None, None, None, None, 'σετ: χωρίς διάσταση τραπεζιού')
+        w, d, h, rnd = tb
+        if w <= 70: key = 'trapezi-fagitoy-2-theseon-bistro'
+        elif w <= 132: key = 'trapezi-fagitoy-4-theseon'
+        elif w <= 171: key = 'trapezi-fagitoy-6-theseon'
+        else: key = 'trapezi-fagitoy-8-theseon'
+        return ('βέβαιο', key, 'set', w, d, h, 'σετ τραπεζαρίας')
     if not is_set and len(set(core) - {'storage'} if 'bench' in core else set(core)) > 1:
         return ('αβέβαιο', None, None, None, None, None, 'δύο τύποι: ' + '+'.join(core[:2]))
     ds = dims(t)
