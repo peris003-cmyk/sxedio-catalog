@@ -7,6 +7,14 @@
 import json, csv, sys, os, re, html, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from desc_clean import clean_feed
+KW = re.compile(r'τραπεζ[αά]κι|τραπ[εέ]ζι|καναπ[εέ]|γωνιακ|πολυθρ[οό]ν|καρ[εέ]κλ|σκαμπ[οό]|πάγκ|παγκ[αά]κι|ξαπλ[ωώ]στρ|σεζλ[οό]ν|υποπ[οό]δι|πουφ|μαξιλ[αά]ρ', re.I)
+DIMS = re.compile(r'\d\s*[xXχΧ×]\s*\d')
+def facts(d):
+    """Σύντομα στοιχεία περιγραφής για τα σετ (15/12): ποια κομμάτια αναφέρει + οι προτάσεις με διαστάσεις (≤700 χαρ.)."""
+    t = clean_feed(d)
+    kws = sorted({m.group(0).lower() for m in KW.finditer(t)})
+    dims = [x.strip() for x in re.split(r'(?<=[.!;])\s+|\n|\s+-\s+', t) if DIMS.search(x)]
+    return ('κομμάτια: ' + ', '.join(kws) + ' | ' + ' | '.join(dims))[:700]
 from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -73,7 +81,7 @@ for r in rows(FEED):
         else:
             unknown.append((m, key[1], r.get('product_name', ''), r.get('category', ''), r.get('size', ''),
                             r.get('price', ''), r.get('in_stock', ''), bool(r.get('tracking_url')), bool(r.get('image_url')),
-                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or ''))   # [11] φωτό: για τις σελίδες ελέγχου
+                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or '', facts(r.get('description'))))   # [12] στοιχεία περιγραφής   # [11] φωτό: για τις σελίδες ελέγχου
 
 # ενημέρωση
 stats = defaultdict(Counter); changes = []
