@@ -1,0 +1,87 @@
+# Νέα προϊόντα: φίλτρο 2 (εξωτερικός χώρος) + 4 (διαστάσεις) + 5 (κουτί) — από τίτλο, size, κατηγορία feed.
+# Επιστρέφει (status, key, shape, w, d, h, reason). status: 'βέβαιο' | 'αβέβαιο' | 'δεν ταιριάζει' | 'εκτός'
+import re, html, unicodedata
+def norm(s):
+    s = unicodedata.normalize('NFD', html.unescape(s or '').lower())
+    return ''.join(c for c in s if not unicodedata.combining(c)).replace('ς', 'σ')
+OUT = re.compile(r'κηπ|εξωτερικ|outdoor|garden|βεραντ|μπαλκον|patio|terrace|παραλι')
+INDOOR = re.compile(r'σαλονιου|κρεβατοκαμαρ|κουζιν|γραφει|μπανιου|παιδικ|βελουδ|chenille|μπουκλε')
+NUMRX = r'(\d{1,3}(?:[.,]\d{1,2})?)'
+TRI = re.compile(r'(?:(φ|ø|ο)\s*)?' + NUMRX + r'\s*(?:cm|εκ\.?)?\s*[xχ×*]\s*' + NUMRX + r'(?:\s*(?:cm|εκ\.?)?\s*[xχ×*]\s*' + NUMRX + r')?')
+DIAM = re.compile(r'(?:φ|ø|διαμ\w*)\s*' + NUMRX + r'(?:\s*(?:cm|εκ\.?)?\s*[xχ×*]\s*' + NUMRX + r')?')
+f = lambda s: float(s.replace(',', '.'))
+def dims(t):
+    """Τριάδες από κανονικοποιημένο κείμενο → λίστα (w, d, h, round)."""
+    t = re.sub(r'(\d)\s*χ\s*(\d)', r'\1x\2', t)
+    out = []
+    for m in DIAM.finditer(t):
+        d = f(m.group(1)); h = f(m.group(2)) if m.group(2) else None
+        out.append((d, d, h, True))
+    if out: return out
+    for m in TRI.finditer(t):
+        a, b = f(m.group(2)), f(m.group(3)); c = f(m.group(4)) if m.group(4) else None
+        if c is None: continue
+        out.append((max(a, b), min(a, b), c, False))
+    return out
+TYPES = [  # (όνομα, regex τίτλου)
+    ('set', r'\bσετ\b|\bset\b|σαλονι κηπου|\d\s*(?:τεμ|τμχ|tmx)|\bμε\s+\d\s*(?:πολυθρον|καρεκλ)|καρεκλ\w*\s+(?:κηπου\s+)?με\s+τραπεζι'),
+    ('table', r'τραπεζ'), ('console', r'κονσολ'), ('chair', r'καρεκλ'), ('armchair', r'πολυθρον'),
+    ('stool', r'σκαμπ'), ('pouf', r'πουφ'), ('lounger', r'ξαπλωστρ|σεζλον?γκ|ανακλιντρ'),
+    ('sofa', r'καναπ|διθεσι|τριθεσι'), ('bench', r'παγκακ|παγκοσ|\bπαγκ'), ('swing', r'κουνι'),
+    ('storage', r'μπαουλ|κουτι αποθηκ|κιβωτ\w* αποθηκ|ντουλαπ|ραφιερ'),
+]
+NOTOURS = re.compile(r'μαξιλαρ|καλυμμ|καλυμα|ομπρελ|τεντ|περγκολ|κιοσκ|γλαστρ|ζαρντιν|φωτιστ|λαμπ|χαλι|ψησταρ|σπιρτ|ανταλλακτ|βαση ομπρελ|θερμαστ|πισιν|σκιαστ|δοχει|φυτ')
+def classify(name, size='', category=''):
+    t, c = norm(name), norm(category)
+    if not (OUT.search(c) or OUT.search(t)): return ('εκτός', None, None, None, None, None, 'όχι εξωτερικός χώρος')
+    if INDOOR.search(t) and not OUT.search(t): return ('εκτός', None, None, None, None, None, 'εσωτερικού')
+    if NOTOURS.search(t) and not re.search(r'τραπεζ|καρεκλ|πολυθρον|καναπ|ξαπλωστρ|παγκ|μπαουλ', t):
+        return ('δεν ταιριάζει', None, None, None, None, None, 'αξεσουάρ/σκίαση/φυτά')
+    if re.search(r'κρεμαστ\w*\s+(?:φωλι|πολυθρον|καρεκλ|αιωρ)', t): t = t + ' πολυθρονα κρεμαστη'; t = re.sub(r'διθεσι\w*|καναπ\w*', '', t)
+    if re.search(r'sectional|μεσαιοσ καναπ|γωνιακοσ καναπ\w* (?:κηπου )?(?:με|απο)|τμημα καναπ|module', t + ' ' + c):
+        return ('εκτός', None, None, None, None, None, 'κομμάτι modular καναπέ')
+    # πακέτο καρεκλών/πολυθρονών («Καρέκλες Bistro 2 τεμ.») χωρίς τραπέζι = καθίσματα, όχι σετ (founder 15/12)
+    if re.search(r'(?:καρεκλ|πολυθρον)\w*', t) and not re.search(r'τραπεζ|bistro\s*σετ|\bσετ\b', t) and re.search(r'\d\s*(?:τεμ|τμχ)', t):
+        t = re.sub(r'\d\s*(?:τεμ\w*|τμχ)\.?', ' ', t)
+    hits = [n for n, rx in TYPES if re.search(rx, t)]
+    if not hits: return ('δεν ταιριάζει', None, None, None, None, None, 'κανένας τύπος')
+    is_set = hits[0] == 'set'
+    core = [h for h in hits if h != 'set']
+    if not is_set and len(set(core) - {'storage'} if 'bench' in core else set(core)) > 1:
+        return ('αβέβαιο', None, None, None, None, None, 'δύο τύποι: ' + '+'.join(core[:2]))
+    ds = dims(t)
+    if not ds and not is_set: ds = dims(norm(size))   # μονό κομμάτι: το `size` συμφωνεί με τον τίτλο στο 97,8% (VidaXL, 15/12)
+    if not ds:   # στα σετ το `size` είναι ΕΝΑ κομμάτι (π.χ. η καρέκλα) — όχι το τραπέζι
+        if is_set: return ('εκτός', None, None, None, None, None, 'σετ χωρίς διαστάσεις τραπεζιού/καθισμάτων (κανόνας 13/12)')
+        return ('αβέβαιο', None, None, None, None, None, 'χωρίς διαστάσεις')
+    typ = core[0] if core else 'table'
+    shape = 'set' if is_set else ('folding' if re.search(r'πτυσσ', t) else ('round' if ds[0][3] or re.search(r'στρογγυλ', t) else 'rect'))
+    w, d, h, rnd = ds[0]
+    if is_set:
+        tab = [x for x in ds if x[2] and 70 <= x[2] <= 78] or [x for x in ds if x[2] and 36 <= x[2] <= 52]
+        if not tab: return ('εκτός', None, None, None, None, None, 'σετ χωρίς διαστάσεις τραπεζιού/καθισμάτων (κανόνας 13/12)')
+        w, d, h, rnd = max(tab, key=lambda x: x[0] * x[1]); typ = 'table'   # το τραπέζι = η μεγαλύτερη επιφάνεια σε ύψος τραπεζιού
+    if h is None: return ('αβέβαιο', None, None, None, None, None, 'χωρίς ύψος')
+    if h < 25 or w > 400: return ('αβέβαιο', None, None, None, None, None, 'ύποπτη διάσταση (διπλωμένο/μέτρα)')
+    key = None
+    if typ == 'table':
+        if re.search(r'επεκτειν', t): key = 'trapezi-fagitoy-epekteinomeno'
+        elif h >= 90: key = 'trapezi-mpar-psilo'
+        elif h > 55 and d <= 45 and w >= 80 and not re.search(r'κρεμαστ', t): key = 'konsola'   # στενό: κονσόλα ή ντουλάπι (κρίνει το build_typoi)
+        elif h <= 55: key = 'voithitiko-trapezaki-plaino' if w <= 50 else 'trapezaki-salonioy'
+        elif w <= 70: key = 'trapezi-fagitoy-2-theseon-bistro'
+        elif w <= 132: key = 'trapezi-fagitoy-4-theseon'
+        elif w <= 171: key = 'trapezi-fagitoy-6-theseon'
+        else: key = 'trapezi-fagitoy-8-theseon'
+    elif typ == 'console': key = 'konsola'
+    elif typ == 'chair': key = 'polythrona-skinotheti' if re.search(r'σκηνοθ', t) else 'karekla-fagitoy'
+    elif typ == 'armchair':
+        key = 'kremasti-polythrona-me-vasi' if re.search(r'κρεμαστ', t) else ('polythrona-skinotheti' if re.search(r'σκηνοθ', t) else 'polythrona-chalarosis')
+    elif typ == 'stool': key = 'skampo-mpar' if (h >= 70 or re.search(r'μπαρ|bar', t)) else 'skampo'
+    elif typ == 'pouf': key = 'poyf'
+    elif typ == 'lounger': key = 'xaplostra-lounge-seiras'
+    elif typ == 'sofa': key = ('module-gonias-kanapes' if w < 120 else 'goniaki-synthesi') if re.search(r'γωνιακ', t) else ('trithesios-kanapes' if re.search(r'τριθεσ|3θεσ|3 θεσ', t) else 'dithesios-kanapes')
+    elif typ in ('bench', 'swing'):
+        key = 'pagkaki-ptyssomeno' if re.search(r'πτυσσ', t) else ('pagkos-choris-plati' if re.search(r'χωρισ πλατη|σκαμπ', t) else 'pagkaki-me-plati-compact')
+    elif typ == 'storage': key = 'mpaoylo-kathisma' if (re.search(r'μπαουλ|κουτι', t) or h < 70) else ('mpaoylo-ntoylapi-psilo' if h >= 120 else 'konsola')
+    return ('βέβαιο', key, shape, w, d, h, typ)

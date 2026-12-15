@@ -73,7 +73,7 @@ for r in rows(FEED):
         else:
             unknown.append((m, key[1], r.get('product_name', ''), r.get('category', ''), r.get('size', ''),
                             r.get('price', ''), r.get('in_stock', ''), bool(r.get('tracking_url')), bool(r.get('image_url')),
-                            r.get('brand_name', ''), (r.get('description') or '')[:600]))
+                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or ''))   # [11] φωτό: για τις σελίδες ελέγχου
 
 # ενημέρωση
 stats = defaultdict(Counter); changes = []
@@ -117,7 +117,7 @@ known_cats = defaultdict(Counter)
 for (m, i), r in seen.items(): known_cats[m][r.get('category', '')] += 1
 DIM = re.compile(r'(?:Φ|Ø|ø)\s*\d+|\d+(?:[.,]\d+)?\s*[xXχΧ×*]\s*\d+')
 cand = [u for u in unknown if known_cats[u[0]][u[3]] > 0]
-if len(cand) > 40000: cand = [u[:10] + (u[10][:150],) for u in cand]   # όριο μεγέθους αρχείου στο repo
+if len(cand) > 40000: cand = [u[:10] + (u[10][:150],) + u[11:] for u in cand]   # όριο μεγέθους αρχείου στο repo
 newstat = defaultdict(Counter)
 for u in unknown: newstat[u[0]]['άγνωστα'] += 1
 for u in cand:
