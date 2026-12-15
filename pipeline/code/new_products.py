@@ -51,8 +51,11 @@ def classify(name, size='', category='', info=''):
     # πακέτο καρεκλών/πολυθρονών: ο τίτλος ΞΕΚΙΝΑ με Καρέκλες/Πολυθρόνες και δεν λέει σετ/με τραπέζι/bistro = καθίσματα (founder 15/12)
     if re.search(r'^(?:vidaxl\s+)?(?:\w+\s+){0,2}(?:καρεκλ|πολυθρον)', t) and not re.search(r'\bσετ\b|με\s+τραπεζι|bistro|μπιστρο', t) and re.search(r'\d\s*(?:τεμ|τμχ)', t):
         t = re.sub(r'\d\s*(?:τεμ\w*|τμχ)\.?', ' ', t); t = re.sub(r'τραπεζαρι\w*', 'φαγητου', t)
+    if re.search(r'στεγαστρ|κιοσκ|περγκολ|αψιδ', t):   # με στέγαστρο = κήπος/ανοιχτή βεράντα, όχι μπαλκόνι (founder 15/12)
+        return ('εκτός', None, None, None, None, None, 'με στέγαστρο (κήπος)')
     hits = [n for n, rx in TYPES if re.search(rx, t)]
     if not hits: return ('δεν ταιριάζει', None, None, None, None, None, 'κανένας τύπος')
+    if 'swing' in hits: hits = [h for h in hits if h not in ('bench', 'sofa', 'armchair', 'chair')]   # κούνια (και παγκάκι-κούνια) = κούνια
     is_set = hits[0] == 'set'
     core = [h for h in hits if h != 'set']
     if is_set:   # κανόνες σετ (founder 15/12): μόνο τραπεζαρίες, με τυπικές καρέκλες όπου δεν ξέρουμε τα καθίσματα
@@ -103,8 +106,13 @@ def classify(name, size='', category='', info=''):
     elif typ == 'stool': key = 'skampo-mpar' if (h >= 70 or re.search(r'μπαρ|bar', t)) else 'skampo'
     elif typ == 'pouf': key = 'poyf'
     elif typ == 'lounger': key = 'xaplostra-lounge-seiras'
+    elif typ == 'sofa' and (d >= 110 or re.search(r'σχημα\s*l\b|l-shape', t)) and not re.search(r'υποποδι', t):
+        key = 'goniaki-synthesi'   # καναπές με βάθος ≥110 = σχήμα Γ (founder 15/12, «Καναπές 5 θέσεων 231×173»)
+    elif typ == 'sofa' and re.search(r'γωνιακ', info) and not re.search(r'γωνιακ', t):
+        return ('αβέβαιο', None, None, None, None, None, 'καναπές: η περιγραφή λέει γωνιακός')
     elif typ == 'sofa': key = ('module-gonias-kanapes' if w < 120 else 'goniaki-synthesi') if re.search(r'γωνιακ', t) else ('trithesios-kanapes' if re.search(r'τριθεσ|3θεσ|3 θεσ', t) else 'dithesios-kanapes')
-    elif typ in ('bench', 'swing'):
+    elif typ == 'swing': key = 'kremasti-polythrona-me-vasi'   # κουτί «Κούνια» (founder 15/12)
+    elif typ == 'bench':
         key = 'pagkaki-ptyssomeno' if re.search(r'πτυσσ', t) else ('pagkos-choris-plati' if re.search(r'χωρισ πλατη|σκαμπ', t) else 'pagkaki-me-plati-compact')
     elif typ == 'storage': key = 'mpaoylo-kathisma' if (re.search(r'μπαουλ|κουτι', t) or h < 70) else ('mpaoylo-ntoylapi-psilo' if h >= 120 else 'konsola')
     return ('βέβαιο', key, shape, w, d, h, typ)

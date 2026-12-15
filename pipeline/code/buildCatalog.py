@@ -87,7 +87,8 @@ TYPE_KEY = {'Καρέκλα': 'karekla-fagitoy', 'Πολυθρόνα': 'polythro
     'Σεζλόνγκ / ξαπλώστρα': 'xaplostra-lounge-seiras', 'Κρεμαστή': 'kremasti-polythrona-me-vasi',
     'Σκαμπό': 'skampo', 'Σκαμπό bar': 'skampo-mpar', 'Πουφ καθίσματος': 'poyf',
     'Καναπές': 'dithesios-kanapes', 'Γωνιακός καναπές': 'goniaki-synthesi',
-    'Παγκάκι': 'pagkaki-me-plati-compact', 'Κούνια': 'pagkaki-me-plati-compact',
+    'Παγκάκι': 'pagkaki-me-plati-compact', 'Κούνια': 'kremasti-polythrona-me-vasi',   # founder 15/12: παγκάκι-κούνια = κούνια
+   
     'Τραπεζάκι καθιστικού': 'trapezaki-salonioy', 'Βοηθητικό/πλαϊνό': 'voithitiko-trapezaki-plaino',
     'Τραπέζι μπαρ': 'trapezi-mpar-psilo', 'Κονσόλα': 'konsola', 'Μπαούλο': 'mpaoylo-kathisma',
     'Ντουλάπι χαμηλό': 'ntoylapi-chamilo', 'Ντουλάπα ψηλή': 'mpaoylo-ntoylapi-psilo',
