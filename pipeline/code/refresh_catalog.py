@@ -70,7 +70,11 @@ before = Counter(x[1] for v in base.values() for x in v)
 
 seen = {}; total = 0; per_prog = Counter(); byname_hits = Counter()
 unknown = []   # νέα προϊόντα (feed-6, μόνο μέτρηση): άγνωστοι κωδικοί των εμπόρων μας, με τα ελάχιστα πεδία
+cols = None
+prog_rows = Counter()   # γραμμές feed ανά έμπορο — δείχνει ποιος λείπει ολόκληρος από τη Linkwise
 for r in rows(FEED):
+    if cols is None: cols = list(r.keys())
+    prog_rows[prog(r)] += 1
     total += 1
     m = prog(r); per_prog[m] += 1
     key = (m, str(r.get('product_id', '')))
@@ -163,6 +167,8 @@ after = Counter(x[1] for v in final.values() for x in v)
 
 L = [f'# Αναφορά ανανέωσης καταλόγου · {time.strftime("%Y-%m-%d %H:%M")}', '',
      f'Feed: `{os.path.basename(FEED)}` · {total:,} γραμμές · {time.time()-t0:.0f}″', '',
+     f'Στήλες feed ({len(cols or [])}): ' + ', '.join(f'`{c}`' for c in (cols or [])), '',
+     'Έμποροι του καταλόγου που **λείπουν ολόκληροι** από το feed: ' + (', '.join(sorted(m for m in before if not prog_rows.get(m))) or '—'), '',
      f'Κατάλογος: **{sum(before.values()):,} → {sum(after.values()):,}** προϊόντα', '',
      '| Έμπορος | Πριν | Ενημερώθηκαν | Αλλαγή τιμής | Λείπουν | Εκτός αποθέματος | Ελλιπή | Μετά | Πύλη |',
      '| --- | --- | --- | --- | --- | --- | --- | --- | --- |']
