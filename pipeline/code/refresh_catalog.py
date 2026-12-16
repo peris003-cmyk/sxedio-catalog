@@ -135,13 +135,17 @@ def opened(m, cat): return any(c in html.unescape(cat or '') for c in OPEN_CATS.
 cand = [u for u in unknown if known_cats[u[0]][u[3]] > 0 or opened(u[0], u[3])]
 # --- Νέα προϊόντα ΣΤΗ ΜΑΚΕΤΑ (feed-11, founder 15/12): βέβαια → μπαίνουν· αβέβαια → λίστα για τον founder ---
 # Ενεργό μόνο με SXEDIO_NEW=1 (στο workflow). Κανόνες: new_products.py · δοκιμή: tests/test98.py (99,6%).
-from new_products import classify
+from new_products import classify, cheap_plastic
+_cf = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'new', 'confirmed_dims.json')
+CONF = {k: v for k, v in json.load(open(_cf, encoding='utf-8')).items() if not k.startswith('_')} if os.path.exists(_cf) else {}
 NEW_ON = os.environ.get('SXEDIO_NEW') == '1'
 added = defaultdict(int); pending = []; have = {(x[1], str(x[0])) for v in final.values() for x in v}
 for u in cand:
     if u[0] in held or (u[0], u[1]) in have: continue
     st, key, shape, w, d, h, why = classify(u[2], u[4], u[3], (u[12] if len(u) > 12 else '') + ' ' + u[10])
     p = num(u[5]); url = u[13] if len(u) > 13 else ''; img = u[11] if len(u) > 11 else ''
+    if st == 'αβέβαιο' and f'{u[0]}|{u[1]}' in CONF: key, shape, w, d, h = CONF[f'{u[0]}|{u[1]}'][:5]; st = 'βέβαιο'   # επιβεβαίωση από site (16/12)
+    if cheap_plastic(u[2], p): st = 'εκτός'   # founder 16/12: φθηνές πλαστικές καρέκλες έξω
     complete = p and p > 0 and url and img and (u[6] or 'Y').strip().upper() != 'N'
     if st == 'αβέβαιο' and complete: pending.append([u[0], u[1], u[2], why, img, p])
     if st != 'βέβαιο' or not complete or not NEW_ON: continue
