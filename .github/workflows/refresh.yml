@@ -1,7 +1,7 @@
 name: Ανανέωση καταλόγου
 on:
-  schedule:
-    - cron: '47 4,16 * * *'   # 06:47 και 18:47 ώρα Ελλάδας (χειμώνας) — ΕΦΕΔΡΕΙΑ: ο κύριος χρονοδιακόπτης είναι το cron-job.org στις 06:17/18:17 (feed-7). Αν δείτε run με event «schedule», το GitHub δουλεύει (16/12)
+  # Χρονοδιακόπτης: cron-job.org καλεί το workflow_dispatch 06:17 & 18:17 Europe/Athens (feed-7). Το schedule του GitHub
+  # δεν έτρεξε ποτέ → αφαιρέθηκε (founder 16/12). Χειροκίνητα: Actions → «Ανανέωση καταλόγου» → Run workflow.
   workflow_dispatch:
     inputs:
       accept_all:
