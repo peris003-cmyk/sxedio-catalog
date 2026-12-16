@@ -50,6 +50,7 @@ def dims_labeled(info):
     fp = g['w'] + g['d']
     if len(fp) == 2 and not g['o']: return [(max(fp), min(fp), h, False)]
     return []
+ACCESSORY = re.compile(r'^(?:vidaxl\s+)?(?:καλυμμ|καλυμα|ανταλλακτ|θηκ|πλατη για|πανι\b|καραβοπαν|υφασμα\w*\s+(?:για|ανταλλακτ)|κουκουλ|βαση για|μαξιλαρ\w*\s+(?:για|καθισματ|πλατ|καναπ|παλετ|καρεκλ|ξαπλωστρ|πολυθρον|σεζλ|παγκ))')   # ίδιο και στο buildCatalog.py για τα υπάρχοντα
 TYPES = [  # (όνομα, regex τίτλου)
     ('set', r'\bσετ\b|\bset\b|σαλονι κηπου|\d\s*(?:τεμ|τμχ|tmx)|\bμε\s+\d\s*(?:πολυθρον|καρεκλ)|καρεκλ\w*\s+(?:κηπου\s+)?με\s+τραπεζι'),
     ('table', r'τραπεζ'), ('console', r'κονσολ'), ('chair', r'καρεκλ'), ('armchair', r'πολυθρον'),
@@ -71,7 +72,7 @@ def classify(name, size='', category='', info=''):
     if not (OUT.search(c) or OUT.search(t)): return ('εκτός', None, None, None, None, None, 'όχι εξωτερικός χώρος')
     if re.search(r'παραλι|ακτινασ|θαλασσ|camping|κατασκην|φουσκωτ', t):   # founder 16/12
         return ('εκτός', None, None, None, None, None, 'παραλίας / camping')
-    if re.match(r'^(?:vidaxl\s+)?(?:καλυμμ|καλυμα|ανταλλακτ|θηκ|πλατη για|μαξιλαρ\w*\s+(?:για|καθισματ|πλατ|καναπ|παλετ))', t):   # 16/12
+    if ACCESSORY.match(t):   # 16/12 · αξεσουάρ επίπλου (κάλυμμα, ανταλλακτικό πανί, καραβόπανο…) — Log 371
         return ('δεν ταιριάζει', None, None, None, None, None, 'αξεσουάρ επίπλου')
     if INDOOR.search(t) and not OUT.search(t): return ('εκτός', None, None, None, None, None, 'εσωτερικού')
     if NOTOURS.search(t) and not re.search(r'τραπεζ|καρεκλ|πολυθρον|καναπ|ξαπλωστρ|παγκ|μπαουλ', t):

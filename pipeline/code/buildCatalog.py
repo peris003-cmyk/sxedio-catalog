@@ -66,6 +66,8 @@ T = {(p['merchant'], str(p['id'])): p for p in json.load(open(TP, encoding='utf-
 import re, unicodedata
 def _n(s): return ''.join(c for c in unicodedata.normalize('NFD', (s or '').lower()) if not unicodedata.combining(c)).replace('ς', 'σ')
 BEACH = re.compile(r'παραλι|ακτινασ|θαλασσ|camping|κατασκην|φουσκωτ')
+ACCESSORY = re.compile(r'^(?:vidaxl\s+)?(?:καλυμμ|καλυμα|ανταλλακτ|θηκ|πλατη για|πανι\b|καραβοπαν|υφασμα\w*\s+(?:για|ανταλλακτ)|κουκουλ|βαση για|μαξιλαρ\w*\s+(?:για|καθισματ|πλατ|καναπ|παλετ|καρεκλ|ξαπλωστρ|πολυθρον|σεζλ|παγκ))')   # Log 371 · αξεσουάρ επίπλου έξω (founder 16/12)
+acc = 0
 beach = 0
 drop = miss = 0
 for k in list(out):
@@ -75,6 +77,7 @@ for k in list(out):
         if t is None: miss += 1; continue
         if t['group'] == 'Εκτός': drop += 1; continue
         if BEACH.search(_n(x[2])): drop += 1; beach += 1; continue   # Log 371 · παραλίας/camping/φουσκωτό έξω (founder 16/12)
+        if ACCESSORY.match(_n(x[2])): drop += 1; acc += 1; continue
         while len(x) < 13: x.append(0.0)
         if t['is_set']: x[11] = int(t['persons'] or 0)
         fl = t.get('filters') or {}
@@ -84,7 +87,7 @@ for k in list(out):
     if keep: out[k] = keep
     else: del out[k]
 n -= drop + miss
-print('τύποι: εκτός', drop, '(εκ των οποίων παραλίας', beach, ') · χωρίς τύπο', miss)
+print('τύποι: εκτός', drop, '(παραλίας', beach, '· αξεσουάρ', acc, ') · χωρίς τύπο', miss)
 # v29.7 · ΠΑΛΕΤΑ ΑΠΟ ΤΥΠΟΥΣ (founder 13/12): κάθε προϊόν πάει στο κουτί του ΤΥΠΟΥ του, όχι του παλιού αρχετύπου.
 # Καρέκλα (χωρίς μπράτσα) → τραπέζι · Πολυθρόνα (με μπράτσα) → καθιστικό. Τραπέζια/σετ τραπεζαρίας/κρεμαστά
 # μένουν στα κουτιά χωρητικότητας (Για 2…8). Σετ → κουτί του κύριου κομματιού (Log 360).
