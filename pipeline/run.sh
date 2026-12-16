@@ -10,9 +10,10 @@ cp "$WORK/out/catalog_base.json" "$WORK/code/catalog_base.json"
 python3 "$WORK/update_descriptions.py" merge "$WORK"                 # φρέσκες περιγραφές πριν τους κανόνες
 ( cd "$WORK/docs" && python3 build_typoi.py "$WORK" >/dev/null && python3 set_seats_extract.py | tail -1 )
 ( cd "$WORK/code" && python3 buildCatalog.py catalog_base.json | tail -3 )
+( cd "$WORK/code" && python3 variants.py catalog.json groups.json )   # Log 375 · παραλλαγές χρώματος → μία κάρτα
 python3 "$WORK/check_publish.py" "$WORK/code" "$ROOT"          # αποτυχία → σταματά εδώ, τίποτα δε δημοσιεύεται
 python3 "$WORK/update_descriptions.py" site "$WORK" "$WORK/code"     # περιγραφές για το καλάθι (μόνο προϊόντα μακέτας)
-cp "$WORK/code/"{catalog.json,sizes.json,ranges.json,descriptions.json} "$ROOT/"
+cp "$WORK/code/"{catalog.json,sizes.json,ranges.json,descriptions.json,groups.json} "$ROOT/"
 cp "$WORK/out/meta.json" "$ROOT/meta.json"
 cat "$WORK/out/report.md" "$WORK/code/checks.md" > "$ROOT/report.md"
 cp "$WORK/docs/"product_descriptions{,_clean}.json "$ROOT/pipeline/docs/"
