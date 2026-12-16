@@ -1,14 +1,18 @@
-# Αναφορά ανανέωσης καταλόγου · 2026-12-16 09:59
+# Αναφορά ανανέωσης καταλόγου · 2026-12-16 10:33
 
-Feed: `feed.csv` · 1,340,516 γραμμές · 157″
+Feed: `feed.csv` · 1,340,509 γραμμές · 266″
 
-Κατάλογος: **13,192 → 13,190** προϊόντα
+Στήλες feed (24): `product_id`, `barcode`, `part_number`, `product_name`, `description`, `category`, `brand_name`, `site_url`, `tracking_url`, `image_url`, `extra_images`, `in_stock`, `availability`, `currency`, `price`, `full_price`, `discount`, `program_id`, `program_name`, `size`, `colour`, `custom`, `shipping`, `gtin`
+
+Έμποροι του καταλόγου που **λείπουν ολόκληροι** από το feed: —
+
+Κατάλογος: **13,190 → 13,190** προϊόντα
 
 | Έμπορος | Πριν | Ενημερώθηκαν | Αλλαγή τιμής | Λείπουν | Εκτός αποθέματος | Ελλιπή | Μετά | Πύλη |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | VidaXL.gr | 9909 | 9909 | 0 | 0 | 0 | 0 | 9909 | ✓ |
 | designdrops | 2340 | 2340 | 0 | 0 | 0 | 0 | 2340 | ✓ |
-| EasyU | 356 | 354 | 0 | 2 | 0 | 0 | 354 | ✓ |
+| EasyU | 354 | 354 | 0 | 0 | 0 | 0 | 354 | ✓ |
 | esmarket | 284 | 284 | 0 | 0 | 0 | 0 | 284 | ✓ |
 | La Redoute | 143 | 143 | 0 | 0 | 0 | 0 | 143 | ✓ |
 | Agiovlasitishome | 87 | 87 | 0 | 0 | 0 | 0 | 87 | ✓ |
@@ -35,7 +39,7 @@ Feed: `feed.csv` · 1,340,516 γραμμές · 157″
 | designdrops | 172,393 | 1,082 | 1,082 | 666 |
 | esmarket | 12,436 | 241 | 70 | 20 |
 | EasyU | 17,043 | 103 | 103 | 77 |
-| 24home.gr | 25,215 | 28 | 28 | 22 |
+| 24home.gr | 25,208 | 28 | 28 | 22 |
 | Dendron | 5,677 | 19 | 19 | 12 |
 | Spitishop | 51,536 | 5 | 5 | 3 |
 | Agiovlasitishome | 17,737 | 4 | 4 | 4 |
@@ -59,7 +63,7 @@ Feed: `feed.csv` · 1,340,516 γραμμές · 157″
 | Anesis Home | 41,600 |
 | Memorybox.gr | 32,763 |
 | Plus4u | 29,116 |
-| 24home.gr | 25,224 |
+| 24home.gr | 25,217 |
 | La Redoute | 24,412 |
 | HouseArt | 21,655 |
 | Carpetlinen | 21,156 |
