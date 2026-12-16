@@ -63,6 +63,10 @@ if not src.endswith('catalog_base.json'):
 import os
 TP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'docs', 'typoi', 'catalog_typoi.json')
 T = {(p['merchant'], str(p['id'])): p for p in json.load(open(TP, encoding='utf-8'))['products']}
+import re, unicodedata
+def _n(s): return ''.join(c for c in unicodedata.normalize('NFD', (s or '').lower()) if not unicodedata.combining(c)).replace('ς', 'σ')
+BEACH = re.compile(r'παραλι|ακτινασ|θαλασσ|camping|κατασκην|φουσκωτ')
+beach = 0
 drop = miss = 0
 for k in list(out):
     keep = []
@@ -70,6 +74,7 @@ for k in list(out):
         t = T.get((x[1], str(x[0])))
         if t is None: miss += 1; continue
         if t['group'] == 'Εκτός': drop += 1; continue
+        if BEACH.search(_n(x[2])): drop += 1; beach += 1; continue   # Log 371 · παραλίας/camping/φουσκωτό έξω (founder 16/12)
         while len(x) < 13: x.append(0.0)
         if t['is_set']: x[11] = int(t['persons'] or 0)
         fl = t.get('filters') or {}
@@ -79,7 +84,7 @@ for k in list(out):
     if keep: out[k] = keep
     else: del out[k]
 n -= drop + miss
-print('τύποι: εκτός', drop, '· χωρίς τύπο', miss)
+print('τύποι: εκτός', drop, '(εκ των οποίων παραλίας', beach, ') · χωρίς τύπο', miss)
 # v29.7 · ΠΑΛΕΤΑ ΑΠΟ ΤΥΠΟΥΣ (founder 13/12): κάθε προϊόν πάει στο κουτί του ΤΥΠΟΥ του, όχι του παλιού αρχετύπου.
 # Καρέκλα (χωρίς μπράτσα) → τραπέζι · Πολυθρόνα (με μπράτσα) → καθιστικό. Τραπέζια/σετ τραπεζαρίας/κρεμαστά
 # μένουν στα κουτιά χωρητικότητας (Για 2…8). Σετ → κουτί του κύριου κομματιού (Log 360).
@@ -119,6 +124,8 @@ re_out = {}
 for k, v in out.items():
     for x in v:
         k2 = TYPE_KEY.get(x[13], k)
+        if x[13] == 'Σετ τραπεζαρίας' and x[11]:   # Log 370 · τα άτομα του σετ από τις καρέκλες, όχι από το μήκος (founder 16/12)
+            n_ = int(x[11]); k2 = ('trapezi-fagitoy-2-theseon-bistro' if n_ <= 2 else 'trapezi-fagitoy-4-theseon' if n_ <= 4 else 'trapezi-fagitoy-6-theseon' if n_ <= 6 else 'trapezi-fagitoy-8-theseon')
         moved += k2 != k
         re_out.setdefault(k2, []).append(x)
 out = re_out

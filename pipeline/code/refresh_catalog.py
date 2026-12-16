@@ -124,7 +124,11 @@ import gzip
 known_cats = defaultdict(Counter)
 for (m, i), r in seen.items(): known_cats[m][r.get('category', '')] += 1
 DIM = re.compile(r'(?:Φ|Ø|ø)\s*\d+|\d+(?:[.,]\d+)?\s*[xXχΧ×*]\s*\d+')
-cand = [u for u in unknown if known_cats[u[0]][u[3]] > 0]
+# Log 369 (16/12): + κατηγορίες που ενέκρινε ο founder (pipeline/new/open_categories.json). Νέα κατηγορία ΠΟΤΕ αυτόματα.
+_oc = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'new', 'open_categories.json')
+OPEN_CATS = {m: v for m, v in json.load(open(_oc, encoding='utf-8')).items() if not m.startswith('_')} if os.path.exists(_oc) else {}
+def opened(m, cat): return any(c in html.unescape(cat or '') for c in OPEN_CATS.get(m, []))
+cand = [u for u in unknown if known_cats[u[0]][u[3]] > 0 or opened(u[0], u[3])]
 # --- Νέα προϊόντα ΣΤΗ ΜΑΚΕΤΑ (feed-11, founder 15/12): βέβαια → μπαίνουν· αβέβαια → λίστα για τον founder ---
 # Ενεργό μόνο με SXEDIO_NEW=1 (στο workflow). Κανόνες: new_products.py · δοκιμή: tests/test98.py (99,6%).
 from new_products import classify
