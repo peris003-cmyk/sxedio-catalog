@@ -1,22 +1,22 @@
-# Αναφορά ανανέωσης καταλόγου · 2026-12-16 13:49
+# Αναφορά ανανέωσης καταλόγου · 2026-12-17 04:27
 
-Feed: `feed.csv` · 1,361,189 γραμμές · 162″
+Feed: `feed.csv` · 1,361,031 γραμμές · 210″
 
 Στήλες feed (24): `product_id`, `barcode`, `part_number`, `product_name`, `description`, `category`, `brand_name`, `site_url`, `tracking_url`, `image_url`, `extra_images`, `in_stock`, `availability`, `currency`, `price`, `full_price`, `discount`, `program_id`, `program_name`, `size`, `colour`, `custom`, `shipping`, `gtin`
 
 Έμποροι του καταλόγου που **λείπουν ολόκληροι** από το feed: —
 
-Κατάλογος: **13,190 → 13,878** προϊόντα
+Κατάλογος: **13,877 → 13,873** προϊόντα
 
 | Έμπορος | Πριν | Ενημερώθηκαν | Αλλαγή τιμής | Λείπουν | Εκτός αποθέματος | Ελλιπή | Μετά | Πύλη |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VidaXL.gr | 9909 | 9909 | 0 | 0 | 0 | 0 | 9997 | ✓ |
-| designdrops | 2340 | 2336 | 1 | 4 | 0 | 0 | 2379 | ✓ |
-| EasyU | 354 | 354 | 0 | 0 | 0 | 0 | 376 | ✓ |
-| esmarket | 284 | 284 | 0 | 0 | 0 | 0 | 284 | ✓ |
-| La Redoute | 143 | 143 | 0 | 0 | 0 | 0 | 189 | ✓ |
+| VidaXL.gr | 9997 | 9991 | 15 | 6 | 0 | 0 | 9993 | ✓ |
+| designdrops | 2379 | 2379 | 0 | 0 | 0 | 0 | 2379 | ✓ |
+| Katoikein | 537 | 537 | 1 | 0 | 0 | 0 | 537 | ✓ |
+| EasyU | 376 | 376 | 0 | 0 | 0 | 0 | 376 | ✓ |
+| esmarket | 283 | 283 | 0 | 0 | 0 | 0 | 283 | ✓ |
+| La Redoute | 189 | 189 | 2 | 0 | 0 | 0 | 189 | ✓ |
 | Agiovlasitishome | 87 | 87 | 0 | 0 | 0 | 0 | 87 | ✓ |
-| Katoikein | 44 | 44 | 1 | 0 | 0 | 0 | 537 | ✓ |
 | Dendron | 13 | 13 | 0 | 0 | 0 | 0 | 13 | ✓ |
 | 24home.gr | 9 | 9 | 0 | 0 | 0 | 0 | 9 | ✓ |
 | Spitishop | 4 | 4 | 0 | 0 | 0 | 0 | 4 | ✓ |
@@ -26,8 +26,21 @@ Feed: `feed.csv` · 1,361,189 γραμμές · 162″
 
 | Έμπορος | Προϊόν | Πριν | Τώρα |
 | --- | --- | --- | --- |
-| Katoikein | Πτυσσόμενη Πολυθρόνα Αλουμινίου Με Textilene Ύφασμα 57 x 57  | 44.00 | 19.32 |
-| designdrops | Πολυθρόνα Βεράντας-Κήπου Madison Ε6724,1 58x56x78cm Anthraci | 56.16 | 62.29 |
+| VidaXL.gr | vidaXL Σετ Τραπεζαρίας Κήπου Πτυσσόμενο 5 τεμ. από Μασίφ Ξύλ | 449.99 | 367.99 |
+| Katoikein | Πτυσσόμενη Πολυθρόνα Αλουμινίου Με Textilene Ύφασμα 57 x 57  | 19.32 | 44.00 |
+| La Redoute | Ξαπλώστρα αλουμινίου Μ58xΠ97xΥ92cm | 96.80 | 78.65 |
+| La Redoute | Ξαπλώστρα αλουμινίου Μ58xΠ97xΥ92cm | 96.80 | 78.65 |
+| VidaXL.gr | vidaXL Σετ Τραπεζαρίας Κήπου 9 τεμ Μαύρο με Μαξιλάρια | 606.99 | 602.99 |
+| VidaXL.gr | vidaXL Πτυσσόμενες Καρέκλες 8 τεμ. 54,5x61,5x86,5 εκ. Μασίφ  | 507.99 | 503.99 |
+| VidaXL.gr | vidaXL Παγκάκι Κήπου 2 Σε 1 Μασίφ Ξύλο Ακακίας με Μαξιλάρια | 372.99 | 369.99 |
+| VidaXL.gr | vidaXL Παγκάκι κήπου 3 σε 1 με μαξιλάρια 162 x 72 x 65 cm | 434.99 | 431.99 |
+| VidaXL.gr | vidaXL Τραπέζι Μπαρ Κήπου Επιφ. Ακακίας Μαύρο 185x80x110εκ Σ | 347.99 | 345.99 |
+| VidaXL.gr | vidaXL Ανακλινόμενες πτυσσόμενες καρέκλες 2 τεμ. με μαξιλάρι | 156.99 | 158.99 |
+| VidaXL.gr | vidaXL Καρέκλες Κήπου Ανακλινόμενες 2 τεμ. Ξύλο Ακακίας με Μ | 172.99 | 174.99 |
+| VidaXL.gr | vidaXL Ανακλινόμενες Καρέκλες Κήπου 2 τεμ. Γκρι από Συνθετικ | 257.99 | 255.99 |
+| VidaXL.gr | vidaXL Τραπέζι Κήπου Πτυσσόμενο 160 x 80 x 75 εκ. από Μασίφ  | 286.99 | 285.99 |
+| VidaXL.gr | vidaXL Τραπεζαρία Κήπου 110x55x75 εκ. από Μπαμπού | 145.99 | 144.99 |
+| VidaXL.gr | vidaXL Πτυσσόμενες Καρέκλες 2 τεμ. με Μαξιλάρια Μπαμπού | 112.99 | 111.99 |
 
 #### Νέα προϊόντα — μέτρηση (δεν μπαίνουν ακόμα στη μακέτα)
 
@@ -35,62 +48,44 @@ Feed: `feed.csv` · 1,361,189 γραμμές · 162″
 
 | Έμπορος | Άγνωστα | Σε κατηγορίες μας | Πλήρη | Πλήρη + διαστάσεις |
 | --- | --- | --- | --- | --- |
-| VidaXL.gr | 322,284 | 53,942 | 53,942 | 51,915 |
-| La Redoute | 24,268 | 4,712 | 4,712 | 1 |
+| VidaXL.gr | 321,666 | 53,852 | 53,852 | 51,830 |
+| La Redoute | 24,235 | 4,666 | 4,666 | 1 |
 | MagicStore | 7,105 | 1,102 | 1,102 | 88 |
-| designdrops | 172,528 | 1,084 | 1,084 | 667 |
-| Katoikein | 22,470 | 1,026 | 1,026 | 718 |
-| esmarket | 12,399 | 241 | 70 | 20 |
-| EasyU | 17,043 | 103 | 103 | 77 |
-| 24home.gr | 25,203 | 28 | 28 | 22 |
-| Dendron | 5,715 | 19 | 19 | 12 |
-| Spitishop | 51,206 | 5 | 5 | 3 |
-| Agiovlasitishome | 17,721 | 4 | 4 | 4 |
+| designdrops | 172,485 | 1,041 | 1,041 | 624 |
+| Katoikein | 21,951 | 313 | 313 | 92 |
+| esmarket | 12,401 | 257 | 70 | 20 |
+| EasyU | 17,021 | 81 | 81 | 55 |
+| 24home.gr | 25,193 | 28 | 28 | 22 |
+| Dendron | 5,700 | 19 | 19 | 12 |
+| Spitishop | 48,945 | 5 | 5 | 3 |
+| Agiovlasitishome | 17,719 | 4 | 4 | 4 |
 
-**Νέα στη βάση σε αυτή την ανανέωση: 692** · αβέβαια σε αναμονή απόφασης: 3,957 (`pipeline/new/uncertain.json`)
+**Νέα στη βάση σε αυτή την ανανέωση: 2** · αβέβαια σε αναμονή απόφασης: 3,968 (`pipeline/new/uncertain.json`)
 
-- trapezi-fagitoy-2-theseon-bistro: +114
-- trapezi-fagitoy-4-theseon: +88
-- pagkaki-me-plati-compact: +87
-- trapezi-fagitoy-6-theseon: +68
-- polythrona-chalarosis: +67
-- karekla-fagitoy: +55
-- xaplostra-lounge-seiras: +45
-- poyf: +29
-- voithitiko-trapezaki-plaino: +26
-- kremasti-polythrona-me-vasi: +19
-- trapezaki-salonioy: +16
-- dithesios-kanapes: +15
-- trapezi-fagitoy-epekteinomeno: +15
-- mpaoylo-ntoylapi-psilo: +14
-- trapezi-fagitoy-8-theseon: +11
-- ntoylapi-chamilo: +7
-- polythrona-skinotheti: +6
-- trithesios-kanapes: +5
-- trapezi-mpar-psilo: +4
-- skampo: +1
+- dithesios-kanapes: +1
+- trapezi-fagitoy-2-theseon-bistro: +1
 
 #### Γραμμές feed ανά πρόγραμμα (top 15)
 
 | Πρόγραμμα | Γραμμές |
 | --- | --- |
-| VidaXL.gr | 332,318 |
-| VNP | 216,331 |
+| VidaXL.gr | 331,777 |
+| VNP | 217,948 |
 | designdrops | 174,864 |
-| Kotsovolos | 74,432 |
+| Kotsovolos | 75,401 |
 | Sticky | 70,737 |
-| Notos | 60,210 |
+| Notos | 60,366 |
 | Inoxdesign | 59,143 |
-| Spitishop | 51,210 |
+| Spitishop | 48,949 |
 | Anesis Home | 41,600 |
-| Memorybox.gr | 32,763 |
+| Memorybox.gr | 32,769 |
 | Plus4u | 29,103 |
-| 24home.gr | 25,212 |
-| La Redoute | 24,412 |
-| Katoikein | 22,515 |
+| 24home.gr | 25,202 |
+| La Redoute | 24,426 |
+| Katoikein | 22,490 |
 | HouseArt | 21,655 |
 
 #### Περιγραφές
 
-Από το feed: 13,186 · άλλαξαν 1 · νέες 0 · σύνολο 13,242
-Έλεγχοι: 13537 προϊόντα σε 22 κουτιά
+Από το feed: 13,871 · άλλαξαν 2 · νέες 0 · σύνολο 13,934
+Έλεγχοι: 13533 προϊόντα σε 22 κουτιά
