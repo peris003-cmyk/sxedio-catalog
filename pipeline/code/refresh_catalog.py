@@ -72,11 +72,21 @@ seen = {}; total = 0; per_prog = Counter(); byname_hits = Counter()
 unknown = []   # νέα προϊόντα (feed-6, μόνο μέτρηση): άγνωστοι κωδικοί των εμπόρων μας, με τα ελάχιστα πεδία
 cols = None
 prog_rows = Counter()   # γραμμές feed ανά έμπορο — δείχνει ποιος λείπει ολόκληρος από τη Linkwise
+# feed-21 (17/12): τι στέλνει κάθε έμπορος του καταλόγου σε κάθε στήλη (% γραμμών με τιμή· «0» μετράει ως κενό) + παραδείγματα
+fill = defaultdict(Counter); samp = defaultdict(lambda: defaultdict(list))
+SAMPLE = ['colour', 'custom', 'model_name', 'variations', 'size', 'times_bought', 'shipping', 'availability', 'discount', 'barcode', 'gtin', 'part_number']
 for r in rows(FEED):
     if cols is None: cols = list(r.keys())
     prog_rows[prog(r)] += 1
     total += 1
     m = prog(r); per_prog[m] += 1
+    if m in before:
+        fc = fill[m]; fc['_n'] += 1
+        for c, v in r.items():
+            v = str(v).strip() if v is not None else ''
+            if v in ('', '0', '0.00', '0,00'): continue
+            fc[c] += 1
+            if c in SAMPLE and len(samp[m][c]) < 2 and v[:60] not in samp[m][c]: samp[m][c].append(v[:60])
     key = (m, str(r.get('product_id', '')))
     if key in ours: seen[key] = r
     elif m in before:
@@ -179,6 +189,19 @@ L = [f'# Αναφορά ανανέωσης καταλόγου · {time.strftime(
 for m in sorted(before, key=lambda m: -before[m]):
     s = stats[m]
     L.append(f'| {m} | {before[m]} | {s["ενημερώθηκε"]} | {s["αλλαγή τιμής"]} | {s["λείπει"]} | {s["εκτός αποθέματος"]} | {s["ελλιπές"]} | {after[m]} | {"⚠ κρατήθηκαν τα χθεσινά" if m in held else "✓"} |')
+MS = [m for m in sorted(before, key=lambda m: -before[m]) if fill[m]['_n']]
+L += ['', '#### Τι στέλνει κάθε έμπορος ανά στήλη του feed', '',
+      '% των γραμμών του εμπόρου στο feed που έχουν τιμή («0» μετράει ως κενό). Πλήρης πίνακας: `pipeline/new/feed_columns.json`.', '',
+      '| Στήλη | ' + ' | '.join(MS) + ' |', '| --- |' + ' --- |' * len(MS)]
+for c in (cols or []):
+    L.append(f'| `{c}` | ' + ' | '.join((f"{100 * fill[m][c] / fill[m]['_n']:.0f}%" if fill[m][c] else '—') for m in MS) + ' |')
+L += ['', '#### Παραδείγματα τιμών ανά έμπορο', '', '| Στήλη | Έμπορος | Παραδείγματα |', '| --- | --- | --- |']
+for c in SAMPLE[:6]:
+    for m in MS:
+        if samp[m][c]: L.append(f'| `{c}` | {m} | ' + ' · '.join('«' + x.replace('|', '/') + '»' for x in samp[m][c]) + ' |')
+json.dump({m: {'rows': fill[m]['_n'], 'fill_pct': {c: round(100 * fill[m][c] / fill[m]['_n'], 1) for c in (cols or [])},
+               'samples': {c: samp[m][c] for c in SAMPLE if samp[m][c]}} for m in MS},
+          open(os.path.join(os.environ.get('SXEDIO_NEWDIR') or os.path.join(OUT, 'new'), 'feed_columns.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 L += ['', '#### Μεγαλύτερες αλλαγές τιμής', '', '| Έμπορος | Προϊόν | Πριν | Τώρα |', '| --- | --- | --- | --- |']
 for m, nm, a, b in sorted(changes, key=lambda c: -abs(c[3] - (c[2] or 0)))[:15]:
     L.append(f'| {m} | {nm[:60]} | {a:.2f} | {b:.2f} |')
