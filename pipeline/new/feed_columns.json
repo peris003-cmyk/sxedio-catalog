@@ -1,0 +1,480 @@
+{
+ "designdrops": {
+  "rows": 174759,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 0.0,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 93.4,
+   "category": 100.0,
+   "brand_name": 97.4,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 0.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 4.8,
+   "discount": 0.0,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 38.3,
+   "colour": 99.8,
+   "custom": 100.0,
+   "shipping": 0.0,
+   "gtin": 0.0
+  },
+  "samples": {
+   "colour": [
+    "SILVER",
+    "RED"
+   ],
+   "custom": [
+    "new"
+   ],
+   "size": [
+    "Ημίδιπλο",
+    "Υπέρδιπλo"
+   ],
+   "availability": [
+    "In Stock"
+   ]
+  }
+ },
+ "Katoikein": {
+  "rows": 22477,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 100.0,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 99.9,
+   "category": 93.9,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 0.0,
+   "discount": 0.0,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 0.0,
+   "colour": 0.0,
+   "custom": 94.6,
+   "shipping": 0.0,
+   "gtin": 0.0
+  },
+  "samples": {
+   "custom": [
+    "0.00kg",
+    "13.50kg"
+   ],
+   "availability": [
+    "Παράδοση σε 4 - 10 ημέρες"
+   ],
+   "part_number": [
+    "8717821352929",
+    "8717821124540"
+   ]
+  }
+ },
+ "EasyU": {
+  "rows": 17494,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 100.0,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 99.6,
+   "category": 90.6,
+   "brand_name": 99.9,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 100.0,
+   "discount": 15.0,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 0.0,
+   "colour": 0.0,
+   "custom": 0.0,
+   "shipping": 0.0,
+   "gtin": 0.0
+  },
+  "samples": {
+   "availability": [
+    "2-3 Εργάσιμες",
+    "4-10 ημέρες"
+   ],
+   "discount": [
+    "2.99",
+    "6.06"
+   ],
+   "part_number": [
+    "NX-35832-12",
+    "NX-35826"
+   ]
+  }
+ },
+ "esmarket": {
+  "rows": 12669,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 99.9,
+   "part_number": 99.9,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 99.7,
+   "category": 99.9,
+   "brand_name": 99.9,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 35.5,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 100.0,
+   "discount": 9.6,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 0.0,
+   "colour": 25.2,
+   "custom": 100.0,
+   "shipping": 99.9,
+   "gtin": 0.0
+  },
+  "samples": {
+   "colour": [
+    "Μπλε",
+    "Λευκό"
+   ],
+   "custom": [
+    "new,,3.90",
+    "new,,8.50"
+   ],
+   "shipping": [
+    "3,90",
+    "8,50"
+   ],
+   "availability": [
+    "Παράδοση σε 1-3 ημέρες",
+    "Άμεσα Διαθέσιμο"
+   ],
+   "discount": [
+    "14",
+    "15"
+   ],
+   "barcode": [
+    "5203117780079",
+    "5203117782776"
+   ],
+   "part_number": [
+    "78007",
+    "78277"
+   ]
+  }
+ },
+ "La Redoute": {
+  "rows": 24425,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 100.0,
+   "model_name": 100.0,
+   "product_name": 100.0,
+   "description": 100.0,
+   "category": 100.0,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 0.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 100.0,
+   "discount": 8.3,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 100.0,
+   "colour": 100.0,
+   "custom": 100.0,
+   "shipping": 0.0,
+   "gtin": 100.0
+  },
+  "samples": {
+   "colour": [
+    "ΓΚΡΙ",
+    "ΚΙΤΡΙΝΟ"
+   ],
+   "custom": [
+    ",3614851427298",
+    ",3614850204326"
+   ],
+   "model_name": [
+    "La Redoute Interieurs",
+    "AM.PM"
+   ],
+   "size": [
+    "One size",
+    "200 cm"
+   ],
+   "availability": [
+    "Διαθέσιμο από 7 έως 12 ημέρες",
+    "Παράδοση έως 30 ημέρες"
+   ],
+   "discount": [
+    "30,01",
+    "30,02"
+   ],
+   "gtin": [
+    "3614851427298",
+    "3614850204326"
+   ],
+   "part_number": [
+    "3614851427298",
+    "3614850204326"
+   ]
+  }
+ },
+ "Agiovlasitishome": {
+  "rows": 17805,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 100.0,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 0.0,
+   "category": 100.0,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 100.0,
+   "discount": 78.2,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 0.0,
+   "colour": 0.0,
+   "custom": 0.0,
+   "shipping": 0.0,
+   "gtin": 0.0
+  },
+  "samples": {
+   "availability": [
+    "Αποστολή σε 3 - 7 ημέρες",
+    "Αποστολή σε 4 - 10 ημέρες"
+   ],
+   "discount": [
+    "20",
+    "30"
+   ],
+   "part_number": [
+    "ROP121K6",
+    "ROP125K6"
+   ]
+  }
+ },
+ "24home.gr": {
+  "rows": 25165,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 100.0,
+   "model_name": 100.0,
+   "product_name": 100.0,
+   "description": 75.8,
+   "category": 100.0,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 100.0,
+   "discount": 2.5,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 0.9,
+   "colour": 0.6,
+   "custom": 100.0,
+   "shipping": 75.6,
+   "gtin": 0.0
+  },
+  "samples": {
+   "colour": [
+    "One color",
+    "Κόκκινο"
+   ],
+   "custom": [
+    ",ΛΕΥΚΑ ΕΙΔΗ&gt;Παιδί&gt;Μπουρνούζια,10",
+    ",ΛΕΥΚΑ ΕΙΔΗ&gt;Mπάνιο&gt;Μπουρνούζια,10"
+   ],
+   "model_name": [
+    "MELINEN",
+    "Guy Laroche"
+   ],
+   "size": [
+    "8x12.5x2.8cm",
+    "75x145εκ."
+   ],
+   "shipping": [
+    "3,00"
+   ],
+   "availability": [
+    "Άμεσα διαθέσιμο",
+    "Διαθέσιμο από 4 έως 6 ημέρες"
+   ],
+   "discount": [
+    "20",
+    "30"
+   ],
+   "part_number": [
+    "20003876",
+    "20003878"
+   ]
+  }
+ },
+ "Spitishop": {
+  "rows": 48330,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 94.8,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 100.0,
+   "category": 100.0,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 62.2,
+   "in_stock": 100.0,
+   "availability": 0.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 31.8,
+   "discount": 31.8,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 0.0,
+   "colour": 0.0,
+   "custom": 100.0,
+   "shipping": 85.1,
+   "gtin": 0.0
+  },
+  "samples": {
+   "custom": [
+    "0.00,8.00 kg",
+    "0.00,5.00 kg"
+   ],
+   "shipping": [
+    "3,00",
+    "1,50"
+   ],
+   "discount": [
+    "25.00",
+    "20.00"
+   ],
+   "part_number": [
+    "15FIBBS.200300",
+    "15ROONA.200300"
+   ]
+  }
+ },
+ "MagicStore": {
+  "rows": 7108,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 25.8,
+   "part_number": 100.0,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 0.0,
+   "category": 100.0,
+   "brand_name": 99.7,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 0.0,
+   "discount": 0.0,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 0.0,
+   "colour": 0.0,
+   "custom": 100.0,
+   "shipping": 0.0,
+   "gtin": 0.0
+  },
+  "samples": {
+   "custom": [
+    "1.000000 kg",
+    "0.250000 kg"
+   ],
+   "availability": [
+    "Διαθέσιμο από 1 έως 3 ημέρες",
+    "Άμεσα διαθέσιμο"
+   ],
+   "barcode": [
+    "5200385614402",
+    "6914602200369"
+   ],
+   "part_number": [
+    "CMR-SQ7009",
+    "27601"
+   ]
+  }
+ }
+}
