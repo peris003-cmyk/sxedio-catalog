@@ -136,6 +136,23 @@ for k, v in out.items():
         re_out.setdefault(k2, []).append(x)
 out = re_out
 print('παλέτα από τύπους: μετακινήθηκαν', moved)
+# v32.2 · ΚΑΝΑΠΕΣ ΧΩΡΙΣ ΜΟΝΑΔΕΣ ΚΑΙ ΧΩΡΙΣ ΛΑΘΟΣ ΔΙΑΣΤΑΣΕΙΣ (founder 18/12, 05b #73).
+# Το κουτί «Καναπές» είχε (α) μονάδες modular μίας θέσης (Μονάδα καναπέ, Χωρίς μπράτσα, Μεσαίος, Σειρά καναπέ N-θέσια
+# με διάσταση ενός κομματιού ~62 cm) και (β) καναπέδες VidaXL με διάσταση ενός καθίσματος από το feed (Διθέσιος 63,5×63,5,
+# Τριθέσιος 70×70). Και τα δύο έκαναν τη μακέτα να προσφέρει «καναπέ» για 1 άτομο. Βγαίνουν από τη μακέτα· οι μονάδες
+# θα ξαναμπούν όταν υπάρξει σύνθεση από κομμάτια. Κάτω όριο: μακριά πλευρά ≥ 100 cm.
+SOFA_MOD = re.compile(r'μοναδα|αρμονικ|χωρισ μπρατσα|μεσαιο|σειρα καναπε|τμημα καναπε|γωνιακο τεμαχιο|module')
+SOFA_MIN = 100
+if 'dithesios-kanapes' in out:
+    v = out['dithesios-kanapes']; m_ = [x for x in v if SOFA_MOD.search(_n(x[2]))]
+    small = [x for x in v if not SOFA_MOD.search(_n(x[2])) and max(x[4], x[5]) < SOFA_MIN]
+    out['dithesios-kanapes'] = [x for x in v if not SOFA_MOD.search(_n(x[2])) and max(x[4], x[5]) >= SOFA_MIN]
+    # καναπές «σε σχήμα L» = γωνιακή σύνθεση (Log 352), όχι ίσιος καναπές
+    L_ = [x for x in out['dithesios-kanapes'] if re.search(r'σχημα l\b|γωνιακ', _n(x[2]))]
+    if L_:
+        out['dithesios-kanapes'] = [x for x in out['dithesios-kanapes'] if x not in L_]
+        out.setdefault('goniaki-synthesi', []).extend(L_); print('καναπές σε σχήμα L → γωνιακός:', len(L_))
+    print('καναπές: εκτός μονάδες', len(m_), '· κάτω από', SOFA_MIN, 'cm', len(small), '· μένουν', len(out['dithesios-kanapes']))
 for k in out: out[k].sort(key=lambda p: p[7])
 json.dump(out, open('catalog.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
