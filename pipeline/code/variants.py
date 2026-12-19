@@ -1,5 +1,5 @@
 # Παραλλαγές χρώματος → μία κάρτα (Log 375, founder 16/12/2026).
-# Ίδια ομάδα = ίδιος έμπορος + ίδιος τίτλος χωρίς χρώμα/κωδικό + ίδια τεμάχια + ίδιες διαστάσεις + τιμή μέσα σε 15%, μέσα στο ίδιο κουτί.
+# Ίδια ομάδα = ίδιος έμπορος + ίδιο σχήμα + ίδιος τίτλος χωρίς χρώμα/κωδικό + ίδια τεμάχια + ίδιες διαστάσεις + τιμή μέσα σε 15%, μέσα στο ίδιο κουτί.
 # Έξοδος groups.json: {"groups": [["έμπορος|κωδικός", ...], ...]} — μόνο ομάδες ≥2, τα μέλη κατά αύξουσα τιμή. Μόνο ανάγνωση του catalog.json.
 # Χρήση: python3 variants.py catalog.json groups.json
 import json, re, sys, unicodedata, collections
@@ -16,7 +16,7 @@ def key(x):
     t = re.sub(r'\b[a-zα-ω]*\d[\w.,/-]*\b', ' ', t)
     t = RX_COL.sub(' ', t); t = re.sub(r'[-–/&+,()|]', ' ', t)
     t = ' '.join(w for w in t.split() if w not in ('και', 'με', 'σε', 'απο', 'χρωμα', 'αποχρωση', 'and', 'in'))
-    return (x[1], t, pcs, round(x[4]), round(x[5]), round(x[6]))
+    return (x[1], x[3] == 'round', t, pcs, round(x[4]), round(x[5]), round(x[6]))  # v33.1: στρογγυλό ≠ τετράγωνο (founder 19/12)
 groups = []; cards = 0; total = 0
 for k, v in cat.items():
     g0 = collections.defaultdict(list)
