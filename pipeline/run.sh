@@ -15,6 +15,7 @@ python3 "$WORK/check_publish.py" "$WORK/code" "$ROOT"          # αποτυχί�
 python3 "$WORK/update_descriptions.py" site "$WORK" "$WORK/code"     # περιγραφές για το καλάθι (μόνο προϊόντα μακέτας)
 cp "$WORK/code/"{catalog.json,sizes.json,ranges.json,descriptions.json,groups.json} "$ROOT/"
 cp "$WORK/out/meta.json" "$ROOT/meta.json"
+cp "$WORK/out/logistics.json" "$ROOT/logistics.json"   # v33.3 · παράδοση + μεταφορικά για τη λίστα αγορών
 cat "$WORK/out/report.md" "$WORK/code/checks.md" > "$ROOT/report.md"
 cp "$WORK/docs/"product_descriptions{,_clean}.json "$ROOT/pipeline/docs/"
 cp "$WORK/code/catalog_base.json" "$ROOT/pipeline/code/catalog_base.json"   # η «χθεσινή» βάση για την επόμενη φορά

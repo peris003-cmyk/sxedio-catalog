@@ -16,6 +16,11 @@ def facts(d):
     dims = [x.strip() for x in re.split(r'(?<=[.!;])\s+|\n|\s+-\s+', t) if DIMS.search(x)]
     return ('κομμάτια: ' + ', '.join(kws) + ' | ' + ' | '.join(dims))[:700]
 from collections import Counter, defaultdict
+# v33.3 · ΛΙΣΤΑ ΑΓΟΡΩΝ (founder 19/12: «μόνο υλικό από Linkwise»): χρόνος παράδοσης + μεταφορικά, ΑΥΤΟΥΣΙΑ όπως τα δίνει ο έμπορος
+def logi(r):
+    av = re.sub(r'\s+', ' ', html.unescape(str(r.get('availability') or ''))).strip()[:80]
+    sh = num(r.get('shipping'))
+    return (av, sh if sh and sh > 0 else None)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FEED = sys.argv[1]
@@ -95,7 +100,8 @@ for r in rows(FEED):
         else:
             unknown.append((m, key[1], r.get('product_name', ''), r.get('category', ''), r.get('size', ''),
                             r.get('price', ''), r.get('in_stock', ''), bool(r.get('tracking_url')), bool(r.get('image_url')),
-                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or '', facts(r.get('description')), r.get('tracking_url', '') or ''))   # [12] στοιχεία περιγραφής · [13] link   # [11] φωτό: για τις σελίδες ελέγχου
+                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or '', facts(r.get('description')), r.get('tracking_url', '') or '',
+                            *logi(r)))   # [14] διαθεσιμότητα · [15] μεταφορικά (v33.3)   # [12] στοιχεία περιγραφής · [13] link   # [11] φωτό: για τις σελίδες ελέγχου
 
 # ενημέρωση
 stats = defaultdict(Counter); changes = []
@@ -177,6 +183,12 @@ with gzip.open(os.path.join(NEWDIR, 'candidates.json.gz'), 'wt', encoding='utf-8
 json.dump(sorted(pending, key=lambda x: (x[0], x[3], x[2])), open(os.path.join(NEWDIR, 'uncertain.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 json.dump({m: dict(c.most_common()) for m, c in known_cats.items()}, open(os.path.join(NEWDIR, 'known_categories.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
 json.dump(final, open(os.path.join(OUT, 'catalog_base.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# v33.3 · logistics.json: "έμπορος|κωδικός" → [διαθεσιμότητα, μεταφορικά € ή null], μόνο για προϊόντα του καταλόγου, μόνο από το feed
+LOGI = {f'{m}|{i}': list(logi(r)) for (m, i), r in seen.items()}
+for u in cand:
+    if len(u) > 15: LOGI.setdefault(f'{u[0]}|{u[1]}', [u[14], u[15]])
+LOGI = {k: v for k, v in LOGI.items() if tuple(k.split('|', 1)) in have and (v[0] or v[1])}
+json.dump(LOGI, open(os.path.join(OUT, 'logistics.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 after = Counter(x[1] for v in final.values() for x in v)
 
 L = [f'# Αναφορά ανανέωσης καταλόγου · {time.strftime("%Y-%m-%d %H:%M")}', '',
