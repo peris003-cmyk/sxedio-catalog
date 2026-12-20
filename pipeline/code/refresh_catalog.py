@@ -189,6 +189,10 @@ for u in cand:
     if len(u) > 15: LOGI.setdefault(f'{u[0]}|{u[1]}', [u[14], u[15]])
 LOGI = {k: v for k, v in LOGI.items() if tuple(k.split('|', 1)) in have and (v[0] or v[1])}
 json.dump(LOGI, open(os.path.join(OUT, 'logistics.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+# v35 · feed_attrs.json: "έμπορος|κωδικός" → [colour, custom] ΑΥΤΟΥΣΙΑ από το feed (πηγή για το attributes.py: χρώμα από `colour`, υλικό από `custom`)
+FATTR = {f'{m}|{i}': [str(r.get('colour') or '').strip()[:60], str(r.get('custom') or '').strip()[:80]] for (m, i), r in seen.items()}
+FATTR = {k: v for k, v in FATTR.items() if v[0] or v[1]}
+json.dump(FATTR, open(os.path.join(OUT, 'feed_attrs.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 after = Counter(x[1] for v in final.values() for x in v)
 
 L = [f'# Αναφορά ανανέωσης καταλόγου · {time.strftime("%Y-%m-%d %H:%M")}', '',
