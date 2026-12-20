@@ -1,57 +1,4 @@
 {
- "VidaXL.gr": {
-  "rows": 333648,
-  "fill_pct": {
-   "product_id": 100.0,
-   "barcode": 0.0,
-   "part_number": 100.0,
-   "model_name": 0.0,
-   "product_name": 100.0,
-   "description": 100.0,
-   "category": 100.0,
-   "brand_name": 100.0,
-   "site_url": 100.0,
-   "tracking_url": 100.0,
-   "thumb_url": 0.0,
-   "image_url": 100.0,
-   "extra_images": 0.0,
-   "in_stock": 0.0,
-   "availability": 100.0,
-   "currency": 0.0,
-   "price": 100.0,
-   "full_price": 0.0,
-   "discount": 0.0,
-   "times_bought": 0.0,
-   "program_id": 100.0,
-   "program_name": 100.0,
-   "size": 99.3,
-   "colour": 0.0,
-   "custom": 100.0,
-   "shipping": 0.0,
-   "gtin": 100.0
-  },
-  "samples": {
-   "custom": [
-    "8721158348418,Πολυεστέρας",
-    "8721158348432,Πολυεστέρας"
-   ],
-   "size": [
-    "65 x 150 εκ",
-    "75 x 150 εκ"
-   ],
-   "availability": [
-    "in stock"
-   ],
-   "gtin": [
-    "8721158348418",
-    "8721158348432"
-   ],
-   "part_number": [
-    "4014540",
-    "4014542"
-   ]
-  }
- },
  "designdrops": {
   "rows": 175071,
   "fill_pct": {
@@ -85,15 +32,15 @@
   },
   "samples": {
    "colour": [
-    "BEIGE",
-    "DARK BLUE"
+    "BLACK",
+    "WHITE"
    ],
    "custom": [
     "new"
    ],
    "size": [
-    "Υπέρδιπλo",
-    "Μονό"
+    "Τετράγωνο",
+    "Στρόγγυλο"
    ],
    "availability": [
     "In Stock"
@@ -101,7 +48,7 @@
   }
  },
  "Katoikein": {
-  "rows": 22563,
+  "rows": 22553,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -127,26 +74,26 @@
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
-   "custom": 94.7,
+   "custom": 94.6,
    "shipping": 0.0,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
     "0.00kg",
-    "0.35kg"
+    "7.00kg"
    ],
    "availability": [
     "Παράδοση σε 4 - 10 ημέρες"
    ],
    "part_number": [
-    "641094",
-    "641131"
+    "644927",
+    "645603"
    ]
   }
  },
  "EasyU": {
-  "rows": 18282,
+  "rows": 18273,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -154,7 +101,7 @@
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 99.6,
-   "category": 91.0,
+   "category": 91.1,
    "brand_name": 99.9,
    "site_url": 100.0,
    "tracking_url": 100.0,
@@ -166,7 +113,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 14.2,
+   "discount": 14.3,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -182,12 +129,12 @@
     "2-3 εργάσιμες"
    ],
    "discount": [
-    "6.01",
-    "2.94"
+    "6",
+    "6.01"
    ],
    "part_number": [
-    "04491",
-    "09052"
+    "902263",
+    "913326"
    ]
   }
  },
@@ -254,7 +201,7 @@
   }
  },
  "La Redoute": {
-  "rows": 24526,
+  "rows": 24496,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -286,36 +233,36 @@
   },
   "samples": {
    "colour": [
-    "ΚΟΚΚΙΝΟ",
-    "ΜΠΕΖ"
+    "ΓΚΡΙ",
+    "ΡΟΖ"
    ],
    "custom": [
-    ",3614852623996",
-    ",3614856149201"
+    ",3613958706817",
+    ",3614856066416"
    ],
    "model_name": [
-    "AM.PM",
-    "La Redoute Interieurs"
+    "La Redoute Interieurs",
+    "La Redoute Collections"
    ],
    "size": [
-    "3 θέσεις",
-    "250x140 cm, 350x140 cm, 180x140 cm"
+    "85x185 cm",
+    "One size"
    ],
    "availability": [
-    "Παράδοση έως 30 ημέρες",
-    "Διαθέσιμο από 7 έως 12 ημέρες"
+    "Διαθέσιμο από 7 έως 12 ημέρες",
+    "Παράδοση έως 30 ημέρες"
    ],
    "discount": [
-    "35,01",
-    "35,02"
+    "20,00",
+    "30,02"
    ],
    "gtin": [
-    "3614852623996",
-    "3614856149201"
+    "3613958706817",
+    "3614856066416"
    ],
    "part_number": [
-    "3614852623996",
-    "3614856149201"
+    "3613958706817",
+    "3614856066416"
    ]
   }
  },
@@ -352,86 +299,21 @@
   },
   "samples": {
    "availability": [
-    "Αποστολή σε 4 - 10 ημέρες",
-    "Αποστολή σε 3 - 7 ημέρες"
+    "Αποστολή σε 3 - 7 ημέρες",
+    "Ύφασμα: 5 ημέρες (Με ραφή: 15-25 ημέρες)"
    ],
    "discount": [
-    "15",
+    "30",
     "20"
    ],
    "part_number": [
-    "PRS010183",
-    "101401"
-   ]
-  }
- },
- "Dendron": {
-  "rows": 5772,
-  "fill_pct": {
-   "product_id": 100.0,
-   "barcode": 100.0,
-   "part_number": 100.0,
-   "model_name": 0.0,
-   "product_name": 100.0,
-   "description": 100.0,
-   "category": 100.0,
-   "brand_name": 100.0,
-   "site_url": 100.0,
-   "tracking_url": 100.0,
-   "thumb_url": 0.0,
-   "image_url": 100.0,
-   "extra_images": 49.5,
-   "in_stock": 100.0,
-   "availability": 100.0,
-   "currency": 0.0,
-   "price": 100.0,
-   "full_price": 100.0,
-   "discount": 5.1,
-   "times_bought": 0.0,
-   "program_id": 100.0,
-   "program_name": 100.0,
-   "size": 83.9,
-   "colour": 100.0,
-   "custom": 100.0,
-   "shipping": 96.9,
-   "gtin": 0.0
-  },
-  "samples": {
-   "colour": [
-    "Μονόχρωμο",
-    "Λευκό"
-   ],
-   "custom": [
-    "1.50kg,4.90,6",
-    "20.50kg,0.00,3"
-   ],
-   "size": [
-    "27.5x19.5x0cm",
-    "66x66x210cm"
-   ],
-   "shipping": [
-    "4,90",
-    "10,00"
-   ],
-   "availability": [
-    "Άμεσα διαθέσιμο - Παράδοση σε 1 - 3 ημέρες"
-   ],
-   "discount": [
-    "10",
-    "20"
-   ],
-   "barcode": [
-    "8015361410551",
-    "8015361348328"
-   ],
-   "part_number": [
-    "635966",
-    "418012"
+    "FR-7140L15",
+    "FR-8840L15"
    ]
   }
  },
  "24home.gr": {
-  "rows": 25221,
+  "rows": 25224,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -463,35 +345,35 @@
   },
   "samples": {
    "colour": [
-    "Πορτοκαλί",
-    "Μπλε"
+    "Πετρόλ",
+    "Μπεζ"
    ],
    "custom": [
-    ",ΛΕΥΚΑ ΕΙΔΗ&gt;Υπνοδωμάτιο&gt;Κουβερλί Διπλά - Υπέρδιπλα,10",
-    ",ΕΠΙΠΛΑ&gt;Σαλόνι&gt;Τραπεζάκια Σαλονιού,5"
+    ",ΚΟΥΖΙΝΑ&gt;Μαχαιροπήρουνα,39",
+    ",ΚΟΥΖΙΝΑ&gt;Είδη Σερβιρίσματος&gt;Μπωλ - Ντιπ,98"
    ],
    "model_name": [
-    "Guy Laroche",
-    "PAKO WORLD"
+    "OKUS",
+    "WM COLLECTION"
    ],
    "size": [
-    "40CM",
-    "45CM"
+    "200ml",
+    "345ml"
    ],
    "shipping": [
     "3,00"
    ],
    "availability": [
     "Διαθέσιμο από 4 έως 6 ημέρες",
-    "Διαθέσιμο από 7 έως 12 ημέρες"
+    "Άμεσα διαθέσιμο"
    ],
    "discount": [
-    "30",
+    "20",
     "15"
    ],
    "part_number": [
-    "5206480698453",
-    "5206480698200"
+    "porto-set-30",
+    "N17278-platin-bowl"
    ]
   }
  },
@@ -528,20 +410,20 @@
   },
   "samples": {
    "custom": [
-    "3.00,0.06 kg",
-    "3.00,0.05 kg"
+    "0.00,8.00 kg",
+    "3.00,8.00 kg"
    ],
    "shipping": [
     "3,00",
-    "14,00"
+    "1,50"
    ],
    "discount": [
-    "20.16",
-    "30.00"
+    "16.00",
+    "30.05"
    ],
    "part_number": [
-    "27066",
-    "27067"
+    "62/10/200",
+    "120-157"
    ]
   }
  },
@@ -578,20 +460,20 @@
   },
   "samples": {
    "custom": [
-    "6.000000 kg",
-    "0.200000 kg"
+    "1.000000 kg",
+    "1.300000 kg"
    ],
    "availability": [
     "Διαθέσιμο από 1 έως 3 ημέρες",
     "Άμεσα διαθέσιμο"
    ],
    "barcode": [
-    "6900933501374",
-    "6900901700655"
+    "7736635767522",
+    "7735805767522"
    ],
    "part_number": [
-    "a385d7d1e52d",
-    "6900933501374"
+    "MG50859",
+    "MG25641-4"
    ]
   }
  }
