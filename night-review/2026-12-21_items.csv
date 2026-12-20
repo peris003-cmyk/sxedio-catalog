@@ -1,0 +1,769 @@
+id,title,queue_reason,proposal,type,pieces,seats,w,d,h,dimension_snippet,confidence,note,rule
+24home.gr|286234,Πολυθρόνα Deraby pakoworld στοιβαζόμενη terracotta μέταλλο 56x45.5x83εκ (Σετ 2 Τεμάχια) - PAKO WORLD - 218-000045,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,56,45.5,83,56x45.5x83,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|286227,Πολυθρόνα Deraby pakoworld στοιβαζόμενη μαύρο μέταλλο 56x45.5x83εκ (Σετ 2 Τεμάχια) - PAKO WORLD - 218-000043,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,56,45.5,83,56x45.5x83,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|286220,Πολυθρόνα Federal pakoworld στοιβαζόμενη μαύρο μέταλλο 57x58x81.5εκ (Σετ 4 Τεμάχια) - PAKO WORLD - 218-000055,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,4,,58,57,81.5,57x58x81.5,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|286051,Πολυθρόνα Vista pakoworld στοιβαζόμενη αλουμίνιο σε ανθρακί απόχρωση 62x60x84εκ (Σετ 2 Τεμάχια) - PAKO WORLD - 404-000008,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,62,60,84,62x60x84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|286053,Πολυθρόνα Vista pakoworld στοιβαζόμενη αλουμίνιο σε λευκή απόχρωση 62x60x84εκ (Σετ 2 Τεμάχια) - PAKO WORLD - 404-000006,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,62,60,84,62x60x84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|286052,Πολυθρόνα Vista pakoworld στοιβαζόμενη αλουμίνιο σε μπεζ απόχρωση 62x60x84εκ (Σετ 2 Τεμάχια) - PAKO WORLD - 404-000007,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,62,60,84,62x60x84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|286055,Πολυθρόνα Weave pakoworld στοιβαζόμενη αλουμίνιο σε ανθρακί -pe σχοινί σε φυσική απόχρωση 57x63x86εκ (Σετ 2 Τεμάχια) - PAKO WORLD - 404-000011,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,63,57,86,57x63x86,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|286054,Πολυθρόνα Weave pakoworld στοιβαζόμενη αλουμίνιο-pe σχοινί σε μπεζ απόχρωση 57x63x86εκ (Σετ 2 Τεμάχια) - PAKO WORLD - 404-000010,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,63,57,86,57x63x86,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+24home.gr|263061,Τραπέζι Tinnie pakoworld σετ 2τεμ teak ξύλο σε φυσική απόχρωση - PAKO WORLD - 343-000027,σετ: η περιγραφή δεν αναφέρει καρέκλες,EXCLUDE,Τραπέζι,,1,,,,,high,dining set without table dimensions (founder rule),
+24home.gr|287116,Τραπεζαρία Moraja Deraby I pakoworld σετ 3τεμ μαύρο μέταλλο 70x70x73εκ - PAKO WORLD - 200-001691,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,73,70x70x73,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|287119,Τραπεζαρία Moraja Deraby pakoworld σετ 3τεμ μαύρο μέταλλο 70x70x73εκ - PAKO WORLD - 200-001689,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,73,70x70x73,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|286525,Τραπεζαρία Moraja Deraby pakoworld σετ 5τεμ κρεμ μέταλλο 140x80x72εκ - PAKO WORLD - 200-001683,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,5,4,140,80,72,140x80x72,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|286520,Τραπεζαρία Moraja Deraby pakoworld σετ 5τεμ μαύρο μέταλλο 140x80x72εκ - PAKO WORLD - 200-001680,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,5,4,140,80,72,140x80x72,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|286523,Τραπεζαρία Moraja Deraby Ι pakoworld σετ 5τεμ μαύρο μέταλλο 140x80x72εκ - PAKO WORLD - 200-001682,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,5,4,140,80,72,140x80x72,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|287130,Τραπεζαρία Moraja Federal pakoworld σετ 3τεμ μαύρο μέταλλο 70x70x73εκ - PAKO WORLD - 200-001690,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,73,70x70x73,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|286516,Τραπεζαρία Moraja Federal pakoworld σετ 5τεμ κρεμ μέταλλο 140x80x72εκ - PAKO WORLD - 200-001684,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,5,4,140,80,72,140x80x72,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|286526,Τραπεζαρία Moraja Federal pakoworld σετ 5τεμ μαύρο μέταλλο 140x80x72εκ - PAKO WORLD - 200-001681,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,5,4,140,80,72,140x80x72,high,"table dims in title; chair names (Deraby/Federal) are models, so «description has no chairs» is a false block",R8
+24home.gr|262519,Ξαπλώστρα Jaipur pakoworld αλουμίνιο λευκό-textilene λευκό - PAKO WORLD - 152-000010,χωρίς διαστάσεις,EXCLUDE,Σεζλόνγκ / ξαπλώστρα,1,,,,,,high,no usable dimensions in title or description,
+Agiovlasitishome|LBR-27-0217,Liberta - Maison NADIN Σετ των 2 Πολυθρόνα Off White 79.5x70x74cm 27-0217,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,79.5,70,74,79.5x70x74,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+EasyU|1657700,Τραπεζαρία Mercon Crossie σετ 3τεμ ανθρακί PP Φ60x75εκ,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,75,φ60x75,medium,round table Φ×H in title,R8
+EasyU|1652460,Τραπεζαρία Mercon Hush σετ 3τεμ cappuccino PP Φ60x75εκ,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,75,φ60x75,medium,round table Φ×H in title,R8
+EasyU|1652458,Τραπεζαρία Mercon Zoi σετ 3τεμ ανθρακί PP Φ60x75εκ,σετ: η περιγραφή δεν αναφέρει καρέκλες,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,75,φ60x75,medium,round table Φ×H in title,R8
+EasyU|1454088,Καρέκλα Bistro μεταλλική αναδιπλούμενη σε απόχρωση terracotta 42x46x82εκ - 2 ΤΕΜ,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Καρέκλα,2,,46,42,82,42x46x82,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+EasyU|1595313,Σετ 3τμχ Nextdeco Curves PP UV protection κίτρινο,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1595307,Σετ 3τμχ Nextdeco Curves PP UV protection κοραλί,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1595311,Σετ 3τμχ Nextdeco Curves PP UV protection πράσινο,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1595309,Σετ 3τμχ Nextdeco Fiona PP UV protection μπλε,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1595312,Σετ 3τμχ Nextdeco Urban PP UV protection πράσινο,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1463184,Σετ 3τμχ Nextdeco μεταλλικό κίτρινο Υ82εκ.,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,71,Τραπέζι: Φ60xΥ71,high,table dims from description,R7
+EasyU|1463186,Σετ 3τμχ Nextdeco μεταλλικό πράσινο Υ82εκ.,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,71,Τραπέζι: Φ60xΥ71,high,table dims from description,R7
+EasyU|1595310,Σετ 5τμχ Nextdeco Curves PP UV protection κίτρινο,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,4,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1595305,Σετ 5τμχ Nextdeco Curves PP UV protection πράσινο,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,4,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1595304,Σετ 5τμχ Nextdeco Fiona PP UV protection μπλε,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,4,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1595306,Σετ 5τμχ Nextdeco Urban PP UV protection πράσινο,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,4,,,,,high,dining set without table dimensions (founder rule),
+EasyU|1298165,Τραπεζαρία Albero-Lindaria πτυσσόμενη σετ 3τεμ μέταλλο σε ανθρακί απόχρωση,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+EasyU|966090,Τραπεζαρία Ensure-Calan σετ 5τεμ μέταλλο-textilene καφέ,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,4,,,,,high,dining set without table dimensions (founder rule),
+EasyU|966763,Ξαπλώστρα Jaipur αλουμίνιο λευκό-textilene λευκό,χωρίς διαστάσεις,EXCLUDE,Σεζλόνγκ / ξαπλώστρα,1,,,,,,high,no usable dimensions in title or description,
+EasyU|1478109,Πολυθρόνα Naoki μαύρο μέταλλο-pe φυσικό,χωρίς διαστάσεις,EXCLUDE,Πολυθρόνα,1,,,,,,high,no usable dimensions in title or description,
+EasyU|967157,Πολυθρόνα Pino αλουμίνιο λευκό-textilene γκρι,χωρίς διαστάσεις,EXCLUDE,Πολυθρόνα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|225310,Πολυθρόνα Πούφ Με Αδιάβροχο Ύφασμα 100 x 90 x 72(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,100,90,72,100 x 90 x 72,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|225320,Πολυθρόνα Πούφ Με Αδιάβροχο Ύφασμα 100 x 90 x 85(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,100,90,85,100 x 90 x 85,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|213728,Πολυθρόνα Πούφ Με Αδιάβροχο Ύφασμα 150 x 75 x 30(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,150,75,30,150 x 75 x 30,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|22530,Πολυθρόνα Πούφ Με Αδιάβροχο Ύφασμα 75 x 75 x 35(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,75,75,35,75 x 75 x 35,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|213730,Πολυθρόνα Πούφ Με Αδιάβροχο Ύφασμα 75 x 75 x 35(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,75,75,35,75 x 75 x 35,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|213729,Πολυθρόνα Πούφ Με Αδιάβροχο Ύφασμα 75 x 75 x 35/70(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,75,75,70,75 x 75 x 35/70,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|22529,Πολυθρόνα Πούφ Με Μπλέ Αδιάβροχο Ύφασμα 75 x 75 x 35/70(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,75,75,70,75 x 75 x 35/70,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|22528,Πολυθρόνα Πούφ Με Μώβ Αδιάβροχο Ύφασμα 150 x 75 x 30(H)cm,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,150,75,30,150 x 75 x 30,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+Katoikein|JRD1376,Μεταλλική Πολυθρόνα - Σκαμπώ Με Μαξιλάρι Royalty 60 x 46 x 86(h)cm,δύο τύποι: armchair+stool,ACCEPT,Πολυθρόνα,1,,60,46,86,60 x 46 x 86,medium,«Πολυθρόνα - Σκαμπώ» Royalty: armchair with arms; «σκαμπώ» is a style word,
+Katoikein|JRD1375,Μεταλλικός Καναπές - Σκαμπό 2 Θέσεων Royalty 113 x 44 x 48/84(h)cm,δύο τύποι: stool+sofa,NEEDS FOUNDER,Καναπές,1,,113,44,84,113 x 44 x 48/84,medium,metal 2-seat «Καναπές - Σκαμπό» 113×44×48/84: depth 44 → Καναπές or Παγκάκι?,
+Katoikein|223881,"ALABAMA Τραπεζαρία Αλουμινίου Με Ξύλο Teak ,Σέτ 5 Τεμαχίων 180 x 90cm",σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,4,,,,,medium,dining set: table has only 2 numbers (180 x 90cm); confirm table height/shape,
+Katoikein|186498,IPANEMA Τραπεζαρία Αλουμινίου Με Κορδόνι Σετ 5 Τεμαχίων 160 x 90cm,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,160,90,75,Διάσταση: 160 x 90 x 75(h)cm,high,table dims from description,R7
+Katoikein|22470,KARDITSA Τραπεζαρία Αλουμινίου Σετ 7 Τεμαχίων Με Ξύλο Teak 180 x 100cm,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,7,6,180,100,75,Διαστάσεις: 180 x 100 x 75(h)cm,high,table dims from description,R7
+Katoikein|223880,"LOUIS Τραπεζαρία Αλουμινίου Με Επιφάνεια Compact Hpl ,Σετ 5 Τεμαχίων",σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,4,,,,,medium,"«Διάσταση Τραπεζιού: 120 x 75 (H)»: 2 numbers, shape not stated (round Φ120?)",
+Katoikein|203456,"Rattan Τραπεζαρία Κήπου Με Αλουμίνιο Σκελετό ,Σετ 5 Τεμαχίων 108 x 77(H)cm",σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,4,108,108,77,Στρογγυλό Τραπέζι Διαστάσεις: 108 x 77(H)cm,medium,round table Φ108 × H77 (H labelled): accept as round set? seats 4,R9
+Katoikein|203458,"Rattan Τραπεζαρία Κήπου Σετ 7 Τεμαχίων ,Με Αλουμίνιο Σκελετό 160(W) x 90(L) x 74(H)cm",σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,7,6,160,90,74,160(W) x 90(L) x 74,high,table dims in title,R8
+Katoikein|223877,"SIENNA Τραπεζαρία Αλουμινίου ,Σετ 5 Τεμαχίων",σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,160,90,74,Διάσταση Τραπεζιού: 160 x 90 x 74,high,table dims from description,R7
+Katoikein|223883,"SIFINOS Τραπεζαρία Σετ 7 Τεμαχίων ,Με Αλουμίνιο Σκελετό 160 x 90cm",σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,7,6,160,90,75,Διάσταση : 160 x 90 x 75(h)cm,high,table dims from description,R7
+Katoikein|20.9985,Σετ Τραπεζαρίας 5τμχ Vegas Air XL Taupe 100X100/140εκ.,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,4,,,,,medium,dining set: table has only 2 numbers (100X100); confirm table height/shape,
+Katoikein|165437,"Τραπεζαρία Rattan Σετ 5 Τεμαχίων ,Με Αλουμίνιο Σκελετό 120 x 75cm",σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,4,120,120,75,Στρογγυλό Τραπέζι Με Τζάμι Διάσταση : 120 x 75(H)cm,medium,"round table Φ120 × H75 (H labelled), seats 4",R9
+Katoikein|202690,"Τραπεζαρία Rattan Σετ 7 Τεμαχίων ,Με Αλουμίνιο Σκελετό ,200 x 100cm",σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,7,6,200,100,78,Διάσταση : 200 x 100 x 78(h)cm,high,table dims from description,R7
+Katoikein|223922,ALABAMA Πολυθρόνα Αλουμινίου Με Διάτρητο Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,62,56.5,89,56.5(W) x 62(D) x 89(H),high,dims from description,R5
+Katoikein|34.0134,Adel ξαπλωστρα blue τεχτ αλουμινιου 25χ25,χωρίς διαστάσεις,EXCLUDE,Σεζλόνγκ / ξαπλώστρα,1,,,,,,high,"«25χ25» and 25×25×1,5 are the frame tube profile, not product size — no usable dimensions",
+Katoikein|186489-2,BONDI Καναπές Αλουμινίου 2 Θέσεων,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,145,75,79,145(w) x 75(d) x 79(h),high,dims from description,R5
+Katoikein|186489,BONDI Καναπές Αλουμινίου 3 Θέσεων,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,210,75,79,210(w) x 75(d) x 79(h),high,dims from description,R5
+Katoikein|41.0201,Bold/p λευκη(σ6)καρεκλα πτυσσ/νη,χωρίς διαστάσεις,EXCLUDE,Καρέκλα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|20.0931,Casablanca ξαπλωστρα taupe/taupe αλουμ-πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,190,74,31,Διαστάσεις Είδους 74X190X31,high,dims from description,R5
+Katoikein|20.0929,Casablanca ξαπλωστρα white/taupe αλουμ-πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,190,74,31,Διαστάσεις Είδους 74X190X31,high,dims from description,R5
+Katoikein|20.0928,Casablanca ξαπλωστρα white/white αλουμ-πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,190,74,31,Διαστάσεις Είδους 74X190X31,high,dims from description,R5
+Katoikein|06.8080,DENIM ΑΝΘΡΑΚΙ 120Χ70εκ. ΜΕΤΑΛΛΙΚΟ ΤΡΑΠΕΖΙ,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,120,70,72,Διαστάσεις // 120X70X72,high,dims from description,R5
+Katoikein|06.8081,DENIM ΑΝΘΡΑΚΙ 140Χ80εκ. ΜΕΤΑΛΛΙΚΟ ΤΡΑΠΕΖΙ,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (140Χ80εκ): confirm height/footprint on merchant site,
+Katoikein|251427,Dark Grey Ανακλινόμενη Ξαπλώστρα 5 Θέσεων Πολυπροπυλένιου Με Uv Προστασία Και Διάτρητο Ύφασμα,χωρίς διαστάσεις,NEEDS FOUNDER,Σεζλόνγκ / ξαπλώστρα,1,,190,69,315,190(L) x 69(W) x 315(H),medium,height 315.0 cm implausible for a lounger (typo? 31.5?),R5
+Katoikein|251446,Dark Grey Τραπέζι Πολυπροπυλένιου Με UV Προστασία 72 x 72cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (72 x 72cm): confirm height/footprint on merchant site,
+Katoikein|251430,Dark Grey Τραπέζι Πολυπροπυλένιου Με UV Προστασία 80 x 80cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (80 x 80cm): confirm height/footprint on merchant site,
+Katoikein|20.0772,Helen dark grey καρεκλα πολ/νιου,χωρίς διαστάσεις,EXCLUDE,Καρέκλα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|20.0775,Helen marsala καρεκλα πολ/νιου,χωρίς διαστάσεις,EXCLUDE,Καρέκλα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|20.0773,Helen taupe καρεκλα πολ/νιου,χωρίς διαστάσεις,EXCLUDE,Καρέκλα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|20.0889,Helen πτυσ/νη marsala καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,47,42,83,Διαστάσεις Είδους 42X47X83,high,dims from description,R5
+Katoikein|223921,LOUIS Πολυθρόνα Αλουμινίου Με Διάτρητο Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,62,56.5,89,56.5(W) x 62(D) x 89(H),high,dims from description,R5
+Katoikein|223923,MONICA Πολυθρόνα Αλουμινίου Με Διάτρητο Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,63,57,90,57(W) x 63(D) x 90(H),high,dims from description,R5
+Katoikein|20.0139,Maya καρεκλα taupe πολ/νιου,χωρίς διαστάσεις,EXCLUDE,Καρέκλα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|11.1618,Oscar black velvet υφασμα καρεκλα μεταλλικη,χωρίς διαστάσεις,NEEDS FOUNDER,Καρέκλα,1,,51,43,90,Διαστάσεις Είδους 43Χ51Χ50-90,low,«43Χ51Χ50-90»: height range 50-90 — gas-lift adjustable chair/stool or seat/back heights?,R5
+Katoikein|11.1617,Oscar grey velvet υφασμα καρεκλα μεταλλικη,χωρίς διαστάσεις,NEEDS FOUNDER,Καρέκλα,1,,51,43,90,Διαστάσεις Είδους 43Χ51Χ50-90,low,«43Χ51Χ50-90»: height range 50-90 — gas-lift adjustable chair/stool or seat/back heights?,R5
+Katoikein|20.0077,Pacific πολυθρονα black/black πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,62,57,90,ΔΙΑΣΤΑΣΕΙΣ:57X62X44/90,high,dims from description,R5
+Katoikein|20.0078,Pacific πολυθρονα dove grey/dove grey πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,62,57,90,ΔΙΑΣΤΑΣΕΙΣ:57X62X44/90,high,dims from description,R5
+Katoikein|20.0075,Pacific πολυθρονα white/white πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,62,57,90,ΔΙΑΣΤΑΣΕΙΣ:57X62X44/90,high,dims from description,R5
+Katoikein|213717,Rattan Κουνιστή Καρέκλα Με Μεταλλική Βάση,χωρίς διαστάσεις,NEEDS FOUNDER,Κούνια,1,,150,69,135,150(W) x 69(D) x 135(H),medium,swing 150×69×135 + stand 175×118×180: use stand footprint?,R5
+Katoikein|23891,SIENNA Γκρί Πολυθρόνα Αλουμινίου Με Διάτρητο Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,62,56.5,89,56.5(w) x 62(d) x 89(h),high,dims from description,R5
+Katoikein|223919,SIENNA Λευκή Πολυθρόνα Αλουμινίου Με Διάτρητο Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,62,56.5,89,56.5(w) x 62(d) x 89(h),high,dims from description,R5
+Katoikein|251428,Taupe Ανακλινόμενη Ξαπλώστρα 5 Θέσεων Πολυπροπυλένιου Με Uv Προστασία Και Διάτρητο Ύφασμα,χωρίς διαστάσεις,NEEDS FOUNDER,Σεζλόνγκ / ξαπλώστρα,1,,190,69,315,190(L) x 69(W) x 315(H),medium,height 315.0 cm implausible for a lounger (typo? 31.5?),R5
+Katoikein|251448,Taupe Τραπέζι Πολυπροπυλένιου Με UV Προστασία 72 x 72cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (72 x 72cm): confirm height/footprint on merchant site,
+Katoikein|24.0006,Texas καρεκλα μαυρη ματ μεταλλικη,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51.5,45,84,ΔΙΑΣΤΑΣΕΙΣ:51.5Χ45Χ84,high,dims from description,R5
+Katoikein|223920,VICTORIAN Πολυθρόνα Αλουμινίου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,67,57,77,57(W) X 67(D) X 77(H),high,dims from description,R5
+Katoikein|02.0026,ΑΚΟΥΑ ΞΑΠΛΩΣΤΡΑ ΠΛΑΣΤΙΚΗ 64Χ187εκ.,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,187,50,30,ΔΙΑΣΤΑΣΕΙΣ:50Χ187Χ30,high,dims from description,R5
+Katoikein|24.0206,ΑΛΜΑ 70Χ70εκ. ΑΝΘΡΑΚΙ ΤΡΑΠΕΖΙ ΜΕΤΑΛΛΙΚΟ ΠΤΥΣ/ΝΟ,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,70,70,73,ΔΙΑΣΤΑΣΕΙΣ:70Χ70Χ73,high,dims from description,R5
+Katoikein|191525,Αγαλβάνιστη Μεταλλική Ανακλινόμενη Ξαπλώστρα 5 Θέσεων Με Ξύλο Πεύκο,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,192,60,35,192(L) x 60(W) x 35(H),high,dims from description,R5
+Katoikein|4635,Αγαλβάνιστη Μεταλλική Στοιβαζόμενη Πολυθρόνα Pollywood,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,56,54,90,56(D) x 54(W) x 90(H),high,dims from description,R5
+Katoikein|186511,Αγαλβάνιστη Μεταλλική Στοιβαζόμενη Πολυθρόνα Με Κάθισμα Ψάθα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,53,49,89,53(w) x 49(d) x 89(h),high,dims from description,R5
+Katoikein|4637,Αγαλβάνιστη Στοιβαζόμενη Μεταλλική Πολυθρόνα Pollywood,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,56,54,90,56(D) x 54(W) x 90(H),high,dims from description,R5
+Katoikein|191520,Αγαλβάνιστη Στοιβαζόμενη Μεταλλική Πολυθρόνα Με Διάτρητο Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,55,54,90,54(w) x 55(d) x 90(h),high,dims from description,R5
+Katoikein|SM-T1101-60-Α,Αγαλβάνιστο Τετράγωνο Μεταλλικό Τραπέζι 60 x 60cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (60 x 60cm): confirm height/footprint on merchant site,
+Katoikein|186781,Αγαλβάνιστο Τετράγωνο Τραπέζι Μπάρ Με Μεταλλικό Σκελετό 70 x 70cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι μπαρ,1,,,,,,medium,only 2 numbers in title (70 x 70cm): confirm height/footprint on merchant site,
+Katoikein|20.0326,Αιρ red καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,50,82,ΔΙΑΣΤΑΣΕΙΣ:50Χ60Χ82,high,dims from description,R5
+Katoikein|22466,"Ανακλινόμενη Ξαπλώστρα 5 Θέσεων Με Γκρί Διάτρητο Ύφασμα , Σκελετό Αλουμινίου",χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,195,64,30,195(L) x 64(W) x 30(H),high,dims from description,R5
+Katoikein|213727,Ανακλινόμενη Ξαπλώστρα 5 Θέσεων Με Γκρί Διάτρητο Ύφασμα Και Σκελετό Αλουμινίου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,192,60,35,192(L) x 60(W) x 35(H),high,dims from description,R5
+Katoikein|203482,Ανακλινόμενη Ξαπλώστρα Pollywood 5 Θέσεων Με Αλουμίνιο Σκελετό,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,196,63,38,196(L) x 63(W) x 38(H),high,dims from description,R5
+Katoikein|203484,Ανακλινόμενη Ξαπλώστρα Pollywood 5 Θέσεων Με Αλουμίνιο Σκελετό,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,196,63,38,196(L) x 63(W) x 38(H),high,dims from description,R5
+Katoikein|203480,Ανακλινόμενη Ξαπλώστρα Pollywood 5 Θέσεων Με Αλουμίνιο Σκελετό,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,196,63,38,196(L) x 63(W) x 38(H),high,dims from description,R5
+Katoikein|176211,"Ανακλινόμενη Ξαπλώστρα Αλουμινίου Με Rattan,Με Ρόδες Και Μαξιλάρι",χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,210,70,98,Διάστασεις : 210 x 70 x 40/98,high,dims from description,R5
+Katoikein|186497,Ανακλινόμενη Ξαπλώστρα Αλουμινίου Με Κορδόνι Και Με Μαξιλάρι,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,210,70,98,210(w) x 70(d) x 40/98(h),high,dims from description,R5
+Katoikein|20.0571,ΒΕΓΚΑΣ WHITE 100X100/140εκ. ΕΠΕΚΤ.ΤΡΑΠΕΖΙ ΠΟΛ/ΝΙΟΥ,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (100X100): confirm height/footprint on merchant site,
+Katoikein|32.0042,Βιβι black/amber transp.καρεκλα,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,42,85,ΔΙΑΣΤΑΣΕΙΣ:42X50X85,high,dims from description,R5
+Katoikein|32.0051,Βιβι white/clear transp.καρεκλα,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,42,85,ΔΙΑΣΤΑΣΕΙΣ:42X50X85,high,dims from description,R5
+Katoikein|191518,Γαλβανισμένη Μεταλλική Πολυθρόνα Κήπου,χωρίς διαστάσεις,EXCLUDE,Πολυθρόνα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|191531,Γαλβανισμένη Μεταλλική Στοιβαζόμενη Καρέκλα Κήπου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,64,58,89,58(w) x 64(d) x 89(h),high,dims from description,R5
+Katoikein|186823,Γαλβανισμένη Μεταλλική Στοιβαζόμενη Πολυθρόνα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,55,89,Διάστασεις: 55 x 58 x 89(h),high,dims from description,R5
+Katoikein|SM-T1101-80/120-B,Γαλβανισμένο Μεταλλικό Παραλ/μο Τραπέζι 120 x 80cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (120 x 80cm): confirm height/footprint on merchant site,
+Katoikein|SM-T1101-80/120-W,Γαλβανισμένο Παραλ/μο Μεταλλικό Τραπέζι 120 x 80cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (120 x 80cm): confirm height/footprint on merchant site,
+Katoikein|SM-T1101-60-B,Γαλβανισμένο Τετράγωνο Μεταλλικό Τραπέζι 60 x 60cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (60 x 60cm): confirm height/footprint on merchant site,
+Katoikein|32.0019,Ελιζαμπεθ amber transp. καρεκλα,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,47,90,ΔΙΑΣΤΑΣΕΙΣ:47X50X90,high,dims from description,R5
+Katoikein|32.0022,Ελιζαμπεθ ρινκ transp. καρεκλα,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,46,87,ΔΙΑΣΤΑΣΕΙΣ:46Χ53Χ87,high,dims from description,R5
+Katoikein|20.0323,"Καρέκλα AIR BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,50,82,ΔΙΑΣΤΑΣΕΙΣ:50Χ60Χ82,high,dims from description,R5
+Katoikein|20.0324,"Καρέκλα AIR DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,50,82,ΔΙΑΣΤΑΣΕΙΣ:50Χ60Χ82,high,dims from description,R5
+Katoikein|20.0325,"Καρέκλα AIR DOVE GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,50,82,ΔΙΑΣΤΑΣΕΙΣ:50Χ60Χ82,high,dims from description,R5
+Katoikein|20.0320,"Καρέκλα AIR WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,50,82,ΔΙΑΣΤΑΣΕΙΣ:50Χ60Χ82,high,dims from description,R5
+Katoikein|20.0360,"Καρέκλα AIR XL BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,57,81,ΔΙΑΣΤΑΣΕΙΣ:57Χ60Χ81,high,dims from description,R5
+Katoikein|20.0361,"Καρέκλα AIR XL DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,57,81,ΔΙΑΣΤΑΣΕΙΣ:57Χ60Χ81,high,dims from description,R5
+Katoikein|20.0362,"Καρέκλα AIR XL DOVE GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,57,81,ΔΙΑΣΤΑΣΕΙΣ:57Χ60Χ81,high,dims from description,R5
+Katoikein|20.0363,"Καρέκλα AIR XL RED, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,57,81,ΔΙΑΣΤΑΣΕΙΣ:57Χ60Χ81,high,dims from description,R5
+Katoikein|20.0357,"Καρέκλα AIR XL WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,57,81,ΔΙΑΣΤΑΣΕΙΣ:57Χ60Χ81,high,dims from description,R5
+Katoikein|20.0364,"Καρέκλα AIR XL YELLOW, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,60,57,81,ΔΙΑΣΤΑΣΕΙΣ:57X60X81,high,dims from description,R5
+Katoikein|20.0019,"Καρέκλα JOSEPHINE BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,ΔΙΑΣΤΑΣΕΙΣ:45X55X92,high,dims from description,R5
+Katoikein|20.0018,"Καρέκλα JOSEPHINE WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,ΔΙΑΣΤΑΣΕΙΣ:45X55X92,high,dims from description,R5
+Katoikein|20.2659,"Καρέκλα JULIETTE BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,48,83,ΔΙΑΣΤΑΣΕΙΣ:48Χ53Χ83,high,dims from description,R5
+Katoikein|20.2658,"Καρέκλα JULIETTE LIGHT GREEN, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,48,83,ΔΙΑΣΤΑΣΕΙΣ:48Χ53Χ83,high,dims from description,R5
+Katoikein|20.2657,"Καρέκλα JULIETTE ORANGE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,48,83,ΔΙΑΣΤΑΣΕΙΣ:48Χ53Χ83,high,dims from description,R5
+Katoikein|20.2655,"Καρέκλα JULIETTE RED, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,48,83,ΔΙΑΣΤΑΣΕΙΣ:48Χ53Χ83,high,dims from description,R5
+Katoikein|20.0427,"Καρέκλα LUCY BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,45,82,ΔΙΑΣΤΑΣΕΙΣ:45Χ53Χ82,high,dims from description,R5
+Katoikein|20.0426,"Καρέκλα LUCY WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,45,82,ΔΙΑΣΤΑΣΕΙΣ:45Χ53Χ82,high,dims from description,R5
+Katoikein|20.0144,"Καρέκλα MAYA BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,44,81,ΔΙΑΣΤΑΣΕΙΣ:44Χ50Χ81,high,dims from description,R5
+Katoikein|20.0146,"Καρέκλα MAYA DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,44,81,ΔΙΑΣΤΑΣΕΙΣ:44Χ50Χ81,high,dims from description,R5
+Katoikein|20.0141,"Καρέκλα MAYA OLIVE GREEN, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,44,81,ΔΙΑΣΤΑΣΕΙΣ:44Χ50Χ81,high,dims from description,R5
+Katoikein|20.0145,"Καρέκλα MAYA SILVER GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,44,81,ΔΙΑΣΤΑΣΕΙΣ:44Χ50Χ81,high,dims from description,R5
+Katoikein|20.0140,"Καρέκλα MAYA WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,44,81,ΔΙΑΣΤΑΣΕΙΣ:44Χ50Χ81,high,dims from description,R5
+Katoikein|20.2672,"Καρέκλα MIO WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,50,47,80,ΔΙΑΣΤΑΣΕΙΣ:47Χ50Χ80,high,dims from description,R5
+Katoikein|20.0159,"Καρέκλα SNOW BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,56,52,83,ΔΙΑΣΤΑΣΕΙΣ:52X56X83,high,dims from description,R5
+Katoikein|20.0158,"Καρέκλα SNOW DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,56,53,83,ΔΙΑΣΤΑΣΕΙΣ:53Χ56Χ83,high,dims from description,R5
+Katoikein|20.0157,"Καρέκλα SNOW DOVE GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,56,52,83,ΔΙΑΣΤΑΣΕΙΣ:52Χ56Χ83,high,dims from description,R5
+Katoikein|20.0065,"Καρέκλα TIFFANY DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,45,85,ΔΙΑΣΤΑΣΕΙΣ:45Χ51Χ85,high,dims from description,R5
+Katoikein|20.0062,"Καρέκλα TIFFANY WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,45,85,ΔΙΑΣΤΑΣΕΙΣ:45Χ51Χ85,high,dims from description,R5
+Katoikein|20.0309,"Καρέκλα VICTOR WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,52,45,85,ΔΙΑΣΤΑΣΕΙΣ:45Χ52Χ85,high,dims from description,R5
+Katoikein|20.0421,"Καρέκλα ΜΟΝΝΑ BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,45,82,ΔΙΑΣΤΑΣΕΙΣ:45Χ53Χ82,high,dims from description,R5
+Katoikein|20.0422,"Καρέκλα ΜΟΝΝΑ DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,45,82,ΔΙΑΣΤΑΣΕΙΣ:45Χ53Χ82,high,dims from description,R5
+Katoikein|20.0425,"Καρέκλα ΜΟΝΝΑ OLIVE GREEN, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,45,82,ΔΙΑΣΤΑΣΕΙΣ:45Χ53Χ82,high,dims from description,R5
+Katoikein|20.0420,"Καρέκλα ΜΟΝΝΑ WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,45,82,ΔΙΑΣΤΑΣΕΙΣ:45Χ53Χ82,high,dims from description,R5
+Katoikein|32.0112,Καρμεν black/clear πολυθρονα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,51,80,ΔΙΑΣΤΑΣΕΙΣ:54X51X80,high,dims from description,R5
+Katoikein|22523,Καφέ Ανακλινόμενη Ξαπλώστρα 5 Θέσεων Με Εκρού Διάτρητο Ύφασμα Και Σκελετό Αλουμινίου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,192,60,35,192(L) x 60(W) x 35(H),high,dims from description,R5
+Katoikein|100200,Κουνια κρεμαστη folegandros cappuccino rattan wicker 2 θεσεων 100200,χωρίς διαστάσεις,NEEDS FOUNDER,Κούνια,1,,150,120,80,διαστάση 150Χ120Χ80,medium,150×120×80 is the nest (Φωλιά); stand height given separately — which footprint to use?,R5
+Katoikein|100300,Κουνια κρεμαστη folegandros ανθρακι rattan wicker 2 θεσεων 100300,χωρίς διαστάσεις,NEEDS FOUNDER,Κούνια,1,,150,120,80,Διαστάσεις // 150Χ120Χ80,medium,150×120×80 is the nest; stand dims separate — which footprint?,R5
+Katoikein|20.0589,Κροσ dark grey καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,51,87,ΔΙΑΣΤΑΣΕΙΣ:51Χ51Χ87,high,dims from description,R5
+Katoikein|20.0590,Κροσ dove grey καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,51,87,ΔΙΑΣΤΑΣΕΙΣ:51Χ51Χ87,high,dims from description,R5
+Katoikein|20.0591,Κροσ olive green καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,51,87,ΔΙΑΣΤΑΣΕΙΣ:51Χ51Χ87,high,dims from description,R5
+Katoikein|20.0587,Κροσ white καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,51,87,ΔΙΑΣΤΑΣΕΙΣ:51Χ51Χ87,high,dims from description,R5
+Katoikein|20.0593,Κροσ xl black πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,51,87,ΔΙΑΣΤΑΣΕΙΣ:57Χ51Χ87,high,dims from description,R5
+Katoikein|20.0596,Κροσ xl olive green πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,51,87,ΔΙΑΣΤΑΣΕΙΣ:57Χ51Χ87,high,dims from description,R5
+Katoikein|251426,Λευκή Ανακλινόμενη Ξαπλώστρα 5 Θέσεων Πολυπροπυλένιου Με Uv Προστασία Και Διάτρητο Ύφασμα,χωρίς διαστάσεις,NEEDS FOUNDER,Σεζλόνγκ / ξαπλώστρα,1,,190,69,315,190(L) x 69(W) x 315(H),medium,height 315.0 cm implausible for a lounger (typo? 31.5?),R5
+Katoikein|20.0417,Λοφτ dark grey πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0419,Λοφτ olive green πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0415,Λοφτ white πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0635,Μαρσελ black καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,52,45,85,ΔΙΑΣΤΑΣΕΙΣ:45Χ52Χ85,high,dims from description,R5
+Katoikein|20.0643,Μαρσελ xl dark grey πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,52,85,ΔΙΑΣΤΑΣΕΙΣ:57Χ52Χ85,high,dims from description,R5
+Katoikein|186531,Μεταλλική Στοιβαζόμενη Ξαπλώστρα Με Ανάκλιση Και Textilene Ύφασμα,χωρίς διαστάσεις,EXCLUDE,Σεζλόνγκ / ξαπλώστρα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|186530,Μεταλλική Στοιβαζόμενη Ξαπλώστρα Με Ανάκλιση Και Textilene Ύφασμα,χωρίς διαστάσεις,EXCLUDE,Σεζλόνγκ / ξαπλώστρα,1,,,,,,high,no usable dimensions in title or description,
+Katoikein|21092,Μεταλλική Στοιβαζόμενη Πολυθρόνα Με Textilene Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,72,55,94,Φάρδος : 55cm Βάθος : 72cm Ύψος : 94cm,high,dims from description,R5
+Katoikein|20.0127,Μιλα black πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,56,82,ΔΙΑΣΤΑΣΕΙΣ:57Χ56Χ82,high,dims from description,R5
+Katoikein|20.0129,Μιλα dark grey πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,56,82,ΔΙΑΣΤΑΣΕΙΣ:57Χ56Χ82,high,dims from description,R5
+Katoikein|20.0130,Μιλα dove grey πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,56,82,ΔΙΑΣΤΑΣΕΙΣ:57Χ56Χ82,high,dims from description,R5
+Katoikein|53.0812,Μονακο dark grey 2θεσ.καναπεσ με μαξ. πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,140,79,79,ΔΙΑΣΤΑΣΕΙΣ:140Χ79Χ79,high,dims from description,R5
+Katoikein|53.0151,Μονακο dark grey 2θεσιοσ καναπεσ πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,140,79,79,ΔΙΑΣΤΑΣΕΙΣ:140X79X79,high,dims from description,R5
+Katoikein|20.0028,Μπλουμ dove grey καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,58,50,85,ΔΙΑΣΤΑΣΕΙΣ:50X58X85,high,dims from description,R5
+Katoikein|20.0024,Μπλουμ white καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,58,50,85,ΔΙΑΣΤΑΣΕΙΣ:50X58X85,high,dims from description,R5
+Katoikein|41.0019,Μπολντ καρεκλα πτυσσ/νη,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,46,45,80,ΔΙΑΣΤΑΣΕΙΣ:45Χ46Χ80,high,dims from description,R5
+Katoikein|53.0087,Νταιτονα brown καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,61,55,81,ΔΙΑΣΤΑΣΕΙΣ:55X61X81,high,dims from description,R5
+Katoikein|53.0089,Νταιτονα white καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,61,55,81,ΔΙΑΣΤΑΣΕΙΣ:55X61X81,high,dims from description,R5
+Katoikein|20.0081,Ντιβα black πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,53,84,ΔΙΑΣΤΑΣΕΙΣ:57X53X84,high,dims from description,R5
+Katoikein|176739,"Ξύλινη Ανακλινόμενη Ξαπλώστρα Με Διάτρητο Ύφασμα , Και Ξύλο Δρύς",χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,195,75,33,195(W) x 75(D) x 33(H),high,dims from description,R5
+Katoikein|BIM 15F/8F AC,"Ξύλινο ,Παραλ/μο Πτυσσόμενο Τραπέζι Acacia 150 x 85 72(h)cm",χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,150,85,72,150 x 85 72(h)cm,high,height explicitly labelled (h) in title,
+Katoikein|PKT-24,Ξύλινο Παραλ/μο Σταθερό Τραπέζι Kwilla 200 x 100cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (200 x 100cm): confirm height/footprint on merchant site,
+Katoikein|53.0007,Παναμα brown πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,64,58,80,ΔΙΑΣΤΑΣΕΙΣ:58X64X80,high,dims from description,R5
+Katoikein|53.0008,Παναμα dark grey πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,64,58,80,ΔΙΑΣΤΑΣΕΙΣ:58X64X80,high,dims from description,R5
+Katoikein|53.0009,Παναμα white πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,64,58,80,ΔΙΑΣΤΑΣΕΙΣ:58X64X80,high,dims from description,R5
+Katoikein|186503,Παραλ/μο Επεκτεινόμενο Τραπέζι Αλουμινίου 122(L) x 67(w) x 46/60(h)cm,χωρίς διαστάσεις,ACCEPT,Τραπεζάκι καθιστικού,1,,122,67,60,122(L) x 67(w) x 46/60,medium,"height-adjustable 46/60, extendable coffee table; max height used",
+Katoikein|53.0101,Πασιφικ ξαπλωστρα black/black πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,193,68,35,ΔΙΑΣΤΑΣΕΙΣ:193X68X35,high,dims from description,R5
+Katoikein|53.0103,Πασιφικ ξαπλωστρα dark grey/black πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,193,68,35,ΔΙΑΣΤΑΣΕΙΣ:193X68X35,high,dims from description,R5
+Katoikein|53.0096,Πασιφικ ξαπλωστρα dove grey/dove grey πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,193,68,35,ΔΙΑΣΤΑΣΕΙΣ:193X68X35,high,dims from description,R5
+Katoikein|53.0098,Πασιφικ ξαπλωστρα white/blue πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,193,68,35,ΔΙΑΣΤΑΣΕΙΣ:193X68X35,high,dims from description,R5
+Katoikein|53.0102,Πασιφικ ξαπλωστρα white/white πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,193,68,35,ΔΙΑΣΤΑΣΕΙΣ:193X68X35,high,dims from description,R5
+Katoikein|20.0328,"Πολυθρόνα ARTEMIS BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,ΔΙΑΣΤΑΣΕΙΣ:58Χ58Χ82,high,dims from description,R5
+Katoikein|20.0329,"Πολυθρόνα ARTEMIS BROWN, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,ΔΙΑΣΤΑΣΕΙΣ:58Χ58Χ82,high,dims from description,R5
+Katoikein|20.0333,"Πολυθρόνα ARTEMIS DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,ΔΙΑΣΤΑΣΕΙΣ:58Χ58Χ82,high,dims from description,R5
+Katoikein|20.0330,"Πολυθρόνα ARTEMIS DOVE GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,ΔΙΑΣΤΑΣΕΙΣ:58Χ58Χ82,high,dims from description,R5
+Katoikein|20.0327,"Πολυθρόνα ARTEMIS SILVER GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,ΔΙΑΣΤΑΣΕΙΣ:58X58X82,high,dims from description,R5
+Katoikein|20.0332,"Πολυθρόνα ARTEMIS WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,ΔΙΑΣΤΑΣΕΙΣ:58Χ58Χ82,high,dims from description,R5
+Katoikein|53.0002,"Πολυθρόνα ARUBA BROWN, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,75,74,80,ΔΙΑΣΤΑΣΕΙΣ:74X75X80,high,dims from description,R5
+Katoikein|20.0082,"Πολυθρόνα DIVA DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,53,84,ΔΙΑΣΤΑΣΕΙΣ:57X53X84,high,dims from description,R5
+Katoikein|20.0086,"Πολυθρόνα DIVA SILVER GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,53,84,ΔΙΑΣΤΑΣΕΙΣ:57X53X84,high,dims from description,R5
+Katoikein|20.0080,"Πολυθρόνα DIVA WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,57,53,84,ΔΙΑΣΤΑΣΕΙΣ:57Χ53Χ84,high,dims from description,R5
+Katoikein|53.0010,"Πολυθρόνα IBIZA BROWN, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,ΔΙΑΣΤΑΣΕΙΣ:58Χ59Χ87,high,dims from description,R5
+Katoikein|53.0014,"Πολυθρόνα IBIZA DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,ΔΙΑΣΤΑΣΕΙΣ:58Χ59Χ87,high,dims from description,R5
+Katoikein|53.0011,"Πολυθρόνα IBIZA DOVE GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,ΔΙΑΣΤΑΣΕΙΣ:58X59X87,high,dims from description,R5
+Katoikein|53.0012,"Πολυθρόνα IBIZA WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,ΔΙΑΣΤΑΣΕΙΣ:58Χ59Χ87,high,dims from description,R5
+Katoikein|20.0410,"Πολυθρόνα LISA BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0411,"Πολυθρόνα LISA DARK GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0412,"Πολυθρόνα LISA DOVE GREY, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0414,"Πολυθρόνα LISA OLIVE GREEN, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0409,"Πολυθρόνα LISA WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,54,53,82,ΔΙΑΣΤΑΣΕΙΣ:54X53X82,high,dims from description,R5
+Katoikein|20.0148,"Πολυθρόνα PLUS BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,55,84,ΔΙΑΣΤΑΣΕΙΣ:58X55X84,high,dims from description,R5
+Katoikein|20.2654,"Πολυθρόνα ROMEO BLACK, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,ΔΙΑΣΤΑΣΕΙΣ:58Χ53Χ83,high,dims from description,R5
+Katoikein|20.2653,"Πολυθρόνα ROMEO LIGHT GREEN, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,ΔΙΑΣΤΑΣΕΙΣ:58Χ53Χ83,high,dims from description,R5
+Katoikein|20.2649,"Πολυθρόνα ROMEO WHITE, SIESTA",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,ΔΙΑΣΤΑΣΕΙΣ:58Χ53Χ83,high,dims from description,R5
+Katoikein|20.0191,Σανσετ black καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,56,54,82,ΔΙΑΣΤΑΣΕΙΣ:54Χ56Χ82,high,dims from description,R5
+Katoikein|20.0192,"Σανσετ dark grey καρεκλα πολ/νιου, siesta",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,56,54,82,ΔΙΑΣΤΑΣΕΙΣ:54Χ56Χ82,high,dims from description,R5
+Katoikein|20.0271,Σκαι lounge dove grey πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,71,60,83,ΔΙΑΣΤΑΣΕΙΣ:60X71X83,high,dims from description,R5
+Katoikein|20.0268,Σκαι lounge white πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,71,60,83,ΔΙΑΣΤΑΣΕΙΣ:60X71X83,high,dims from description,R5
+Katoikein|20.0262,Σκαι white πολυθρονα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,60,54,81,ΔΙΑΣΤΑΣΕΙΣ:54X60X81,high,dims from description,R5
+Katoikein|20.0096,Σλιμ white ξαπλωστρα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,180,72,70,ΔΙΑΣΤΑΣΕΙΣ:72X180X70,high,dims from description,R5
+Katoikein|20.0153,"Σνοου olive green καρεκλα πολ/νιου, siesta",χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,56,52,83,ΔΙΑΣΤΑΣΕΙΣ:52X56X83,high,dims from description,R5
+Katoikein|20.0155,Σνοου white καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,56,52,83,ΔΙΑΣΤΑΣΕΙΣ:52Χ56Χ83,high,dims from description,R5
+Katoikein|TC015-010,Στοιβαζόμενη Μεταλλική Πολυθρόνα Με Μαξιλάρι,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,60,58,91,Φάρδος : 58cm Βάθος : 60cm Ύψος : 91cm,high,dims from description,R5
+Katoikein|TC037,Στοιβαζόμενη Μεταλλική Πολυθρόνα Με Μαξιλάρι,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,57,90,Φάρδος : 57cm Βάθος : 59cm Ύψος : 90cm,high,dims from description,R5
+Katoikein|TC015-2012,Στοιβαζόμενη Μεταλλική Πολυθρόνα Με Μαξιλάρι,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,60,58,91,Φάρδος : 58cm Βάθος : 60cm Ύψος : 91cm,high,dims from description,R5
+Katoikein|223937,Στοιβαζόμενη Πολυθρόνα Αλουμινίου Με Γκρί Pollywood,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,56,54,90,56(D) x 54(W) x 90(H),high,dims from description,R5
+Katoikein|223935,Στοιβαζόμενη Πολυθρόνα Αλουμινίου Με Καφέ Pollywood,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,56,54,90,56(D) x 54(W) x 90(H),high,dims from description,R5
+Katoikein|223936,Στοιβαζόμενη Πολυθρόνα Αλουμινίου Με Λευκό Pollywood,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,56,54,90,56(D) x 54(W) x 90(H),high,dims from description,R5
+Katoikein|223886,Στοιβαζόμενη Πολυθρόνα Αλουμινίου Με Σχοινί Απο Καουτσούκ 5cm,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,56,56,89,56(w) x 56(d) x 89(h),high,dims from description,R5
+Katoikein|186487,Στοιβαζόμενη Πολυθρόνα Κήπου Αλουμινίου Με Διάτρητο Ύφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,55.5,53,85,55.5(w) x 53(d) x 85(h),high,dims from description,R5
+Katoikein|165458,Τετράγωνο Μεταλλικό Τραπέζι 70 x 70cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (70 x 70cm): confirm height/footprint on merchant site,
+Katoikein|20.2660,Τζουλιετ white καρεκλα πολ/νιου/αλουμ.,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,48,83,ΔΙΑΣΤΑΣΕΙΣ:48Χ53Χ83,high,dims from description,R5
+Katoikein|20.0054,Τιφανυ s dark brown καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,45,85,ΔΙΑΣΤΑΣΕΙΣ:45Χ51Χ85,high,dims from description,R5
+Katoikein|20.0056,Τιφανυ s dark grey καρεκλα πολ/νιου,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,45,85,ΔΙΑΣΤΑΣΕΙΣ:45Χ51Χ85,high,dims from description,R5
+Katoikein|63.0267,Τορινο καρυδι σεζλονγκ οξυασ με μπρατσα/καραβ. εκρου/μαξ,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,100,63,81,ΔΙΑΣΤΑΣΕΙΣ:63Χ100Χ81,high,dims from description,R5
+Katoikein|63.0124,Τορινο καρυδι σκηνοθετη με γκρι υφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,51,85,ΔΙΑΣΤΑΣΕΙΣ:59X51X85,high,dims from description,R5
+Katoikein|63.0121,Τορινο καρυδι σκηνοθετη με εκρου υφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,51,85,ΔΙΑΣΤΑΣΕΙΣ:59X51X85,high,dims from description,R5
+Katoikein|63.0123,Τορινο καρυδι σκηνοθετη με κιτρινο υφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,51,85,ΔΙΑΣΤΑΣΕΙΣ:59X51X85,high,dims from description,R5
+Katoikein|63.0125,Τορινο καρυδι σκηνοθετη με κυπαρισσι υφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,51,85,ΔΙΑΣΤΑΣΕΙΣ:59X51X85,high,dims from description,R5
+Katoikein|63.0120,Τορινο καρυδι σκηνοθετη με μαυρο υφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,51,85,ΔΙΑΣΤΑΣΕΙΣ:59X51X85,high,dims from description,R5
+Katoikein|63.0122,Τορινο καρυδι σκηνοθετη με μπλε υφασμα,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,51,85,ΔΙΑΣΤΑΣΕΙΣ:59X51X85,high,dims from description,R5
+Katoikein|20.0181,"Τραπέζι (80Χ80) AIR WHITE LAMINATE, SIESTA",χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,80,80,74,ΔΙΑΣΤΑΣΕΙΣ:80Χ80Χ74,high,dims from description,R5
+Katoikein|20.0573,"Τραπέζι επεκτεινόμενο (100X100/140) VEGAS DOVE GREY, SIESTA",χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (100X100): confirm height/footprint on merchant site,
+Katoikein|20.0578,"Τραπέζι επεκτεινόμενο (100X260/300) VEGAS DOVE TAUPE, SIESTA",χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (100X260): confirm height/footprint on merchant site,
+Katoikein|46210-4490,Τραπεζι κηπου italy 70χ120 πολυπροπυλενιου rattan καφε 46210-4490,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (70χ120 ): confirm height/footprint on merchant site,
+Katoikein|46411-2890,Τραπεζι κηπου victor 90x90 πολυπροπυλενιου rattan cappuccino 46411-2890,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (90x90 ): confirm height/footprint on merchant site,
+Katoikein|251434,Dark Grey Τραπέζι Πολυπροπυλένιου Με UV Προστασία Φ60cm,χωρίς ύψος,ACCEPT,Τραπέζι,1,,60,60,75,Φ60 x 75(h)cm,high,dims from description,R5
+Katoikein|24.0202,ΑΛΜΑ Φ60εκ. ΑΝΘΡΑΚΙ ΤΡΑΠΕΖΙ ΜΕΤΑΛΛΙΚΟ ΠΤΥΣ/ΝΟ,χωρίς ύψος,ACCEPT,Τραπέζι,1,,60,60,71,Φ60Χ71εκ,high,dims from description,R5
+Katoikein|24.0201,ΑΛΜΑ Φ60εκ. ΜΑΥΡΟ ΤΡΑΠΕΖΙ ΜΕΤΑΛΛΙΚΟ ΠΤΥΣ/ΝΟ,χωρίς ύψος,ACCEPT,Τραπέζι,1,,60,60,71,Φ60Χ71εκ,high,dims from description,R5
+Katoikein|24.0204,ΑΛΜΑ Φ70εκ. ΑΝΘΡΑΚΙ ΤΡΑΠΕΖΙ ΜΕΤΑΛΛΙΚΟ ΠΤΥΣ/ΝΟ,χωρίς ύψος,ACCEPT,Τραπέζι,1,,70,70,71,Φ70Χ71εκ,high,dims from description,R5
+Katoikein|24.0205,ΑΛΜΑ Φ70εκ. ΜΑΥΡΟ ΤΡΑΠΕΖΙ ΜΕΤΑΛΛΙΚΟ ΠΤΥΣ/ΝΟ,χωρίς ύψος,ACCEPT,Τραπέζι,1,,70,70,71,Φ70Χ71εκ,high,dims from description,R5
+Katoikein|251433,Λευκό Τραπέζι Πολυπροπυλένιου Με UV Προστασία Φ60cm,χωρίς ύψος,ACCEPT,Τραπέζι,1,,60,60,75,Φ60 x 75(h)cm,high,dims from description,R5
+La Redoute|351331395_35429,Καναπές ανάκλιντρο κήπου από ευκάλυπτο με μαξιλάρια Μ76xΠ160xΥ67cm,δύο τύποι: lounger+sofa,NEEDS FOUNDER,Καναπές,1,,160,76,67,Μ76xΠ160xΥ67cm,medium,«Καναπές ανάκλιντρο» (daybed): Καναπές or Σεζλόνγκ?,
+La Redoute|351342814_6457,Σετ 2 καρέκλες κήπου από μασίφ ακακία Μ48xΠ54xΥ80cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,54,48,80,Μ48xΠ54xΥ80,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|351188801_6457,Σετ 2 καρέκλες κήπου από μασίφ ξύλο τικ και πλεκτή επένδυση Μ58xΠ45xΥ84cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,58,45,84,Μ58xΠ45xΥ84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|351331311_5637,Σετ 2 καρέκλες κήπου από μεταλλικό ατσάλι και σχοινί Μ58xΠ57xΥ81cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,58,57,81,Μ58xΠ57xΥ81,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|351331322_6527,Σετ 2 καρεκλών κήπου από αλουμίνιο και textilene Μ58xΠ48xΥ84cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,58,48,84,Μ58xΠ48xΥ84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|351352829_3405,Σετ 2 μεταλλικές καρέκλες κήπου με μαξιλάρι Μ53xΠ46xΥ82cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,2,53,46,82,Μ53xΠ46xΥ82cm,high,chair pack of 2 (word «μαξιλάρι» blocked the pack rule),R4
+La Redoute|350252831_57,Σετ 2 πολυθρόνες κήπου από αλουμίνιο Μ60xΠ58xΥ86cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,60,58,86,Μ60xΠ58xΥ86,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|351001299_37389,Σετ 2 πολυθρόνες κήπου από μέταλλο και ξύλο ακακίας Μ70xΠ54xΥ108cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,70,54,108,Μ70xΠ54xΥ108,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|350259745_6,Σετ 2 πολυθρόνες κήπου από ξύλο ακακίας Μ53xΠ55xΥ92cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,55,53,92,Μ53xΠ55xΥ92,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|350057374_2184,Σετ 2 πτυσσόμενες καρέκλες από ξύλο teak,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,62,43.5,96,"Π43,5 x Υ96 x Β62",high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|350057380_2184,Σετ 2 πτυσσόμενες πολυθρόνες από μασίφ ξύλο teak,σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,63,53,97,Π63 x Υ97 x Β53,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|351199929_6457,Σετ 2 πτυσσόμενων καρεκλών κήπου από μασίφ ακακία Μ57xΠ45xΥ85cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,57,45,85,Μ57xΠ45xΥ85,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|351342815_6,Σετ 2 στοιβαζόμενες καρέκλες κήπου από μασίφ ακακία Μ46xΠ59xΥ85cm,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,59,46,85,Μ46xΠ59xΥ85,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+La Redoute|350142718_6,Πτυσσόμενο σετ κήπου 3 τεμαχίων,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+La Redoute|350105792_1475,Σετ κήπου 3 κομματιών Dudena,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,75,Τραπέζι : Πλάτος : 70 εκατοστά Ύψος : 75 εκατοστά &gt;Βάθος : 70,high,table dims from description,R7
+La Redoute|350105792_3405,Σετ κήπου 3 κομματιών Dudena,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,75,Τραπέζι : Πλάτος : 70 εκατοστά Ύψος : 75 εκατοστά &gt;Βάθος : 70,high,table dims from description,R7
+La Redoute|350105792_9639,Σετ κήπου 3 κομματιών Dudena,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,75,Τραπέζι : Πλάτος : 70 εκατοστά Ύψος : 75 εκατοστά &gt;Βάθος : 70,high,table dims from description,R7
+La Redoute|350061178_6756,Choe διάτρητο επίμηκες μεταλλικό τραπέζι,χωρίς διαστάσεις,EXCLUDE,Τραπέζι,1,,,,,,high,no usable dimensions in title or description,
+La Redoute|350141102_6,Αναδιπλούμενος πάγκος από ξύλο ακακίας,χωρίς διαστάσεις,EXCLUDE,Παγκάκι,1,,,,,,high,no usable dimensions in title or description,
+La Redoute|350057373_2184,Παγκάκι teak 3 θέσεων,χωρίς διαστάσεις,ACCEPT,Παγκάκι,1,,150,64,104,Π150 x Υ104 x Β64,high,dims from description,R5
+La Redoute|350141058_3617,Πολυμορφικός καναπές κήπου,χωρίς διαστάσεις,EXCLUDE,Καναπές,1,,,,,,high,no usable dimensions in title or description,
+La Redoute|350141063_6,Πτυσσόμενο τραπέζι κήπου με διπλή επέκταση,χωρίς διαστάσεις,EXCLUDE,Τραπέζι,1,,,,,,high,no usable dimensions in title or description,
+La Redoute|350041113_2200,Τραπέζι teak 6 έως 10 ατόμων με 1 προέκταση,χωρίς διαστάσεις,EXCLUDE,Τραπέζι,1,,,,,,high,no usable dimensions in title or description,
+La Redoute|350041115_2200,Τραπέζι teak 8 έως 14 ατόμων με 2 προεκτάσεις,χωρίς διαστάσεις,EXCLUDE,Τραπέζι,1,,,,,,high,no usable dimensions in title or description,
+La Redoute|350336897_31085,Ψηλή πολυθρόνα τραπεζαρίας κήπου Μ58xΥ103cm,χωρίς διαστάσεις,NEEDS FOUNDER,Σκαμπό bar,1,,,,,,medium,«Ψηλή πολυθρόνα τραπεζαρίας» Μ58×Υ103: only 2 numbers; bar-height armchair → which type?,
+MagicStore|1000050449,1979 Πλάκα Επισκευής Μεντεσέ Ντουλαπιού από Μέταλλο 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049293,Andowl Q-ZD58 Αντικραδασμικά Πέλματα Πλυντηρίου/Στεγνωτηρίου από Πλαστικό 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050305,Andowl Αδιάβροχη Ταινία LED Τροφοδοσίας 12V RGB Μήκους 5m Σετ με Τηλεχειριστήριο και Τροφοδοτικό Τύπου SMD5050,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050581,Andowl Ταινία LED Τροφοδοσίας 12V RGB Μήκους 5m Σετ με Τηλεχειριστήριο και Τροφοδοτικό Τύπου SMD5050,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049949,Andowl Ταινία LED Τροφοδοσίας USB (5V) RGB Μήκους 2m Σετ με Τηλεχειριστήριο και Τροφοδοτικό Τύπου SMD5050,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049667,HTS00148 Αντικραδασμικά Πέλματα Πλυντηρίου 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050067,KBN-16 Ρυθμιζόμενη Βάση Πλυντηρίου από Μέταλλο με Ρόδες 03007VBB50GR 2τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052327,Kemei ΚΜ 296 Σετ Αποτρίχωσης Epilator για Σώμα,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051951,"Kemei Σετ Αποτρίχωσης Epilator για Πρόσωπο, Σώμα &amp; Μπικίνι KM-376",σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052689,Kemei Σετ Αποτρίχωσης Epilator για Σώμα &amp; Μπικίνι KM-2530,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051966,Kemei Σετ Αποτρίχωσης Epilator για Σώμα KM-1207,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052456,Kemei Σετ Αποτρίχωσης Epilator για Σώμα KM-372,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052905,Kemei Σετ Αποτρίχωσης Epilator για Σώμα KM-6037,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000054129,RL07L Σετ Θυροτηλεόρασης με Οθόνη και Κάμερα 1 Κουδουνιού,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051707,Rixme Ταινία LED Τροφοδοσίας 12V RGB Μήκους 5m Σετ με Τηλεχειριστήριο και Τροφοδοτικό Τύπου SMD5050,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050560,Rolinger RY-1020 Ρυθμιζόμενη Βάση Λευκών Συσκευών από Μέταλλο με Ρόδες 2τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051448,Spice Tower Carousel Jar Θήκες Μπαχαρικών Πλαστικές σε Περιστρεφόμενη Βάση Διάφανη 12τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052051,Trueware Spice Rack Θήκες Μπαχαρικών Πλαστικές σε Περιστρεφόμενη Βάση Πράσινη 16τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049414,Wengchang Θερμοσυστελλόμενα Καλώδια Κασετίνα 180τμχ 675138,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053084,Αδιάβροχη Ταινία LED Τροφοδοσίας 12V RGB Μήκους 2x5m και 50 LED ανά Μέτρο Σετ με Τηλεχειριστήριο και Τροφοδοτικό Τύπου SMD5050,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050207,Αδιάβροχη Ταινία LED Τροφοδοσίας 12V RGB Μήκους 5m και 60 LED ανά Μέτρο Σετ με Τηλεχειριστήριο και Τροφοδοτικό Τύπου SMD5050,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049928,Αδιάβροχη Ταινία LED Τροφοδοσίας 12V RGBW Μήκους 5m και 60 LED ανά Μέτρο Σετ με Τηλεχειριστήριο και Τροφοδοτικό Τύπου SMD5050,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051203,Αδιάβροχη Ταινία LED Τροφοδοσίας USB (5V) RGB Μήκους 3m Σετ με Τηλεχειριστήριο και Τροφοδοτικό,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000047808,Αντικραδασμικά Πέλματα Πλυντηρίου - Στεγνωτηρίου 4τμχ Γκρι HYH-082,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000047806,Αντικραδασμικά Πέλματα Πλυντηρίου - Στεγνωτηρίου 4τμχ Μαύρα HYH-081,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000055467,Ασύρματο Σετ Θυροτηλεφώνου με Μπουτονιέρα και Ακουστικό,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052580,Θερμοσυστελλόμενα Καλώδια Κασετίνα 200 τμχ W12062,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049215,Θερμοσυστελλόμενα Καλώδια Κασετίνα 60τμχ W11248,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049241,Θερμοσυστελλόμενο Καλώδιο με Εσωτερική Κόλλα 6τμχ W12096-1,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052262,Λάστιχο Επεκτεινόμενο Σετ 16448-15 7.5m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052326,Λάστιχο Επεκτεινόμενο Σετ 30m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052349,Λάστιχο Επεκτεινόμενο Σετ 30m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053574,Λάστιχο Επεκτεινόμενο Σετ 30m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000054607,Λάστιχο Επεκτεινόμενο Σετ 30m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053159,Λάστιχο Επεκτεινόμενο Σετ 7.5m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000054526,Λάστιχο Επεκτεινόμενο Σετ JK-GH Green 22.5m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050099,Λάστιχο Επεκτεινόμενο Σετ Magic Hose 1/2&quot; 30m Μπλε,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050192,Λάστιχο Επεκτεινόμενο Σετ Magic Hose 22.5m Πράσινο,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053000,Λάστιχο Επεκτεινόμενο Σετ Magic Hose 22.5m με Μεταλλικά Ρακόρ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000054659,Λάστιχο Ποτίσματος Σετ 1/2&quot; 20m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053011,Λάστιχο Ποτίσματος Σετ 30m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049896,Λάστιχο Ποτίσματος Σετ Magic Hose 15m,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050936,Λάστιχο Σπιράλ Σετ 7.5m Πράσινο,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049260,Λουκέτο Πέταλο με Κλειδί Σετ 20mm 3τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000049820,Μαγνητικές Μπίλιες 3mm 216τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050174,Μαγνητικές Μπίλιες 5mm 216τμχ.,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051651,Περιστρεφόμενοι Οργανωτές Μπαχαρικών Γυάλινοι σε Περιστρεφόμενη Βάση Διάφανοι 6τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000050268,Σετ Αξεσουάρ Κρασιού σε Θήκη Μπουκάλι CTK-7X32-OEM 5τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053400,Σετ Εργαλείων Ζαχαροπλαστικής 110τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053098,Σετ Θυροτηλεφώνου με Μπουτονιέρα και Ακουστικό,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053982,Σετ Θυροτηλεφώνου με Μπουτονιέρα και Ακουστικό,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052842,Σετ Θυροτηλεφώνου με Μπουτονιέρα και Ακουστικό 1 Κουδουνιού,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053738,Σετ Θυροτηλεόρασης με Οθόνη και Κάμερα,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000054160,Σετ Θυροτηλεόρασης με Οθόνη και Κάμερα,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000054131,Σετ Θυροτηλεόρασης με Οθόνη και Κάμερα 1 Κουδουνιού,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051727,Σετ Κορνέ Ζαχαροπλαστικής Μεταλλικό 72τμχ 6543333,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000053429,Σετ Μαχαιροπίρουνα Ανοξείδωτα Ασημί 24τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000052235,Σετ Πιστόλι Νερού με Ταχυσυνδέσμους,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+MagicStore|1000051029,70608168 Επιτραπέζια Εστία Εμαγιέ Μονή Λευκή,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054965,AF76249 Επιτραπέζια Εστία Εμαγιέ Διπλή Λευκή,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055261,Andowl Επιτραπέζια Ηλεκτρική Ψησταριά Σχάρας 1000W,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051060,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό LED Μπαταρίας Διάφανο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051482,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό LED Μπαταρίας σε Λευκό Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000053120,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό LED Μπαταρίας σε Λευκό Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051647,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό LED Μπαταρίας σε Χρυσό Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051755,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό LED Μπαταρίας σε Χρυσό Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000053132,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό LED σε Χρυσό Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000052507,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό με Φωτισμό RGB LED Μπαταρίας Διάφανο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051457,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό με Φωτισμό RGB Διάφανο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051972,Andowl Επιτραπέζιο Διακοσμητικό Φωτιστικό σε Χρυσό Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051364,Andowl Επιτραπέζιο Ψηφιακό Ρολόι με Ξυπνητήρι &amp; Ασύρματη Φόρτιση Πετρόλ Q-YX126,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000052832,"Andowl Επιτραπέζιο Ψηφιακό Ρολόι με Ξυπνητήρι, Ραδιόφωνο και Ασύρματη Φόρτιση Λευκό AN-4APRO",χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054532,Arrango Επιτραπέζια Εστία Εμαγιέ Μονή Λευκή,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054550,Arrango Επιτραπέζια Εστία Εμαγιέ Μονή Λευκή,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000053411,Baldr B0201WST2H2 Ασύρματος Μετεωρολογικός Σταθμός Ψηφιακός Επιτραπέζιος Λευκός,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000053360,Baldr B0201WST2H2-B Ασύρματος Μετεωρολογικός Σταθμός Ψηφιακός Επιτραπέζιος Μαύρος,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000052898,Baldr Θερμόμετρo Επιτραπέζιο για Χρήση σε Εσωτερικό Χώρο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000052700,Bluetooth Επιτραπέζιο Διακοσμητικό Φωτιστικό LED Μπαταρίας,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055167,Boxiya BXY-3628 Επιτραπέζια Εστία Κεραμική Μονή Inox,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050708,D16-RGB Επιτραπέζιο Διακοσμητικό Φωτιστικό με Φωτισμό RGB LED σε Μαύρο Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000049499,Ds-8082 – Voice Control Back-light Επιτραπέζιο Ψηφιακό Ρολόι με Ξυπνητήρι Ασημί t02113590-1,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050457,Factory Ψηφιακό Ρολόι Επιτραπέζιο με Ξυπνητήρι GH0712L,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050432,GH0712L Επιτραπέζιο Ψηφιακό Ρολόι με Ξυπνητήρι Μαύρο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050324,HTC-8 Υγρασιόμετρo Επιτραπέζιο για Χρήση σε Εσωτερικό Χώρο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054723,Happy Home BDZ-155-A Επιτραπέζια Εστία Υγραερίου Μονή Μαύρη,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051409,Happy Sheep E0303W Μετεωρολογικός Σταθμός Ψηφιακός Επιτραπέζιος / Επίτοιχος Λευκός,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000052307,Levitation Lamp Επιτραπέζιο Διακοσμητικό Φωτιστικό LED Μαγνητικό με USB σε Μαύρο Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054520,Next Κάδος Απορριμμάτων Πλαστικός Λευκός για Ντουλάπι 9lt,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+MagicStore|1000050641,RZ-122 Επιτραπέζιο Διακοσμητικό Φωτιστικό με Φωτισμό RGB LED Μπαταρίας Διάφανο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055099,Raf Επιτραπέζια Ηλεκτρική Ψησταριά 1500W με Ρυθμιζόμενο Θερμοστάστη 29x22εκ.,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055115,Raf Επιτραπέζια Ηλεκτρική Ψησταριά 1800W με Καπάκι,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055533,Raf Επιτραπέζια Ηλεκτρική Ψησταριά 1800W με Ρυθμιζόμενο Θερμοστάστη 36x36εκ.,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054614,Sokany SK-100A Επιτραπέζια Εστία Εμαγιέ Μονή Κίτρινη,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055519,Sokany SK-273BG Επιτραπέζια Ηλεκτρική Ψησταριά Σχάρας 2000W με Ρυθμιζόμενο Θερμοστάστη 48x30εκ.,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054421,Sokany SK-5101 Επιτραπέζια Εστία Εμαγιέ Μονή Inox,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054837,Sokany SK-5102 Επιτραπέζια Εστία Εμαγιέ Διπλή Γκρι,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051188,Sokany Επιτραπέζια Εστία Υγραερίου Μονή,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000049194,Sokany Επιτραπέζια Ηλεκτρική Ψησταριά 600W 52x46εκ.,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050607,Sokany Επιτραπέζια Ηλεκτρική Ψησταριά 750W,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055051,Sokany Επιτραπέζια Ηλεκτρική Ψησταριά Αλουμινίου Σχάρας 1000W,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000049503,TFA 35.1087 Μετεωρολογικός Σταθμός Ψηφιακός Επίτοιχος / Επιτραπέζιος Ασημί,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000049668,WER-3210 Μετεωρολογικός Σταθμός Ψηφιακός Επιτραπέζιος Ασημί,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000055530,Επιτραπέζια Ηλεκτρική Ψησταριά 1500W με Ρυθμιζόμενο Θερμοστάστη 42x41εκ.,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051218,Επιτραπέζιο Ρολόι Bamboo Ψηφιακό,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050513,Επιτραπέζιο Ρολόι Melting Time Clock Silver 22810,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050989,Επιτραπέζιο Ψηφιακό Ρολόι με Ξυπνητήρι &amp; Ασύρματη Φόρτιση Μαύρο AY-21,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051380,Επιτραπέζιο Ψηφιακό Ρολόι με Ξυπνητήρι Πολύχρωμο T6118,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054248,Επιτραπέζιος Μεγεθυντικός Φακός με Φως Γίγας,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000051311,Ηχείο Επιτραπέζιο Ψηφιακό Ρολόι με Ξυπνητήρι &amp; Ασύρματη Φόρτιση Λευκό TS03989,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000049365,Θερμόμετρo &amp; Υγρασιόμετρo Επιτοίχιο / Επιτραπέζιο για Χρήση σε Εσωτερικό &amp; Εξωτερικό Χώρο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000049786,Θερμόμετρo &amp; Υγρασιόμετρo Επιτραπέζιο για Χρήση σε Εσωτερικό &amp; Εξωτερικό Χώρο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000049727,Θερμόμετρo &amp; Υγρασιόμετρo Επιτραπέζιο για Χρήση σε Εσωτερικό &amp; Εξωτερικό Χώρο,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000050610,Κοχύλι Μαργαριτάρι Επιτραπέζιο Διακοσμητικό Φωτιστικό με Φωτισμό RGB LED Μπαταρίας σε Λευκό Χρώμα,χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+MagicStore|1000054709,SL206Α Επιτραπέζιος Ανεμιστήρας 20W Διαμέτρου 18cm,χωρίς ύψος,EXCLUDE,,,,,,,,high,not furniture: «επιτραπέζιο» (tabletop appliance/lamp/clock) matched τραπεζ,R1
+Spitishop|95632,Πουφ Καναπές Εξωτερικού Χώρου Modular - Μεσαίο Κομμάτι (85x105x75) Spitishop Rambo Corner Beige,δύο τύποι: pouf+sofa,EXCLUDE,Πουφ καθίσματος,1,,105,85,75,85x105x75,high,modular sofa middle piece (founder: modules out until composition exists),
+designdrops|2188527,Ξύλινη Ξαπλώστρα-Πολυθρόνα 22446 148x57x89cm Natural,δύο τύποι: armchair+lounger,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,148,57,89,148x57x89,medium,«Ξαπλώστρα-Πολυθρόνα» 148 cm long → lounger (existing ≥130 rule),
+designdrops|2118121,Πουφ Πολυθρόνα Marocco 01-00-1055 Αδιάβροχο 123x75cm White,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1289204,Πουφ Πολυθρόνα Αναδιπλούμενη Taida 859FTN2319 60x68x62cm Multi,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,68,60,62,60x68x62,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|2188577,Πούφ Πολυθρόνα 22529 75x75x35/70cm Taupe,δύο τύποι: armchair+pouf,NEEDS FOUNDER,Πουφ καθίσματος,1,,75,75,70,75x75x35/70,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|4327042,Καναπές-Ανάκλιντρο Lantry HM5991 Με Μαξιλάρια 215x60x78cm Natural,δύο τύποι: lounger+sofa,NEEDS FOUNDER,Καναπές,1,,215,60,78,215x60x78,medium,«Καναπές-Ανάκλιντρο» 215×60×78: Καναπές or Σεζλόνγκ? depth 60 is lounger-like,
+designdrops|1074777,Πουφ Duojoy Διθέσιο Beige 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074786,Πουφ Duojoy Διθέσιο Black 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074776,Πουφ Duojoy Διθέσιο Blue 150X160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074784,Πουφ Duojoy Διθέσιο Brown 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074787,Πουφ Duojoy Διθέσιο Ciel 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074780,Πουφ Duojoy Διθέσιο Green 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074782,Πουφ Duojoy Διθέσιο Grey 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074781,Πουφ Duojoy Διθέσιο L.Green 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074783,Πουφ Duojoy Διθέσιο L.Grey 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074779,Πουφ Duojoy Διθέσιο Orange 150X160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074785,Πουφ Duojoy Διθέσιο Purple 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074775,Πουφ Duojoy Διθέσιο Red 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074788,Πουφ Duojoy Διθέσιο Sand 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1074778,Πουφ Duojoy Διθέσιο Yellow 150Χ160,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,,,,,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|1289019,Πουφ Διθέσιο Αναδιπλούμενο Taida 859FTN1270 120x68x62cm Grey,δύο τύποι: pouf+sofa,NEEDS FOUNDER,Πουφ καθίσματος,1,,120,68,62,120x68x62,medium,bean-bag «Πολυθρόνα Πούφ»/«Πουφ Διθέσιο»: Πουφ καθίσματος or Πολυθρόνα/Καναπές?,R10
+designdrops|2046555,Ξαπλώστρα Nemo/SL 01-00-2212 Με Τραπέζι 205x72x41/98cm Anthracite,δύο τύποι: table+lounger,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,205,72,98,205x72x41/98,high,lounger with built-in side table,
+designdrops|1224396,"Τραπεζάκι Βοηθητικό Ξαπλώστρας Lugano Ε222,3 45x45x45cm Ξύλο Natural",δύο τύποι: table+lounger,ACCEPT,Βοηθητικό/πλαϊνό,1,,45,45,45,45x45x45,high,side table for lounger,
+designdrops|1228001,Τραπεζάκι Ξαπλώστρας Με 4 Ποτηροθήκες &amp; Θέση Ομπρέλας HM5844 44x44x40cm White,δύο τύποι: table+lounger,ACCEPT,Βοηθητικό/πλαϊνό,1,,44,44,40,44x44x40,low,€7 plastic lounger side table with cup holders — accessory-like; founder may prefer exclude,
+designdrops|1047628,Καρέκλα Montana Ε654 Grey 48x65x91cm Σετ 2τμχ,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,65,48,91,48x65x91,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1076798,Καρέκλα Rondo Black Ε5146 42Χ54Χ85 cm Σετ 2τμχ,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,54,42,85,42Χ54Χ85,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1076800,Καρέκλα Saxon Black Ε5142 60Χ52Χ80 cm Σετ 4τμχ,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,4,,60,52,80,60Χ52Χ80,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1059817,Καρέκλα Spot Ε20204 43Χ58Χ90 cm Σετ 2τμχ,σετ: δεν φαίνεται τραπέζι,ACCEPT,Καρέκλα,2,,58,43,90,43Χ58Χ90,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1047645,"Καρέκλα West Ε372,1 Pp-Uv Λευκό Σετ 4τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Καρέκλα,4,,53,53,75,Μ:53εκ Π:53εκ Υ:75εκ,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €34.72 is per piece or per pack of 4,R4
+designdrops|1047644,"Καρέκλα West Ε372,2 Pp-Uv Μαύρο Σετ 4τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Καρέκλα,4,,53,53,75,Μ:53εκ Π:53εκ Υ:75εκ,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €34.72 is per piece or per pack of 4,R4
+designdrops|1047643,"Καρέκλα West Ε372,3 Pp-Uv Sand Beige Σετ 4τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Καρέκλα,4,,53,53,75,Μ:53εκ Π:53εκ Υ:75εκ,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €34.72 is per piece or per pack of 4,R4
+designdrops|856055,Μαξιλάρι Light Blue 2Χ1 Για Πολυθρόνα Σκηνοθέτη HM5272.08 Σετ 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1036834,Μαξιλάρι Διάτρητο HM5272.01 Μπλε Για Πολυθρόνα Σκηνοθέτη Σετ 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1036836,Μαξιλάρι Διάτρητο HM5272.02 Πορτοκαλί Για Πολυθρόνα Σκηνοθέτη Σετ 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1036837,Μαξιλάρι Διάτρητο HM5272.05 Μαύρο Για Πολυθρόνα Σκηνοθέτη Σετ 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1036835,Μαξιλάρι Διάτρητο HM5272.60 Εκρού Για Πολυθρόνα Σκηνοθέτη Σετ 4τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1074528,Μαξιλάρια Σετ Καθίσματος Και Πλάτης 154489 Πολυθρόνας Σουηδέζας 3753,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1074529,Μαξιλάρια Σετ Καθίσματος Και Πλάτης 154492 Πολυθρόνας Σουηδέζας 3753,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1044058,"Πολυθρόνα Acapulco Ε245,4 Grey Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,80,74,84,Διαστάσεις:1 πολυθρόνα 74x80x84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1044059,"Πολυθρόνα Acapulco Ε245,Α1 White Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,80,74,84,Διαστάσεις:1 πολυθρόνα 74x80x84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1044060,"Πολυθρόνα Acapulco Ε245,Α3 Blue Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,80,74,84,Διαστάσεις:1 πολυθρόνα 74x80x84,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|851380,"Πολυθρόνα Berry ΕΜ155,1Μ 58x58x85cm Black Σετ 6τμχ",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,6,,58,58,85,58x58x85,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1109238,"Πολυθρόνα Berry ΕΜ155,2Μ 58x58x85cm (Σετ 6τμχ) Black-White",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,6,,58,58,85,58x58x85,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1076706,"Πολυθρόνα Dafne Anthracite Ε329,2 54x55x85 cm Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Πολυθρόνα,2,,55,54,85,54x55x85,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €32.68 is per piece or per pack of 2,R4
+designdrops|1076705,"Πολυθρόνα Dafne Beige Ε329,4 54x55x85 cm Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Πολυθρόνα,2,,55,54,85,54x55x85,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €32.68 is per piece or per pack of 2,R4
+designdrops|1076707,"Πολυθρόνα Dafne Brown Ε329,3 54x55x85 cm Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Πολυθρόνα,2,,55,54,85,54x55x85,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €32.68 is per piece or per pack of 2,R4
+designdrops|1076708,"Πολυθρόνα Dafne White Ε329,1 54x55x85 cm Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Πολυθρόνα,2,,55,54,85,54x55x85,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €32.68 is per piece or per pack of 2,R4
+designdrops|851829,"Πολυθρόνα Denon Anthracite Ε376,2 58x57x82cm Σετ 4τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Πολυθρόνα,4,,58,57,82,58x57x82,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €34.72 is per piece or per pack of 4,R4
+designdrops|851828,"Πολυθρόνα Denon Mocha Ε376,3 58x57x82cm Σετ 4τμχ",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Πολυθρόνα,4,,58,57,82,58x57x82,medium,plastic (PP/Πλαστικό) chair pack; cheap-plastic rule depends on whether designdrops price €34.72 is per piece or per pack of 4,R4
+designdrops|852143,"Πολυθρόνα Salsa-W Black/Grey Ε282,Κ1 55x56x82cm Σετ 4τμχ",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,4,,56,55,82,55x56x82,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1077220,"Πολυθρόνα Spot Ε20203,9 55x54x90 cm Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,55,54,90,55x54x90,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1044145,"Πολυθρόνα Πτυσσόμενη Cricket Ε20120,9 White Σετ 2τμχ",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,2,,59,55,92,Διαστάσεις:1 πολυθρόνα55x59x92,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1109315,"Πολυθρόνα Σκηνοθέτη Ε2601,3 54x50x88cm (Σετ 4τμχ) Black-White",σετ: δεν φαίνεται τραπέζι,ACCEPT,Πολυθρόνα,4,,54,50,88,54x50x88,high,"chair pack: «Σετ N» = N chairs, not a dining set",R4
+designdrops|1749647,"Σετ Κήπου - Βεράντας Rio 3Τμχ Ε270,51S 70x70/55x74x91cm Anthracite-Grey",σετ: δεν φαίνεται τραπέζι,NEEDS FOUNDER,Σετ τραπεζαρίας,,2,,,,,low,«70x70/55x74x91»: table 70×70 with no height + chairs 55×74×91; dining or lounge?,
+designdrops|2531761,Τραπέζι Μεταλλικό (Σετ 2Τμχ) 85171 60x60x40/56x38x54cm White,σετ: η περιγραφή δεν αναφέρει καρέκλες,NEEDS FOUNDER,Βοηθητικό/πλαϊνό,2,1,,,,,medium,nesting pair 60×60×40 + 56×38×54 sold as one: list with larger table?,
+designdrops|2118107,Τραπεζαρία - Μπαρ Κήπου Onda 01-00-2883 (Σετ 7Τμχ) White-Grey,σετ: η περιγραφή δεν αναφέρει καρέκλες,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046642,Τραπεζαρία Κήπου-Bar Nofi 02-00-1167 (Σετ 5Τμχ) Με Μαξιλάρια Oak-Beige,σετ: η περιγραφή δεν αναφέρει καρέκλες,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1038523,Σετ Τραπεζαρια 3Τμχ Καρεκλες Hm5000.02 Και Τραπεζι Hm5079.02,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,72,Τραπέζι: Φ:60cm Υ:72,high,table dims from description,R7
+designdrops|1038557,Σετ Τραπεζαριας 3Τμχ Με 2 Καρεκλες &amp; Τραπεζι Hm5181.01,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,72,Τραπέζι: Φ:60cm Υ:72,high,table dims from description,R7
+designdrops|1222321,Τραπεζαρία (Σετ 5Τμχ) HM11428 Τραπέζι &amp; Πολυθρόνες 120x80cm White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Τραπέζι,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 120x80cm,R0
+designdrops|2000034,Τραπεζαρία (Σετ 5Τμχ) Salsa Ε2802 Natural-Black,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297461,Τραπεζαρία (Σετ 5Τμχ) Vegas Air 20.9975 Dark Grey,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297460,Τραπεζαρία (Σετ 5Τμχ) Vegas Air 20.9976 White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297462,Τραπεζαρία (Σετ 5Τμχ) Vegas Air 20.9977 White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297459,Τραπεζαρία (Σετ 5Τμχ) Vegas Air 20.9996 Taupe,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1222343,Τραπεζαρία (Σετ 7Τμχ) HM11425 Τραπέζι &amp; Πολυθρόνες 200x94cm White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Τραπέζι,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 200x94cm,R0
+designdrops|1236270,Τραπεζαρία Callan (Σετ 5Τμχ) 0226719 120x70cm Brown,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 120x70cm,R0
+designdrops|1102128,Τραπεζαρία HM11442 (Σετ 3τμχ) Με Τραπέζι Αλουμινίου 80x80 Και Λευκές Πολυθρόνες,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Τραπέζι,,2,,,,,medium,dining set: table has only 2 numbers (80x80 ); confirm table height/shape,
+designdrops|1102144,Τραπεζαρία HM11471 (Σετ 7τμχ) Με Τραπέζι Bruno 150X90 Και Πολυθρόνες Grey,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,7,6,150,90,75,"Τραπεζαρία: Μήκος: 150 cm, Πλάτος: 90 cm, Ύψος: 75",high,table dims from description,R7
+designdrops|1311322,Τραπεζαρία HM11475 (Σετ 7τμχ) Με Τραπέζι Bruno 150X90 Και Πολυθρόνες Endika Grey,σετ: χωρίς διάσταση τραπεζιού,HOLD,Τραπέζι,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 150X90 ,R0
+designdrops|1102190,Τραπεζαρία HM11534.01 (Σετ 5τμχ) Τραπέζι 120x80 Και Καρέκλες Με Σχοινί White,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Τραπέζι,,4,,,,,medium,dining set: table has only 2 numbers (120x80 ); confirm table height/shape,
+designdrops|1102176,Τραπεζαρία HM11536.01 (Σετ 3τμχ) Τραπέζι White 80x80 Και Καρέκλα Με Σχοινί,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,80,80,73,"Τραπεζαρία: Μήκος: 80 cm, Πλάτος: 80 cm, Ύψος: 73",high,table dims from description,R7
+designdrops|1111115,Τραπεζαρία Vegas Air 20.9984 (Σετ 5τμχ) 100X100-140cm Dark Grey,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,4,,,,,medium,dining set: table has only 2 numbers (100X100); confirm table height/shape,
+designdrops|1111116,Τραπεζαρία Vegas Air XL 20.9985 (Σετ 5τμχ) 100X100-140cm Taupe,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,4,,,,,medium,dining set: table has only 2 numbers (100X100); confirm table height/shape,
+designdrops|1111119,Τραπεζαρία Vegas Loft 20.9983 (Σετ 7τμχ) 100X100-140cm White,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,6,,,,,medium,dining set: table has only 2 numbers (100X100); confirm table height/shape,
+designdrops|2235612,Τραπεζαρία Κήπου (Σετ 3Τμχ) 644MYD1165 Anthracite,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,2,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2235613,Τραπεζαρία Κήπου (Σετ 3Τμχ) 644MYD1166 Cream,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,2,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046615,Τραπεζαρία Κήπου Bari 01-00-2358 (Σετ 7Τμχ) Natural-White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046616,Τραπεζαρία Κήπου Bari 01-00-2852 (Σετ 7Τμχ) Grey-Anthracite,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046652,Τραπεζαρία Κήπου Clint 01-00-2277 (Σετ 5Τμχ) White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046645,Τραπεζαρία Κήπου Emoti 01-00-1774 (Σετ 7Τμχ) Με Μαξιλάρια Beige-Anthracite,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1208444,"Τραπεζαρία Κήπου Esperia (Σετ 9Τμχ) Ε6869,8 Brown-Grey",σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,8,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|4326671,"Τραπεζαρία Κήπου Florida (Σετ 7Τμχ) Ε2365,1 Natural-Ecru",σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|4326672,"Τραπεζαρία Κήπου Florida (Σετ 7Τμχ) Ε2365,2 Natural-Cappuccino",σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2118100,Τραπεζαρία Κήπου Freeport/D7 01-00-2848 (Σετ 7Τμχ) Με Μαξιλάρια Grey-Natural,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2507343,Τραπεζαρία Κήπου Gordon (Σετ 3Τμχ) 278-125-019 Grey,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,2,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046623,Τραπεζαρία Κήπου Kamari 01-00-2800 (Σετ 7Τμχ) Με Μαξιλάρια White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2337523,Τραπεζαρία Κήπου Kliton-Clutch 200-000791 (Σετ 5Τμχ) White-Natural,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,4,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2118099,Τραπεζαρία Κήπου Mali/D9 01-00-2845 (Σετ 9Τμχ) Με Μαξιλάρια Ecru-Natural,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,8,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046609,Τραπεζαρία Κήπου Musses Rope 01-00-2071 (Σετ 7Τμχ) Khaki-Grey,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046641,Τραπεζαρία Κήπου Nofi 01-00-1748 (Σετ 7Τμχ) Με Μαξιλάρια Oak-Beige,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046646,Τραπεζαρία Κήπου Nofi 2.0 01-00-2069 (Σετ 11Τμχ) Beige-Oak,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,10,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046649,Τραπεζαρία Κήπου Nofi 2.0 01-00-2080 (Σετ 7Τμχ) Grey-Beige,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2118106,Τραπεζαρία Κήπου Onda 01-00-2882 (Σετ 7Τμχ) Grey-White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2118113,Τραπεζαρία Κήπου Piazza &amp; Falcon 02-00-1255 (Σετ 7Τμχ) White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2118114,Τραπεζαρία Κήπου Piazza &amp; York 02-00-1256 (Σετ 7Τμχ) White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046659,Τραπεζαρία Κήπου Riva 01-00-2841 (Σετ 7Τμχ) Με Μαξιλάρια Beige-Oak,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2235611,Τραπεζαρία Κήπου Toscana (Σετ 9Τμχ) 561CLR1314 Beige,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,8,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1107950,Τραπεζαρία Κήπου Valor-Calan 200-000382 (Σετ 5τμχ) Brown,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,4,,,,,high,dining set without table dimensions (founder rule),
+designdrops|2235610,Τραπεζαρία Κήπου Venedik (Σετ 9Τμχ) 561CLR1313 Beige,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,8,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1107970,Τραπεζαρία Κήπου Watson-Calan 200-000308 (Σετ 3τμχ) Brown,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+designdrops|1107897,Τραπεζαρία Κήπου Watson-Calan 200-000309 (Σετ 3τμχ) Brown,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+designdrops|2118111,Τραπεζαρία Κήπου Wing 01-00-2887 (Σετ 7Τμχ) Με Μαξιλάρια Grey-Natural,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046633,Τραπεζαρία Κήπου York 01-00-1451 (Σετ 7Τμχ) White,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046647,Τραπεζαρία Κήπου York 01-00-2070 (Σετ 9Τμχ) Beige-Oak,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,8,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2046634,Τραπεζαρία Κήπου York 01-00-2131 (Σετ 7Τμχ) Anthracite,σετ: χωρίς διάσταση τραπεζιού,HOLD,Σετ τραπεζαρίας,,6,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|941640,Τραπεζαρία Σετ 11Τμχ Vegas/Air XL 20.9993 100X260/300cm Dark Grey Siesta,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,10,,,,,medium,dining set: table has only 2 numbers (100X260); confirm table height/shape,
+designdrops|856144,Τραπεζαρία Σετ 3Τμχ Leon Brown HM5184.02,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,"Τραπέζι: Διάμετρος: 70 cm, Ύψος: 72",high,table dims from description,R7
+designdrops|856128,Τραπεζαρία Σετ 3Τμχ Leon Grey HM5184.01,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,"Τραπέζι: Διάμετρος: 70 cm, Ύψος: 72",high,table dims from description,R7
+designdrops|855818,Τραπεζαρία Σετ 5Τμχ Grey HM5201.01,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,150,90,72,"Τραπέζι: Μήκος: 150 cm, Πλάτος: 90 cm, Ύψος: 72",high,table dims from description,R7
+designdrops|941646,Τραπεζαρία Σετ 7Τμχ Air/Pacific 20.9989 180X90cm White Siesta,σετ: χωρίς διάσταση τραπεζιού,NEEDS FOUNDER,Σετ τραπεζαρίας,,6,,,,,medium,dining set: table has only 2 numbers (180X90cm); confirm table height/shape,
+designdrops|941647,Τραπεζαρία Σετ 7Τμχ Ares/Air XL / 20.9999 140X80cm Dark Grey Siesta,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,7,6,140,80,75,"Τραπέζι: Μήκος: 140 cm, Πλάτος: 80 cm, Ύψος: 75",high,table dims from description,R7
+designdrops|941653,Τραπεζαρία Σετ 9Τμχ Vegas/Air XL 20.9990 100X260/300cm Dove Grey Siesta,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,9,8,260,100,75,"Τραπέζι: Μήκος: 260/300 cm, Πλάτος: 100 cm, Ύψος: 75",high,table dims from description,R7
+designdrops|852169,"Τραπεζαρία Σετ Salsa 7Τμχ Black/Natural Ε280,S",σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,Σετ τραπεζαρίας,,2,,,,,high,dining set without table dimensions (founder rule),
+designdrops|856337,Τραπεζαρίας Σετ 5Τμχ White HM10459,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,120,80,72.5,"Τραπέζι: Μήκος: 120 cm, Πλάτος: 80 cm, Ύψος: 72.5",high,table dims from description,R7
+designdrops|920639,Αιώρα-Πολυθρόνα 3-50-243-0019 100X130cm Beige Click,χωρίς διαστάσεις,NEEDS FOUNDER,Κούνια,1,,,,,,medium,only 2 numbers in title (100X130cm): confirm height/footprint on merchant site,
+designdrops|1299387,Καναπές Baffin HM6054.03 Διθέσιος Με Μαξιλάρια Beige-Anthracite,χωρίς διαστάσεις,HOLD,Καναπές,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1037301,Καναπές Miami Dark Grey 53-0054 Siesta,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,128,77,89,Μ:128εκ Π:77εκ Υ:89εκ,high,dims from description,R5
+designdrops|1037300,Καναπές Miami White 53-0080 Siesta,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,128,77,89,Μ:128εκ Π:77εκ Υ:89εκ,high,dims from description,R5
+designdrops|1299384,Καναπές Shai HM6055.01 Τριθέσιος Με Μαξιλάρια White-Anthracite,χωρίς διαστάσεις,HOLD,Καναπές,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1051422,Καναπές Διθέσιος HM5523.02 Grey,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,144,70,79,Μ:144 cm Π:70 cm Y:79 cm,high,dims from description,R5
+designdrops|1051423,Καναπές Διθέσιος Με Μαξιλάρια HM5561.01 White,χωρίς διαστάσεις,ACCEPT,Καναπές,1,,128,79,90,Μ:128cm Π:79cm Y:90cm,high,dims from description,R5
+designdrops|1075767,Καρέκλα Daytona Brown 53-0087 Siesta,χωρίς διαστάσεις,HOLD,Καρέκλα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1071459,Καρέκλα Daytona Dark Grey 53-0088 Siesta,χωρίς διαστάσεις,HOLD,Καρέκλα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1075768,Καρέκλα Daytona White 53-0089 Siesta,χωρίς διαστάσεις,HOLD,Καρέκλα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1071460,Καρέκλα Florida Brown 53-0052 Siesta,χωρίς διαστάσεις,HOLD,Καρέκλα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1075769,Καρέκλα Florida Dark Grey 53-0056 Siesta,χωρίς διαστάσεις,HOLD,Καρέκλα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1037341,Καρέκλα Josephine Black 20-0019 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,Μ:55cm Π:45cm Υ:92cm,high,dims from description,R5
+designdrops|1037342,Καρέκλα Josephine White 20-0018 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,Μ:55cm Π:45cm Υ:92cm,high,dims from description,R5
+designdrops|1071465,Καρέκλα Juliette Light Green 20-2658 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,48,83,Μ:48εκ Π:53εκ Υ:83εκ,high,dims from description,R5
+designdrops|1071462,Καρέκλα Juliette Red 20-2655 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,53,48,83,Μ:48εκ Π:53εκ Υ:83εκ,high,dims from description,R5
+designdrops|1037357,Καρέκλα Napoleon Black 20-0014 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,Μ:55εκ Π:45εκ Υ:92εκ,high,dims from description,R5
+designdrops|1037355,Καρέκλα Napoleon Gold 20-0016 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,Μ:55εκ Π:45εκ Υ:92εκ,high,dims from description,R5
+designdrops|1037356,Καρέκλα Napoleon Silver Grey 20-0015 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,Μ:55εκ Π:45εκ Υ:92εκ,high,dims from description,R5
+designdrops|1037358,Καρέκλα Napoleon White 20-0013 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55,45,92,Μ:55εκ Π:45εκ Υ:92εκ,high,dims from description,R5
+designdrops|1037377,Καρέκλα Tiffany-S Light Blue 20-0052 Siesta,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,51,45,85,Μ:45cm Π:51cm Υ:85cm,high,dims from description,R5
+designdrops|1298545,Κούνια - Αιώρα Κρεμαστή Oriana 327-124-161 130x100cm White,χωρίς διαστάσεις,HOLD,Κούνια,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 130x100cm,R0
+designdrops|1202120,Κούνια-Aιώρα Sade 327-221-112 88x54cm Multi,χωρίς διαστάσεις,HOLD,Κούνια,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 88x54cm,R0
+designdrops|1202121,Κούνια-Aιώρα Sade 327-221-113 88x54cm Multi,χωρίς διαστάσεις,HOLD,Κούνια,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 88x54cm,R0
+designdrops|1202119,Κούνια-Aιώρα Tassel 327-123-119 120x110cm Beige,χωρίς διαστάσεις,HOLD,Κούνια,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 120x110cm,R0
+designdrops|1202118,Κούνια-Aιώρα Tassel 327-123-120 120x110cm Grey,χωρίς διαστάσεις,HOLD,Κούνια,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 120x110cm,R0
+designdrops|1227883,Κρεμαστή Φωλιά HM9345 80x150cm Μακραμέ Ecru,χωρίς διαστάσεις,HOLD,Κρεμαστή,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 80x150cm,R0
+designdrops|4327031,Κρεμαστή Φωλιά Millie HM5996.03 95x195cm White,χωρίς διαστάσεις,HOLD,Κρεμαστή,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 95x195cm,R0
+designdrops|1222226,"Μαξιλάρι Διαιρούμενο Για Πολυθρόνα Σκηνοθέτη Νάξος HM11252.60 45,5x38cm&amp;55,5x19cm Ecru",χωρίς διαστάσεις,EXCLUDE,,,,,,,,high,accessory (cushion/foot/bin),
+designdrops|1070002,Ξαπλώστρα Aqua White 02-0026 Siesta,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,187,64,30,Μ:187εκ Π:64εκ Υ:30εκ,high,dims from description,R5
+designdrops|1071443,Ξαπλώστρα Fiji Anthracite 53-0040 Siesta,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,187,73,44,Μ:187εκ Π:73εκ Υ:44εκ,high,dims from description,R5
+designdrops|1071442,Ξαπλώστρα Fiji Brown 53-0042 Siesta,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,187,73,44,Μ:187εκ Π:73εκ Υ:44εκ,high,dims from description,R5
+designdrops|1060420,Ξαπλώστρα Fiji Dove Grey 53-0041 Siesta,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,187,73,44,Μ:187εκ Π:73εκ Υ:44εκ,high,dims from description,R5
+designdrops|1071444,Ξαπλώστρα Fiji White 53-0044 Siesta,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,187,73,44,Μ:187εκ Π:73εκ Υ:44εκ,high,dims from description,R5
+designdrops|1231673,"Ξαπλώστρα Jaipur 152-000010 190x55,5cm White",χωρίς διαστάσεις,HOLD,Σεζλόνγκ / ξαπλώστρα,1,,,,,,,"description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 190x55,5cm",R0
+designdrops|1037447,Ξαπλώστρα Pacific Black/Black 53-0101 Siesta,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,193,68,35,Μ:193εκ Π:68εκ Υ:35εκ,high,dims from description,R5
+designdrops|1299363,Ξαπλώστρα Επαγγελματική Creta HM10357.06 200x61-66x31-91cm Οξιά Natural-Moca,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,202.5,66.5,102,Μήκος: 202.5 cm Πλάτος: 66.5 cm Ύψος: 30.5-102 cm,high,dims from description,R5
+designdrops|1075749,Ξαπλώστρα Επαγγελματική Αλουμινίου 34-0134 Blue,χωρίς διαστάσεις,NEEDS FOUNDER,Σεζλόνγκ / ξαπλώστρα,1,,,,,,medium,desc says Μ:192 Π:5 Υ:29 — width 5 cm is a typo; confirm width,
+designdrops|5044191,"Πολυθρόνα 261404-CH Με Μηχανισμό Αναδίπλωσης Στην Πλάτη, Με Μαξιλάρι Greige-Teak",χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1047651,"Πολυθρόνα Acapulco Ε245,2 Μέταλλο Μαύρο/Rattan Μαύρο",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,79,73,86,Μ:73εκ Π:79κ Υ:86εκ,high,dims from description,R5
+designdrops|1071360,Πολυθρόνα Artemis Black 20-0328 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,Μ:58εκ Π:58εκ Υ:45-82εκ,high,dims from description,R5
+designdrops|1071359,Πολυθρόνα Artemis Brown 20-0329 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,Μ:58εκ Π:58εκ Υ:45-82εκ,high,dims from description,R5
+designdrops|1059799,Πολυθρόνα Artemis Dark Grey 20-0333 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,Μ:58εκ Π:58εκ Υ:45-82εκ,high,dims from description,R5
+designdrops|1063652,Πολυθρόνα Artemis Dove Grey 20-0330 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,Μ:58εκ Π:58εκ Υ:45-82εκ,high,dims from description,R5
+designdrops|1071358,Πολυθρόνα Artemis Silver Grey 20-0327 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,Μ:58εκ Π:58εκ Υ:45-82εκ,high,dims from description,R5
+designdrops|1071361,Πολυθρόνα Artemis White 20-0332 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,58,82,Μ:58εκ Π:58εκ Υ:45-82εκ,high,dims from description,R5
+designdrops|1075787,Πολυθρόνα Aruba Brown 53-0002 Siesta,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1075786,Πολυθρόνα Aruba Dark Grey 53-0006 Siesta,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1075790,Πολυθρόνα Diva Black 20-0081 Siesta,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1071488,Πολυθρόνα Diva Dark Grey 20-0082 Siesta,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1059809,Πολυθρόνα Diva Silver Grey 20-0086 Siesta,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1071489,Πολυθρόνα Diva White 20-0080 Siesta,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1071353,Πολυθρόνα Ibiza Brown 53-0010 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,Μ:58εκ Π:59εκ Υ:46-87εκ,high,dims from description,R5
+designdrops|1071352,Πολυθρόνα Ibiza Dark Grey 53-0014 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,Μ:58εκ Π:59εκ Υ:46-87εκ,high,dims from description,R5
+designdrops|1075785,Πολυθρόνα Ibiza Dove Grey 53-0011 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,Μ:58εκ Π:59εκ Υ:46-87εκ,high,dims from description,R5
+designdrops|1071354,Πολυθρόνα Ibiza White 53-0012 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,59,58,87,Μ:58εκ Π:59εκ Υ:46-87εκ,high,dims from description,R5
+designdrops|5332846,Πολυθρόνα Jepa 01-00-2454 Armchair Teak,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1039443,Πολυθρόνα Leon HM5000.01 Γκρί,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,70,54.5,97,"Μ:54,5cm Π:70cm Υ:97cm",high,dims from description,R5
+designdrops|1039444,Πολυθρόνα Leon HM5000.02 Καφέ,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,70,54.5,97,"Μ:54,5cm Π:70cm Υ:97cm",high,dims from description,R5
+designdrops|1037468,Πολυθρόνα Miami Dark Grey 53-0053 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,76,72,89,Μ:72cm Π:76cm Υ:89cm,high,dims from description,R5
+designdrops|1037467,Πολυθρόνα Miami White 53-0082 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,76,72,89,Μ:72cm Π:76cm Υ:89cm,high,dims from description,R5
+designdrops|1059808,Πολυθρόνα Panama Brown 53-0007 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,64,58,80,Μ:58εκ Π:64εκ Υ:45-80εκ,high,dims from description,R5
+designdrops|1071486,Πολυθρόνα Panama Dark Grey 53-0008 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,64,58,80,Μ:58εκ Π:64εκ Υ:45-80εκ,high,dims from description,R5
+designdrops|1071487,Πολυθρόνα Panama White 53-0009 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,64,58,80,Μ:58εκ Π:64εκ Υ:45-80εκ,high,dims from description,R5
+designdrops|5332843,Πολυθρόνα Peach 01-00-517 White,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|5332839,Πολυθρόνα Relax 01-01-981 Natural,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2188057,Πολυθρόνα Rino 0900018 cm Natural,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1059810,Πολυθρόνα Romeo Beige 20-2651 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,Μήκος: 53 cm Πλάτος: 58 cm Ύψος: 44-83 cm,high,dims from description,R5
+designdrops|1063653,Πολυθρόνα Romeo Black 20-2654 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,Μήκος: 53 cm Πλάτος: 58 cm Ύψος: 44-83 cm,high,dims from description,R5
+designdrops|1070007,Πολυθρόνα Romeo Light Green 20-2653 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,Μήκος: 53 cm Πλάτος: 58 cm Ύψος: 44-83 cm,high,dims from description,R5
+designdrops|1071491,Πολυθρόνα Romeo Orange 20-2650 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,Μήκος: 53 cm Πλάτος: 58 cm Ύψος: 44-83 cm,high,dims from description,R5
+designdrops|1075798,Πολυθρόνα Romeo White 20-2649 Siesta,χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,58,53,83,Μήκος: 53 cm Πλάτος: 58 cm Ύψος: 44-83 cm,high,dims from description,R5
+designdrops|5332840,Πολυθρόνα Sera 13-02-713 Bronze,χωρίς διαστάσεις,HOLD,Πολυθρόνα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1044141,Πολυθρόνα Με Υποπόδιο Super Relax Ε618 Grey,χωρίς διαστάσεις,ACCEPT,Σεζλόνγκ / ξαπλώστρα,1,,165,65,112,Διαστάσεις:1 πολυθρόνα 165x65x112,medium,dims from description; «Πολυθρόνα» ≥130 cm long = lounger (existing rule 16/12),R5
+designdrops|1044146,"Πολυθρόνα Πτυσσόμενη Cricket Ε20121,9 White",χωρίς διαστάσεις,ACCEPT,Πολυθρόνα,1,,70,58,105,Διαστάσεις:1 πολυθρόνα58x70x105,high,dims from description,R5
+designdrops|1253359,"Πουφ Kapsul Stov VLKSL002MCMA 60x43,5cm Macchiato",χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,"description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x43,5cm",R0
+designdrops|4321194,Πουφ Winter 711/ 07 Khaki Gofis Home,χωρίς διαστάσεις,EXCLUDE,Πουφ καθίσματος,1,,,,,,high,no usable dimensions in title or description,
+designdrops|1450679,Πουφ Αδιάβροχο Baton 248FRN1121 70x70cm Red,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x70cm,R0
+designdrops|1450685,Πουφ Αδιάβροχο Baton 248FRN1124 70x70cm Purple,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x70cm,R0
+designdrops|1450681,Πουφ Αδιάβροχο Baton 248FRN1125 70x70cm Pink,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x70cm,R0
+designdrops|1450682,Πουφ Αδιάβροχο Baton 248FRN1126 70x70cm Yellow,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x70cm,R0
+designdrops|1450683,Πουφ Αδιάβροχο Baton 248FRN1129 70x70cm Orange,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x70cm,R0
+designdrops|2235576,Πουφ Αδιάβροχο Diamond 248FRN1149 60x90cm Blue,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x90cm,R0
+designdrops|1450689,Πουφ Αδιάβροχο Diamond 248FRN1151 60x90cm Pink,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x90cm,R0
+designdrops|1450690,Πουφ Αδιάβροχο Diamond 248FRN1152 60x90cm Yellow,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x90cm,R0
+designdrops|1450691,Πουφ Αδιάβροχο Diamond 248FRN1153 60x90cm Black,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x90cm,R0
+designdrops|1450693,Πουφ Αδιάβροχο Diamond 248FRN1155 60x90cm Orange,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x90cm,R0
+designdrops|1450694,Πουφ Αδιάβροχο Drop L 248FRN1180 80x80cm Red,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 80x80cm,R0
+designdrops|1450699,Πουφ Αδιάβροχο Drop L 248FRN1184 80x80cm Pink,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 80x80cm,R0
+designdrops|1450696,Πουφ Αδιάβροχο Drop L 248FRN1185 80x80cm Yellow,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 80x80cm,R0
+designdrops|1450700,Πουφ Αδιάβροχο Drop L 248FRN1186 80x80cm Black,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 80x80cm,R0
+designdrops|1450697,Πουφ Αδιάβροχο Drop L 248FRN1188 80x80cm Orange,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 80x80cm,R0
+designdrops|1450701,Πουφ Αδιάβροχο Siesta 248FRN1210 55x40cm Red,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 55x40cm,R0
+designdrops|1450702,Πουφ Αδιάβροχο Siesta 248FRN1211 55x40cm Purple,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 55x40cm,R0
+designdrops|1450703,Πουφ Αδιάβροχο Siesta 248FRN1212 55x40cm Pink,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 55x40cm,R0
+designdrops|1450704,Πουφ Αδιάβροχο Siesta 248FRN1213 55x40cm Yellow,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 55x40cm,R0
+designdrops|1450706,Πουφ Αδιάβροχο Siesta 248FRN1216 55x40cm Orange,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 55x40cm,R0
+designdrops|1237907,Πουφ Χελώνα LOR-P-TURTLE 115x85cm Beige-Olive Lorena Canals,χωρίς διαστάσεις,HOLD,Πουφ καθίσματος,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 115x85cm,R0
+designdrops|5402422,Σεζλόνγκ Devin 34.0047.1 58x95-102x78-95cm Grey,χωρίς διαστάσεις,HOLD,Σεζλόνγκ / ξαπλώστρα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 58x95,R0
+designdrops|1299445,"Σεζλόνγκ Λήμνος HM11435.02 &amp; Πανί 2x1 62,5x89-97x78-105cm Με Μπράτσα Natural-Black",χωρίς διαστάσεις,HOLD,Σεζλόνγκ / ξαπλώστρα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 2x1 ,R0
+designdrops|1299444,"Σεζλόνγκ Λήμνος ΗΜ11433.02 &amp; Πανί 2x1 62,5x89-97x78-105cm Με Μπράτσα Natural-Ecru",χωρίς διαστάσεις,HOLD,Σεζλόνγκ / ξαπλώστρα,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 2x1 ,R0
+designdrops|2188377,Σκαμπό Μεταλλικό 4658 44x40cm Beige-White,χωρίς διαστάσεις,HOLD,Σκαμπό,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 44x40cm,R0
+designdrops|2188378,Σκαμπό Μεταλλικό 4660 44x40cm Beige-White,χωρίς διαστάσεις,HOLD,Σκαμπό,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 44x40cm,R0
+designdrops|1297453,Σκαμπό Μπαρ Helen 20.0830 75cm White,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297449,Σκαμπό Μπαρ Helen 20.0832 75cm Dark Grey,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297452,Σκαμπό Μπαρ Helen 20.0833 75cm Taupe,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297451,Σκαμπό Μπαρ Helen 20.0834 75cm Olive Green,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297447,Σκαμπό Μπαρ Helen 20.0837 65cm White,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297442,Σκαμπό Μπαρ Helen 20.0838 65cm Black,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297443,Σκαμπό Μπαρ Helen 20.0839 65cm Dark Grey,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297446,Σκαμπό Μπαρ Helen 20.0840 65cm Taupe,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297445,Σκαμπό Μπαρ Helen 20.0841 65cm Olive Green,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1297444,Σκαμπό Μπαρ Helen 20.0842 65cm Marsala,χωρίς διαστάσεις,HOLD,Σκαμπό bar,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|2531193,Σκαμπώ Πλεχτό 90094 29x26cm Cream-Natural,χωρίς διαστάσεις,HOLD,Σκαμπό,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 29x26cm,R0
+designdrops|4322248,Σκαμπώ Πτυσσόμενο Μεταλλικό Disc 32237 33x45cm Black Zone Denmark,χωρίς διαστάσεις,HOLD,Σκαμπό,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 33x45cm,R0
+designdrops|4322249,Σκαμπώ Πτυσσόμενο Μεταλλικό Disc 32241 33x45cm Soft Grey Zone Denmark,χωρίς διαστάσεις,HOLD,Σκαμπό,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 33x45cm,R0
+designdrops|1060415,Τραπέζι Alma Anthracite 24-0206 70X70 cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (70X70 cm): confirm height/footprint on merchant site,
+designdrops|2046586,"Τραπέζι Big Sur/Τ 01-00-2814 Concrete 122x79,5cm White",χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,"description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 122x79,5cm",R0
+designdrops|1041999,Τραπέζι Catering - Συνεδρίου Πτυσσόμενο Στρόγγυλο HM5062,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,122,122,74,διάμετρος:122cm Υ:74cm,high,dims from description,R5
+designdrops|1887991,Τραπέζι City Werzalit 3Νηχο 08.0167.1 60x73cm Marble Zita Plus,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x73cm,R0
+designdrops|1887993,Τραπέζι City Werzalit 3Νηχο 08.0167.3 70x73cm Cement Zita Plus,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x73cm,R0
+designdrops|1887979,Τραπέζι City Werzalit 4Νηχο 08.0168.4 70x73cm Cement Zita Plus,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x73cm,R0
+designdrops|1060427,"Τραπέζι Easy Ε20092,9 120+(40)Χ80Χ74 cm",χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,120,80,74,120+(40)Χ80Χ74 cm / Μ:120-160εκΠ:80εκΥ:74εκ,high,"extendable 120→160, closed length used",R5
+designdrops|1059816,"Τραπέζι Garden Ε20211,9 150+(50)X100Χ74 cm",χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,150,100,74,150+(50)X100Χ74 cm,high,"extendable 150→200, closed length used",R5
+designdrops|1073836,Τραπέζι HM5131.11 Λευκό 200x94cm,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 200x94cm,R0
+designdrops|1073837,Τραπέζι HM5131.12 Γκρι 200x100cm,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 200x100cm,R0
+designdrops|1073850,Τραπέζι HM5570.02 Γκρι 120x80cm,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 120x80cm,R0
+designdrops|1073851,Τραπέζι HM5571.01 Λευκό 140x80cm,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 140x80cm,R0
+designdrops|1073852,Τραπέζι HM5571.02 Γκρι 140x80cm,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 140x80cm,R0
+designdrops|1068095,Τραπέζι HM5572.02 Γκρι 80x80cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (80x80cm): confirm height/footprint on merchant site,
+designdrops|1037595,Τραπέζι Octopus Black 20-0167 Siesta,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,60,60,75,Διάμετρος:60cm Υ:75cm,high,sold only in packs of 2; price is per table,R5
+designdrops|1037594,Τραπέζι Octopus Silver Grey 20-0165 Siesta,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,60,60,75,Διάμετρος:60cm Υ:75cm,high,sold only in packs of 2; price is per table,R5
+designdrops|1109408,"Τραπέζι Salsa Ε244,Τ 52x53cm Black-Natural",χωρίς διαστάσεις,ACCEPT,Τραπεζάκι καθιστικού,1,,52,52,53,Διάμετρος: 52 cm Ύψος: 53 cm,high,dims from description,R5
+designdrops|1111114,Τραπέζι Sky 20.0726 60X74cm Πτυσσόμενο White,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,60,60,74,Διάμετρος: 60 cm Ύψος: 74 cm,high,dims from description,R5
+designdrops|1111111,Τραπέζι Sky 20.0728 60X74cm Πτυσσόμενο Dark Grey,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,60,60,74,Διάμετρος: 60 cm Ύψος: 74 cm,high,dims from description,R5
+designdrops|1111113,Τραπέζι Sky 20.0729 60X74cm Πτυσσόμενο Taupe,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,60,60,74,Διάμετρος: 60 cm Ύψος: 74 cm,high,dims from description,R5
+designdrops|1111112,Τραπέζι Sky 20.0730 60X74cm Πτυσσόμενο Olive Green,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,60,60,74,Διάμετρος: 60 cm Ύψος: 74 cm,high,dims from description,R5
+designdrops|1037175,Τραπέζι Εko Ε894 Αίθριο Παραλληλόγραμμο 70x110cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (70x110cm): confirm height/footprint on merchant site,
+designdrops|1037176,"Τραπέζι Εko Ε894,1 Αίθριο Oval 70x110cm",χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (70x110cm): confirm height/footprint on merchant site,
+designdrops|1074221,Τραπέζι Επεκτεινόμενο 210x100 186486 White,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 210x100 ,R0
+designdrops|1044226,"Τραπέζι Επεκτεινόμενο Garden Oval Ε20212,9 Acacia",χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,180,90,74,M: 180-240cm Π: 90cm Υ: 74cm,high,dims from description,R5
+designdrops|1044224,"Τραπέζι Επεκτεινόμενο Garden Oval Ε20215,9 Acacia",χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,120,80,74,M: 120-170cm Π: 80cm Υ: 74cm,high,dims from description,R5
+designdrops|1044225,"Τραπέζι Επεκτεινόμενο Garden Ε20220,9 Acacia",χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,120,80,74,M: 120-170cm Π: 80cm Υ: 74cm,high,dims from description,R5
+designdrops|1887967,Τραπέζι Κέτερινγκ (Βαλίτσα) 41.0205 180x74cm White-Grey Zita Plus,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 180x74cm,R0
+designdrops|5011581,Τραπέζι Κήπου 393-126-015 100x75cm White,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 100x75cm,R0
+designdrops|5011582,Τραπέζι Κήπου 393-126-016 100x75cm Grey,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 100x75cm,R0
+designdrops|5011583,Τραπέζι Κήπου 393-126-017 100x75cm Cappuccino,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 100x75cm,R0
+designdrops|2467038,Τραπέζι Κήπου 631-125-044 70x71cm White,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x71cm,R0
+designdrops|2467036,Τραπέζι Κήπου 631-125-045 70x71cm Cappuccino,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x71cm,R0
+designdrops|2467037,Τραπέζι Κήπου 631-125-046 70x71cm Grey,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x71cm,R0
+designdrops|2467031,Τραπέζι Κήπου Silvio 0044-125-016 70x72cm Grey,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x72cm,R0
+designdrops|2467030,Τραπέζι Κήπου Silvio 0044-125-018 60x72cm Grey,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x72cm,R0
+designdrops|1224492,"Τραπέζι Κήπου Skiathos Ε364,1 70x70cm H.70cm Abs White",χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x70cm,R0
+designdrops|1298620,Τραπέζι Κήπου Στρογγυλό 327-91-078 80x70cm Grey,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,80,80,70,80x70cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188402,Τραπέζι Καφενείου 166027 60x72cm Black,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x72cm,R0
+designdrops|2188432,Τραπέζι Καφενείου 166027-Γ 60x72cm Black,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x72cm,R0
+designdrops|2188425,Τραπέζι Καφενείου Πτυσσόμενο 155510 60x72cm Black,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x72cm,R0
+designdrops|2188399,Τραπέζι Μπαρ Μεταλλικό Τετ/νο 186781 70x70cm Dark Grey,χωρίς διαστάσεις,HOLD,Τραπέζι μπαρ,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x70cm,R0
+designdrops|1074229,Τραπέζι Μπαρ Ξύλινο Στρογγυλό 90cm T5113-CR Red Shorea,χωρίς διαστάσεις,HOLD,Τραπέζι μπαρ,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1074212,Τραπέζι Ξύλινο Στρογγυλό 90cm Regent Kwilla,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|853236,Τραπέζι Οβάλ Επεκτεινόμενο Αυτόματο 203466 Brown Red 100x150+50x75cm,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,150,100,75,Μήκος: 150-200 cm Πλάτος: 100 cm Ύψος: 75 cm,high,dims from description,R5
+designdrops|853252,Τραπέζι Οβάλ Επεκτεινόμενο Αυτόματο 203467 Brown Red 80x140+40x75cm,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,140,80,75,Μήκος: 140-180 cm Πλάτος: 80 cm Ύψος: 75 cm,high,dims from description,R5
+designdrops|853266,Τραπέζι Οβάλ Επεκτεινόμενο Αυτόματο 203468 Brown Red 80x140+40x75cm,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,140,80,75,Μήκος: 140-180 cm Πλάτος: 80 cm Ύψος: 75 cm,high,dims from description,R5
+designdrops|2188414,Τραπέζι Παραλ/μο Μασίφ 3740 160x90cm Black,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 160x90cm,R0
+designdrops|2188654,Τραπέζι Πολυπροπυλένιου 251430 80x80cm Dark Grey,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 80x80cm,R0
+designdrops|2188651,Τραπέζι Πολυπροπυλένιου 251433 60x75cm White,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x75cm,R0
+designdrops|2188652,Τραπέζι Πολυπροπυλένιου 251434 60x75cm Grey,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 60x75cm,R0
+designdrops|6277424,Τραπέζι Πτυσσόμενο Bar Blow ΕΟ185 D. 80 H.110cm White,χωρίς διαστάσεις,ACCEPT,Τραπέζι μπαρ,1,,80,80,110,D. 80 H.110cm,high,"round bar table, diameter + height in title",
+designdrops|4322250,Τραπέζι Πτυσσόμενο Μεταλλικό Disc 32236 70x72cm Black Zone Denmark,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x72cm,R0
+designdrops|4322251,Τραπέζι Πτυσσόμενο Μεταλλικό Disc 32240 70x72cm Soft Grey Zone Denmark,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 70x72cm,R0
+designdrops|1036943,Τραπέζι Πτυσσόμενο Συνεδρίου Blow ΕΟ170 Λευκό183x76cm,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,183,76,74,Μ:183cm Π: 76cm Υ:74cm,high,dims from description,R5
+designdrops|2531772,Τραπέζι Ραττάν 84915 73x40cm Natural-Black,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 73x40cm,R0
+designdrops|2175821,Τραπέζι Στρογγυλό 203432 White 60x72cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,60,60,72,60x72cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188348,Τραπέζι Στρογγυλό Γαλβανισμένο Hpl 22484 60x74cm Beige,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,60,60,74,60x74cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188593,Τραπέζι Στρογγυλό Γκρι 186760 90x71cm Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,90,90,71,90x71cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188417,Τραπέζι Στρογγυλό Μασίφ 3746 110x75cm Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,110,110,75,110x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188416,Τραπέζι Στρογγυλό Μασίφ 3747 100x75cm Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,100,100,75,100x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188415,Τραπέζι Στρογγυλό Μασίφ 3749 80x75cm Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,80,80,75,80x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188405,Τραπέζι Στρογγυλό Μασίφ 3760 100x75cm Beige-White,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,100,100,75,100x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188404,Τραπέζι Στρογγυλό Μασίφ 3761 90x75cm Beige-White,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,90,90,75,90x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188403,Τραπέζι Στρογγυλό Μασίφ 3762 80x75cm Beige-White,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,80,80,75,80x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188420,Τραπέζι Στρογγυλό Μασίφ 3763 110x75cm Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,110,110,75,110x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188419,Τραπέζι Στρογγυλό Μασίφ 3764 100x75cm Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,100,100,75,100x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188408,Τραπέζι Στρογγυλό Μασίφ 3765 90x75cm Beige-Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,90,90,75,90x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188407,Τραπέζι Στρογγυλό Μασίφ 3766 80x75cm Beige-Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,80,80,75,80x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188406,Τραπέζι Στρογγυλό Μασίφ 3767 50x66cm Beige-White,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,50,50,66,50x66cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188428,Τραπέζι Στρογγυλό Με Ξύλο 223911 100x75cm Natural-Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,100,100,75,100x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188426,Τραπέζι Στρογγυλό Με Ξύλο 223945 80x75cm Natural-Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,80,80,75,80x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188427,Τραπέζι Στρογγυλό Με Ξύλο 223946 90x75cm Natural-Black,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,90,90,75,90x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2177820,Τραπέζι Στρογγυλό Ξύλινο TUR-9F AC 90x75cm Natural,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,90,90,75,90x75cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188614,Τραπέζι Στρογγυλό Ξύλο Οξυά 22527 70x72cm Natural,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,70,70,72,70x72cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188601,Τραπέζι Στρογγύλο Με Ξύλο 23995 80x73cm Black-Brown,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,80,80,73,80x73cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|2188649,Τραπέζι Στρόγγυλο Αλουμινίου Με Ξύλο 23993 60x73cm Natural-Grey,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,60,60,73,60x73cm,medium,"round table, 2 numbers read as Φ×H — confirm",R9
+designdrops|1036946,Τραπέζι Συνεδρίου Πτυσσόμενο Blow ΕΟ173 Λευκό 86x86cm,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,86,86,74,Μ:86εκ Π:86εκ Υ:74εκ,high,dims from description,R5
+designdrops|1036960,Τραπέζι Συνεδρίου Πτυσσόμενο Blow ΕΟ178 Λευκό 198x90cm,χωρίς διαστάσεις,NEEDS FOUNDER,Τραπέζι,1,,,,,,medium,only 2 numbers in title (198x90cm): confirm height/footprint on merchant site,
+designdrops|1036961,Τραπέζι Συνεδρίου Πτυσσόμενο Blow ΕΟ179 Λευκό (Βαλίτσα) 180x74cm,χωρίς διαστάσεις,ACCEPT,Τραπέζι,1,,180,74,74,Μ:180cm Π: 74cm Υ:74cm,high,dims from description,R5
+designdrops|2000145,Τραπέζι Συνεδρίου Πτυσσόμενο Blow-R ΕΟ191 94x74cm White-Grey,χωρίς διαστάσεις,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 94x74cm,R0
+designdrops|6222162,Τραπεζάκι Κήπου 393-125-001 50x52cm White,χωρίς διαστάσεις,HOLD,Τραπεζάκι καθιστικού,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 50x52cm,R0
+designdrops|2507351,Τραπεζάκι Κήπου 393-125-002 50x52cm Grey,χωρίς διαστάσεις,HOLD,Τραπεζάκι καθιστικού,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 50x52cm,R0
+designdrops|6222163,Τραπεζάκι Κήπου 393-125-003 50x52cm Cappuccino,χωρίς διαστάσεις,HOLD,Τραπεζάκι καθιστικού,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 50x52cm,R0
+designdrops|5347401,Τραπεζάκι Κήπου Scandinavia 01-01-479 50x50cm Natural,χωρίς διαστάσεις,HOLD,Τραπεζάκι καθιστικού,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0 · title has 2 numbers: 50x50cm,R0
+designdrops|1037242,"Ψάθα Καρέκλας Καφενείου 1212RC Υ949,1 39/33x35cm",χωρίς διαστάσεις,EXCLUDE,Καρέκλα,1,,,,,,high,replacement straw seat for a chair (accessory),
+designdrops|1060416,Τραπέζι Alma Anthracite 24-0202 Φ60 cm,χωρίς ύψος,EXCLUDE,Τραπέζι,1,,,,,,high,no usable dimensions in title or description,
+designdrops|1060418,Τραπέζι Alma Anthracite 24-0204 Φ70 cm,χωρίς ύψος,EXCLUDE,Τραπέζι,1,,,,,,high,no usable dimensions in title or description,
+designdrops|1060417,Τραπέζι Alma Black 24-0201 Φ60 cm,χωρίς ύψος,EXCLUDE,Τραπέζι,1,,,,,,high,no usable dimensions in title or description,
+designdrops|1109407,"Τραπέζι Park Ε5170,3 Φ60cm H.70cm Sand Brown",χωρίς ύψος,ACCEPT,Τραπέζι,1,,60,60,70,Διάμετρος: 60 cm Ύψος: 70 cm,high,dims from description,R5
+designdrops|1037172,Τραπέζι Εko Ε891 Παραδοσιακή Κολώνα Φ60/H74cm,χωρίς ύψος,ACCEPT,Τραπέζι,1,,60,60,74,Φ:60cm Υ:74cm,high,dims from description,R5
+designdrops|1037173,Τραπέζι Εko Ε892 Μάρμαρο/Τρίνυχο Φ60/H74cm,χωρίς ύψος,ACCEPT,Τραπέζι,1,,60,60,74,Φ60/H74,high,round: Φ and H written in title,
+designdrops|1750284,Τραπέζι Κήπου Moril HM6042.01 Φ150cm Anthracite-Natural,χωρίς ύψος,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1750285,Τραπέζι Κήπου Moril HM6042.02 Φ150cm White-Natural,χωρίς ύψος,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1750286,Τραπέζι Κήπου Moril HM6042.04 Φ150cm Champagne-Natural,χωρίς ύψος,HOLD,Τραπέζι,1,,,,,,,description unreadable (CSS-only first 600 chars); re-check after R0,R0
+designdrops|1037605,Τραπέζι Μεταλλικό Lara Μαύρο 24-0216 Φ60cm-H.103,χωρίς ύψος,ACCEPT,Τραπέζι μπαρ,1,,60,60,103,Διάμετρος:60cm Υ:103cm,high,dims from description,R5
+designdrops|1036958,"Τραπέζι Συνεδρίου Πτυσσόμενο Blow-R ΕΟ174,1 Λευκό Φ153/Η74cm Λευκό",χωρίς ύψος,ACCEPT,Τραπέζι,1,,153,153,74,Φ153/Η74,high,round: Φ and H written in title,
+designdrops|1036959,"Τραπέζι Συνεδρίου Πτυσσόμενο Blow-R ΕΟ175,1 Λευκό Φ181/Η74cm",χωρίς ύψος,ACCEPT,Τραπέζι,1,,180,180,74,Φ:180cm Υ:74cm,high,dims from description,R5
+esmarket|14800001,Πόδι Στήριξης ArteLibre Ανοιχτό Γκρι Μέταλλο 10cm 1Τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+esmarket|14800002,Πόδι Στήριξης ArteLibre Σκούρο Γκρι Μέταλλο 10cm 1Τμχ,σετ: δεν φαίνεται τραπέζι,EXCLUDE,,,,,,,,high,not furniture: set/pack keyword without any furniture word,R2
+esmarket|14990613,Σετ Τραπεζαρία Κήπου ArteLibre LYRA Μαύρο Γυαλί/Μέταλλο/Textilene Με 2 Σκαμπό 14990613,σετ: η περιγραφή δεν αναφέρει καρέκλες,NEEDS FOUNDER,Τραπέζι μπαρ,3,2,70,70,100,Τραπέζι κήπου LYRA Διαστάσεις: 70x70x100cm,medium,bar set (table h100 + 2 bar stools h124): no «σετ μπαρ» type — list as Τραπέζι μπαρ set?,
+esmarket|14990221,Σετ Τραπεζαρία Κήπου ArteLibre BURUNDI Μπαμπού Αλουμίνιο/Γυαλί Με 2 Πολυθρόνες 14990221,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: Φ70x72cm,high,table dims from description,R7
+esmarket|14990687,Σετ Τραπεζαρία Κήπου ArteLibre EPUPA Καρυδί/Λευκό Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990687,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,80,80,73,Διαστάσεις: 80x80x73cm,high,table dims from description,R7
+esmarket|14990688,Σετ Τραπεζαρία Κήπου ArteLibre EPUPA Καρυδί/Λευκό Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990688,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,80,80,73,Διαστάσεις: 80x80x73cm,high,table dims from description,R7
+esmarket|14990691,Σετ Τραπεζαρία Κήπου ArteLibre EPUPA Καρυδί/Φυσικό/Λευκό Rattan/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990691,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,80,80,73,Διαστάσεις: 80x80x73cm,high,table dims from description,R7
+esmarket|14990068,Σετ Τραπεζαρία Κήπου ArteLibre GANYMEDE Μέταλλο Μαύρο Με 2 Πολυθρόνες 14990068,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,,,,50,50,50,Διαστάσεις: Φ50x50cm,medium,"set with low table (lounge/«για 2 με τραπεζάκι»), not dining",R7
+esmarket|14990486,Σετ Τραπεζαρία Κήπου ArteLibre GANYMEDE Φυσικό/Μαύρο Μέταλλο/Rattan/Γυαλί Με 2 Πολυθρόνες 14990486,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,,,,50,50,50,Διαστάσεις: Φ50x50cm,medium,"set with low table (lounge/«για 2 με τραπεζάκι»), not dining",R7
+esmarket|14990112,Σετ Τραπεζαρία Κήπου ArteLibre HOWARD Φυσικό/Μαύρο Μέταλλο/Rattan Με 2 Καρέκλες,σετ: χωρίς διάσταση τραπεζιού,EXCLUDE,,,,45,45,40,Διαστάσεις: Φ45x40cm,medium,"set with low table (lounge/«για 2 με τραπεζάκι»), not dining",R7
+esmarket|14990697,Σετ Τραπεζαρία Κήπου ArteLibre NAMIBIA Καρυδί/Λευκό Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990697,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: 70x70x72cm,high,table dims from description,R7
+esmarket|14990698,Σετ Τραπεζαρία Κήπου ArteLibre NAMIBIA Καρυδί/Λευκό Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990698,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: 70x70x72cm,high,table dims from description,R7
+esmarket|14990701,Σετ Τραπεζαρία Κήπου ArteLibre NAMIBIA Καρυδί/Φυσικό/Λευκό Rattan/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990701,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: 70x70x72cm,high,table dims from description,R7
+esmarket|14990256,Σετ Τραπεζαρία Κήπου ArteLibre NAMIBIA Λευκό/Καρυδί Αλουμίνιο/Ξύλο Με 2 Καρέκλες 14990256,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: 70x70x72cm,high,table dims from description,R7
+esmarket|14990260,Σετ Τραπεζαρία Κήπου ArteLibre NAMIBIA Λευκό/Καρυδί Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990260,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: 70x70x72cm,high,table dims from description,R7
+esmarket|14990268,Σετ Τραπεζαρία Κήπου ArteLibre NAMIBIA Λευκό/Καρυδί Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990268,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: 70x70x72cm,high,table dims from description,R7
+esmarket|14990507,Σετ Τραπεζαρία Κήπου ArteLibre NOVA Μαύρο Ύφασμα/Μέταλλο Με 2 Πολυθρόνες 14990507,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990500,Σετ Τραπεζαρία Κήπου ArteLibre NOVA Μαύρο/Γκρι Rattan/Μέταλλο Με 2 Πολυθρόνες 14990500,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990514,Σετ Τραπεζαρία Κήπου ArteLibre NOVA Μαύρο/Γκρι Ύφασμα/Μέταλλο Με 2 Πολυθρόνες 14990514,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990492,Σετ Τραπεζαρία Κήπου ArteLibre NOVA Μαύρο/Μπεζ Rattan/Μέταλλο Με 2 Πολυθρόνες 14990492,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990522,Σετ Τραπεζαρία Κήπου ArteLibre NOVA Μαύρο/Φυσικό Rattan/Μέταλλο Με 2 Πολυθρόνες 14990522,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990738,Σετ Τραπεζαρία Κήπου ArteLibre RAROTONGA Καρυδί/Ανθρακί Polywood/Αλουμίνιο/Rattan Με 2 Πολυθρόνες 14990738,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990707,Σετ Τραπεζαρία Κήπου ArteLibre RAROTONGA Καρυδί/Λευκό Polywood/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990707,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990708,Σετ Τραπεζαρία Κήπου ArteLibre RAROTONGA Καρυδί/Λευκό Polywood/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990708,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990711,Σετ Τραπεζαρία Κήπου ArteLibre RAROTONGA Καρυδί/Φυσικό/Λευκό Polywood/Αλουμίνιο/Rattan Με 2 Πολυθρόνες 14990711,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: Φ60x70cm,high,table dims from description,R7
+esmarket|14990576,Σετ Τραπεζαρία Κήπου ArteLibre SUN Καφέ Γυαλί/Textilene/Μέταλλο Με 4 Πολυθρόνες 14990576,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,120,70,70,Διαστάσεις: 120x70x70cm,high,table dims from description,R7
+esmarket|14990578,Σετ Τραπεζαρία Κήπου ArteLibre SUN Καφέ Γυαλί/Textilene/Μέταλλο Με 4 Πολυθρόνες 14990578,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,150,90,70,Διαστάσεις: 150x90x70cm,high,table dims from description,R7
+esmarket|14990055,Σετ Τραπεζαρία Κήπου ArteLibre SUN Μέταλλο Καφέ Με 4 Πολυθρόνες 14990055,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,120,70,70,Διαστάσεις: 120x70x70cm,high,table dims from description,R7
+esmarket|14990503,Σετ Τραπεζαρία Κήπου ArteLibre TAURUS Μαύρο Γυαλί/Ύφασμα/Μέταλλο Με 2 Πολυθρόνες 14990503,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: 60x60x70cm,high,table dims from description,R7
+esmarket|14990496,Σετ Τραπεζαρία Κήπου ArteLibre TAURUS Μαύρο/Γκρι Rattan/Γυαλί/Μέταλλο Με 2 Πολυθρόνες 14990496,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: 60x60x70cm,high,table dims from description,R7
+esmarket|14990510,Σετ Τραπεζαρία Κήπου ArteLibre TAURUS Μαύρο/Γκρι Γυαλί/Ύφασμα/Μέταλλο Με 2 Πολυθρόνες 14990510,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: 60x60x70cm,high,table dims from description,R7
+esmarket|14990488,Σετ Τραπεζαρία Κήπου ArteLibre TAURUS Μαύρο/Μπεζ Rattan/Γυαλί/Μέταλλο Με 2 Πολυθρόνες 14990488,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: 60x60x70cm,high,table dims from description,R7
+esmarket|14990518,Σετ Τραπεζαρία Κήπου ArteLibre TAURUS Μαύρο/Φυσικό Rattan/Γυαλί/Μέταλλο Με 2 Πολυθρόνες 14990518,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,70,Διαστάσεις: 60x60x70cm,high,table dims from description,R7
+esmarket|14990756,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Ανθρακί Polywood/Αλουμίνιο/Rattan Με 2 Πολυθρόνες 14990756,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: Φ70x72cm,high,table dims from description,R7
+esmarket|14990765,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Ανθρακί Polywood/Αλουμίνιο/Rattan Με 2 Πολυθρόνες 14990765,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,72,Διαστάσεις: Φ60x72cm,high,table dims from description,R7
+esmarket|14990712,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Λευκό Polywood/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990712,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,72,Διαστάσεις: Φ60x72cm,high,table dims from description,R7
+esmarket|14990713,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Λευκό Polywood/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990713,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,72,Διαστάσεις: Φ60x72cm,high,table dims from description,R7
+esmarket|14990717,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Λευκό Polywood/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990717,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: Φ70x72cm,high,table dims from description,R7
+esmarket|14990718,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Λευκό Polywood/Αλουμίνιο/Ξύλο Με 2 Πολυθρόνες 14990718,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: Φ70x72cm,high,table dims from description,R7
+esmarket|14990716,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Φυσικό/Λευκό Polywood/Αλουμίνιο/Rattan Με 2 Πολυθρόνες 14990716,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,60,60,72,Διαστάσεις: Φ60x72cm,high,table dims from description,R7
+esmarket|14990721,Σετ Τραπεζαρία Κήπου ArteLibre TENERIFE Καρυδί/Φυσικό/Λευκό Polywood/Αλουμίνιο/Rattan Με 2 Πολυθρόνες 14990721,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: Φ70x72cm,high,table dims from description,R7
+esmarket|14990580,Σετ Τραπεζαρία Κήπου ArteLibre VULCAN Καφέ Γυαλί/Textilene/Μέταλλο Με 4 Πολυθρόνες 14990580,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,5,4,110,60,70,Διαστάσεις: 110x60x70cm,high,table dims from description,R7
+esmarket|14990223,Σετ Τραπεζαρία Κήπου BURUNDI Μπαμπού Αλουμίνιο/Γυαλί Με 2 Πολυθρόνες 14990223,σετ: χωρίς διάσταση τραπεζιού,ACCEPT,Σετ τραπεζαρίας,3,2,70,70,72,Διαστάσεις: Φ70x72cm,high,table dims from description,R7
