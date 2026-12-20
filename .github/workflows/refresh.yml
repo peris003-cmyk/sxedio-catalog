@@ -36,5 +36,5 @@ jobs:
       - name: Commit
         run: |
           git config user.name "sxedio-bot"; git config user.email "actions@users.noreply.github.com"
-          git add catalog.json sizes.json ranges.json meta.json groups.json logistics.json report.md pipeline/code/catalog_base.json descriptions.json pipeline/docs/product_descriptions.json pipeline/docs/product_descriptions_clean.json pipeline/new
+          git add catalog.json sizes.json ranges.json meta.json groups.json logistics.json attributes.json report.md pipeline/code/catalog_base.json descriptions.json pipeline/docs/product_descriptions.json pipeline/docs/product_descriptions_clean.json pipeline/new
           git diff --cached --quiet && echo "Καμία αλλαγή" || { git commit -q -m "Κατάλογος $(date -u +%Y-%m-%dT%H:%MZ)"; git push; }
