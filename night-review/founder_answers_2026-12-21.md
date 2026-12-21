@@ -11,3 +11,11 @@
 | 7 | Non-furniture «επιτραπέζιο» / gadget items | Exclude from outdoor; keep list for future interiors | — |
 
 Item-level answers: `founder_answers_2026-12-21.tsv` (59 rows, from the photo review file).
+
+#### Follow-up (same day)
+| # | Point | Founder answer |
+|---|---|---|
+| 8 | Katoikein 150x75x30 «Exclude + ξαπλώστρα» | Means type ξαπλώστρα (not excluded) |
+| 9 | Pouf typing | Approved: type by body position + «πουφ / μαλακό» tag |
+| 10 | Duojoy 150Χ160 (14 colours) | Open: no height |
+| 11 | Materials | Two fields (main + frame) approved in principle; filter use under discussion |
