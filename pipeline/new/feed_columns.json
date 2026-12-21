@@ -1,4 +1,57 @@
 {
+ "VidaXL.gr": {
+  "rows": 333565,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 100.0,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 100.0,
+   "category": 100.0,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 0.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 0.0,
+   "discount": 0.0,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 99.3,
+   "colour": 0.0,
+   "custom": 100.0,
+   "shipping": 0.0,
+   "gtin": 100.0
+  },
+  "samples": {
+   "custom": [
+    "8721288977007,PVC",
+    "8721288977014,PVC"
+   ],
+   "size": [
+    "60 x 1000 εκ",
+    "60 x 2000 εκ"
+   ],
+   "availability": [
+    "in stock"
+   ],
+   "gtin": [
+    "8721288977007",
+    "8721288977014"
+   ],
+   "part_number": [
+    "3394624",
+    "3394625"
+   ]
+  }
+ },
  "designdrops": {
   "rows": 175017,
   "fill_pct": {
@@ -33,14 +86,14 @@
   "samples": {
    "colour": [
     "WHITE",
-    "GREY"
+    "BLUE"
    ],
    "custom": [
     "new"
    ],
    "size": [
-    "King Size",
-    "Προσώπου"
+    "70X120",
+    "85x150"
    ],
    "availability": [
     "In Stock"
@@ -48,7 +101,7 @@
   }
  },
  "Katoikein": {
-  "rows": 22553,
+  "rows": 22552,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -81,14 +134,14 @@
   "samples": {
    "custom": [
     "0.00kg",
-    "7.00kg"
+    "3.70kg"
    ],
    "availability": [
     "Παράδοση σε 4 - 10 ημέρες"
    ],
    "part_number": [
-    "644927",
-    "645603"
+    "11660",
+    "12480"
    ]
   }
  },
@@ -139,7 +192,7 @@
   }
  },
  "esmarket": {
-  "rows": 12353,
+  "rows": 12333,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 99.9,
@@ -159,7 +212,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 9.3,
+   "discount": 9.2,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -171,37 +224,37 @@
   },
   "samples": {
    "colour": [
-    "Καφέ",
-    "Μαύρο"
+    "Λευκό",
+    "Πράσινο"
    ],
    "custom": [
     "new,,3.90",
-    "new,,6.20"
+    "new,,10.45"
    ],
    "shipping": [
     "3,90",
-    "6,20"
+    "10,45"
    ],
    "availability": [
     "Άμεσα Διαθέσιμο",
-    "Παράδοση σε 4-10 ημέρες"
+    "Παράδοση σε 1-3 ημέρες"
    ],
    "discount": [
-    "44",
-    "21"
+    "15",
+    "14"
    ],
    "barcode": [
-    "5207227032158",
-    "5207227032165"
+    "8002522321580",
+    "5205119907102"
    ],
    "part_number": [
-    "147-32020",
-    "147-32021"
+    "16-232158",
+    "95-690710"
    ]
   }
  },
  "La Redoute": {
-  "rows": 24496,
+  "rows": 24475,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -225,7 +278,7 @@
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
-   "size": 100.0,
+   "size": 99.9,
    "colour": 100.0,
    "custom": 100.0,
    "shipping": 0.0,
@@ -233,36 +286,36 @@
   },
   "samples": {
    "colour": [
-    "ΓΚΡΙ",
-    "ΔΙΑΦΟΡΑ ΧΡΩΜΑΤΑ"
+    "ΛΕΥΚΟ",
+    "ΠΡΑΣΙΝΟ"
    ],
    "custom": [
-    ",3613959946816",
-    ",3613959992561"
+    ",3613956561555",
+    ",3613956592177"
    ],
    "model_name": [
     "La Redoute Interieurs",
     "AM.PM"
    ],
    "size": [
-    "140x190 cm",
-    "50x30 cm"
+    "140 cm, 90 cm, 160 cm",
+    "50x70 cm, 70x70 cm, 2x50x70 cm, 2x65x65 cm, 2x60x60 cm, 40x7"
    ],
    "availability": [
     "Διαθέσιμο από 7 έως 12 ημέρες",
     "Άμεσα διαθέσιμο"
    ],
    "discount": [
-    "35,01",
-    "49,99"
+    "35,00",
+    "35,02"
    ],
    "gtin": [
-    "3613959946816",
-    "3613959992561"
+    "3613956561555",
+    "3613956592177"
    ],
    "part_number": [
-    "3613959946816",
-    "3613959992561"
+    "3613956561555",
+    "3613956592177"
    ]
   }
  },
@@ -312,8 +365,73 @@
    ]
   }
  },
+ "Dendron": {
+  "rows": 5754,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 100.0,
+   "part_number": 100.0,
+   "model_name": 0.0,
+   "product_name": 100.0,
+   "description": 100.0,
+   "category": 100.0,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 49.6,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 100.0,
+   "discount": 5.1,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 84.0,
+   "colour": 100.0,
+   "custom": 100.0,
+   "shipping": 96.9,
+   "gtin": 0.0
+  },
+  "samples": {
+   "colour": [
+    "Μαύρο",
+    "Γκρί"
+   ],
+   "custom": [
+    "3.00kg,4.90,2",
+    "3.00kg,4.90,1"
+   ],
+   "size": [
+    "25.2x20x27cm",
+    "31.8x14x29cm"
+   ],
+   "shipping": [
+    "4,90",
+    "10,00"
+   ],
+   "availability": [
+    "Άμεσα διαθέσιμο - Παράδοση σε 1 - 3 ημέρες"
+   ],
+   "discount": [
+    "10",
+    "20"
+   ],
+   "barcode": [
+    "5206753054818-001",
+    "5206753054832-001"
+   ],
+   "part_number": [
+    "0011554",
+    "0011555"
+   ]
+  }
+ },
  "24home.gr": {
-  "rows": 25223,
+  "rows": 25221,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -349,36 +467,36 @@
     "Πετρόλ"
    ],
    "custom": [
-    ",ΚΟΥΖΙΝΑ&gt;Μαχαιροπήρουνα,12",
-    ",ΚΟΥΖΙΝΑ&gt;Εργαλεία Κουζίνας &gt;Αξεσουάρ Μαγειρικής,12"
+    ",ΛΕΥΚΑ ΕΙΔΗ&gt;Υπνοδωμάτιο&gt;Παπλώματα Διπλά - Υπέρδιπλα,50",
+    ",ΚΟΥΖΙΝΑ&gt;Βάζα - Δοχεία,48"
    ],
    "model_name": [
-    "Tramontina",
-    "Max Home"
+    "Le Blanc",
+    "OXO"
    ],
    "size": [
     "Χωρίς Λάστιχο",
-    "40x60εκ."
+    "60ml"
    ],
    "shipping": [
     "3,00"
    ],
    "availability": [
-    "Διαθέσιμο από 4 έως 6 ημέρες",
-    "Άμεσα διαθέσιμο"
+    "Διαθέσιμο από 1 έως 3 ημέρες",
+    "Διαθέσιμο από 4 έως 6 ημέρες"
    ],
    "discount": [
-    "20",
-    "19"
+    "19",
+    "20"
    ],
    "part_number": [
-    "TR21199764",
-    "OL01600023"
+    "7010381-28",
+    "11234600"
    ]
   }
  },
  "Spitishop": {
-  "rows": 42838,
+  "rows": 42869,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -392,13 +510,13 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 61.9,
+   "extra_images": 61.7,
    "in_stock": 100.0,
    "availability": 0.0,
    "currency": 0.0,
    "price": 100.0,
-   "full_price": 33.5,
-   "discount": 33.5,
+   "full_price": 33.7,
+   "discount": 33.7,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -410,20 +528,20 @@
   },
   "samples": {
    "custom": [
-    "3.00,0.96 kg",
-    "0.00,1.42 kg"
+    "0.00,8.00 kg",
+    "3.00,0.26 kg"
    ],
    "shipping": [
     "3,00",
-    "4,00"
+    "1,50"
    ],
    "discount": [
-    "50.00",
-    "44.99"
+    "20.00",
+    "20.01"
    ],
    "part_number": [
-    "308230",
-    "908232"
+    "111841",
+    "195849"
    ]
   }
  },
@@ -460,20 +578,20 @@
   },
   "samples": {
    "custom": [
-    "1.000000 kg",
-    "1.300000 kg"
+    "6.000000 kg",
+    "0.200000 kg"
    ],
    "availability": [
     "Διαθέσιμο από 1 έως 3 ημέρες",
     "Άμεσα διαθέσιμο"
    ],
    "barcode": [
-    "7736635767522",
-    "7735805767522"
+    "6900933501374",
+    "6900901700655"
    ],
    "part_number": [
-    "MG50859",
-    "MG25641-4"
+    "a385d7d1e52d",
+    "6900933501374"
    ]
   }
  }
