@@ -17,7 +17,8 @@ cp "$WORK/code/"{catalog.json,sizes.json,ranges.json,descriptions.json,groups.js
 # v35 · χρώμα + υλικό (feed → τίτλος → ετικέτα περιγραφής). Αν αποτύχει, ΔΕΝ μπλοκάρει τη δημοσίευση του καταλόγου
 python3 "$WORK/code/attributes.py" "$WORK/code/catalog.json" "$WORK/code/descriptions.json" "$WORK/out/feed_attrs.json" "$ROOT/attributes.json" "$WORK/out/attributes_unmapped.json" > "$WORK/out/attributes_report.md" || { echo "attributes.py απέτυχε — κρατιέται το προηγούμενο attributes.json"; : > "$WORK/out/attributes_report.md"; }
 cp "$WORK/out/meta.json" "$ROOT/meta.json"
-cp "$WORK/out/logistics.json" "$ROOT/logistics.json"   # v33.3 · παράδοση + μεταφορικά για τη λίστα αγορών
+cp "$WORK/out/logistics.json" "$ROOT/logistics.json"
+cp "$WORK/out/extras.json" "$ROOT/extras.json"       # v36 · βάρος + συσκευασία (founder 21/12) — δεν τα διαβάζει ακόμα η εφαρμογή   # v33.3 · παράδοση + μεταφορικά για τη λίστα αγορών
 cat "$WORK/out/report.md" "$WORK/code/checks.md" "$WORK/out/attributes_report.md" > "$ROOT/report.md"
 cp "$WORK/out/attributes_unmapped.json" "$ROOT/pipeline/new/attributes_unmapped.json" 2>/dev/null || true
 cp "$WORK/docs/"product_descriptions{,_clean}.json "$ROOT/pipeline/docs/"

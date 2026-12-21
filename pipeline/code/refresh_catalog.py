@@ -6,12 +6,12 @@
 # (πιθανό σπασμένο feed) και το γράφουμε στην αναφορά. Τα άγνωστα (νέα) προϊόντα μετριούνται μόνο.
 import json, csv, sys, os, re, html, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from desc_clean import clean_feed
+from desc_clean import clean_feed, clean_rules
 KW = re.compile(r'τραπεζ[αά]κι|τραπ[εέ]ζι|καναπ[εέ]|γωνιακ|πολυθρ[οό]ν|καρ[εέ]κλ|σκαμπ[οό]|πάγκ|παγκ[αά]κι|ξαπλ[ωώ]στρ|σεζλ[οό]ν|υποπ[οό]δι|πουφ|μαξιλ[αά]ρ', re.I)
 DIMS = re.compile(r'\d\s*[xXχΧ×]\s*\d')
 def facts(d):
     """Σύντομα στοιχεία περιγραφής για τα σετ (15/12): ποια κομμάτια αναφέρει + οι προτάσεις με διαστάσεις (≤700 χαρ.)."""
-    t = clean_feed(d)
+    t = clean_feed(clean_rules(d))   # 21/12 (R0): πρώτα έξω το CSS του designdrops («#html-body[data-pb-style…]{…}»)
     kws = sorted({m.group(0).lower() for m in KW.finditer(t)})
     dims = [x.strip() for x in re.split(r'(?<=[.!;])\s+|\n|\s+-\s+', t) if DIMS.search(x)]
     return ('κομμάτια: ' + ', '.join(kws) + ' | ' + ' | '.join(dims))[:700]
@@ -100,7 +100,8 @@ for r in rows(FEED):
         else:
             unknown.append((m, key[1], r.get('product_name', ''), r.get('category', ''), r.get('size', ''),
                             r.get('price', ''), r.get('in_stock', ''), bool(r.get('tracking_url')), bool(r.get('image_url')),
-                            r.get('brand_name', ''), (r.get('description') or '')[:600], r.get('image_url', '') or '', facts(r.get('description')), r.get('tracking_url', '') or '',
+                            r.get('brand_name', ''), clean_feed(clean_rules(r.get('description') or ''))[:1500],   # 21/12 (R0): καθαρό κείμενο, όχι CSS · 1500 ώστε να φτάνουμε στις «Διαστάσεις:»
+                             r.get('image_url', '') or '', facts(r.get('description')), r.get('tracking_url', '') or '',
                             *logi(r)))   # [14] διαθεσιμότητα · [15] μεταφορικά (v33.3)   # [12] στοιχεία περιγραφής · [13] link   # [11] φωτό: για τις σελίδες ελέγχου
 
 # ενημέρωση
@@ -151,7 +152,7 @@ def opened(m, cat): return any(c in html.unescape(cat or '') for c in OPEN_CATS.
 cand = [u for u in unknown if known_cats[u[0]][u[3]] > 0 or opened(u[0], u[3])]
 # --- Νέα προϊόντα ΣΤΗ ΜΑΚΕΤΑ (feed-11, founder 15/12): βέβαια → μπαίνουν· αβέβαια → λίστα για τον founder ---
 # Ενεργό μόνο με SXEDIO_NEW=1 (στο workflow). Κανόνες: new_products.py · δοκιμή: tests/test98.py (99,6%).
-from new_products import classify, cheap_plastic
+from new_products import classify, cheap_plastic, extras, norm as _nrm
 _cf = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'new', 'confirmed_dims.json')
 CONF = {k: v for k, v in json.load(open(_cf, encoding='utf-8')).items() if not k.startswith('_')} if os.path.exists(_cf) else {}
 NEW_ON = os.environ.get('SXEDIO_NEW') == '1'
@@ -161,14 +162,15 @@ for u in cand:
     st, key, shape, w, d, h, why = classify(u[2], u[4], u[3], (u[12] if len(u) > 12 else '') + ' ' + u[10])
     p = num(u[5]); url = u[13] if len(u) > 13 else ''; img = u[11] if len(u) > 11 else ''
     if st == 'αβέβαιο' and f'{u[0]}|{u[1]}' in CONF: key, shape, w, d, h = CONF[f'{u[0]}|{u[1]}'][:5]; st = 'βέβαιο'   # επιβεβαίωση από site (16/12)
-    if cheap_plastic(u[2], p): st = 'εκτός'   # founder 16/12: φθηνές πλαστικές καρέκλες έξω
+    if cheap_plastic(u[2], p, u[0]): st = 'εκτός'   # founder 16/12: φθηνές πλαστικές καρέκλες έξω
     complete = p and p > 0 and url and img and (u[6] or 'Y').strip().upper() != 'N'
     if st == 'αβέβαιο' and complete: pending.append([u[0], u[1], u[2], why, img, p])
     if st != 'βέβαιο' or not complete or not NEW_ON: continue
     final.setdefault(key, []).append([u[1], u[0], html.unescape(u[2]), shape, float(w), float(d), float(h), p, url, img, u[9] or '', 0, 0.0])
     have.add((u[0], u[1])); added[key] += 1
 for k in final: final[k].sort(key=lambda q: q[7])
-if len(cand) > 40000: cand = [u[:10] + (u[10][:150],) + u[11:] for u in cand]   # όριο μεγέθους αρχείου στο repo
+if len(cand) > 40000: cand = [u[:10] + (u[10][:150],) + u[11:] for u in cand]
+else: cand = [u[:10] + (u[10][:600],) + u[11:] for u in cand]   # 21/12: οι κανόνες διαβάζουν 1500, το αρχείο κρατά 600 (μέγεθος repo)   # όριο μεγέθους αρχείου στο repo
 newstat = defaultdict(Counter)
 for u in unknown: newstat[u[0]]['άγνωστα'] += 1
 for u in cand:
@@ -189,6 +191,16 @@ for u in cand:
     if len(u) > 15: LOGI.setdefault(f'{u[0]}|{u[1]}', [u[14], u[15]])
 LOGI = {k: v for k, v in LOGI.items() if tuple(k.split('|', 1)) in have and (v[0] or v[1])}
 json.dump(LOGI, open(os.path.join(OUT, 'logistics.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+# v36 · extras.json (founder 21/12): "έμπορος|κωδικός" → {"kg": βάρος, "pack": [α, β, γ] συσκευασία} — ΜΟΝΟ ό,τι γράφει ο έμπορος, ποτέ ως διαστάσεις προϊόντος
+EXTRA = {}
+for (m, i), r in seen.items():
+    e = extras(_nrm(clean_feed(clean_rules(r.get('description') or ''))))
+    if e: EXTRA[f'{m}|{i}'] = e
+for u in cand:
+    if (u[0], u[1]) in have and f'{u[0]}|{u[1]}' not in EXTRA:
+        e = extras(_nrm(u[10] or ''))
+        if e: EXTRA[f'{u[0]}|{u[1]}'] = e
+json.dump(EXTRA, open(os.path.join(OUT, 'extras.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 # v35 · feed_attrs.json: "έμπορος|κωδικός" → [colour, custom] ΑΥΤΟΥΣΙΑ από το feed (πηγή για το attributes.py: χρώμα από `colour`, υλικό από `custom`)
 FATTR = {f'{m}|{i}': [str(r.get('colour') or '').strip()[:60], str(r.get('custom') or '').strip()[:80]] for (m, i), r in seen.items()}
 FATTR = {k: v for k, v in FATTR.items() if v[0] or v[1]}

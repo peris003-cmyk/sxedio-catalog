@@ -66,7 +66,7 @@ T = {(p['merchant'], str(p['id'])): p for p in json.load(open(TP, encoding='utf-
 import re, unicodedata
 def _n(s): return ''.join(c for c in unicodedata.normalize('NFD', (s or '').lower()) if not unicodedata.combining(c)).replace('ς', 'σ')
 BEACH = re.compile(r'παραλι|ακτινασ|θαλασσ|camping|κατασκην|φουσκωτ')
-ACCESSORY = re.compile(r'^(?:vidaxl\s+)?(?:καλυμμ|καλυμα|ανταλλακτ|θηκ|πλατη για|πανι\b|καραβοπαν|υφασμα\w*\s+(?:για|ανταλλακτ)|κουκουλ|βαση για|μαξιλαρ\w*\s+(?:για|καθισματ|πλατ|καναπ|παλετ|καρεκλ|ξαπλωστρ|πολυθρον|σεζλ|παγκ))')   # Log 371 · αξεσουάρ επίπλου έξω (founder 16/12)
+ACCESSORY = re.compile(r'^(?:vidaxl\s+)?(?:καλυμμ|καλυμα|ανταλλακτ|θηκ|πλατη για|πανι\b|καραβοπαν|υφασμα\w*\s+(?:για|ανταλλακτ)|κουκουλ|βαση για|μαξιλαρ\w*\s+(?:\S+\s+){0,4}(?:για|καθισματ|πλατ|καναπ|παλετ|καρεκλ|ξαπλωστρ|πολυθρον|σεζλ|παγκ)|ψαθα\s+καρεκλ)')   # 21/12 ίδιο με new_products · Log 371 · αξεσουάρ επίπλου έξω (founder 16/12)
 from new_products import cheap_plastic
 acc = 0
 plast = 0
@@ -80,7 +80,7 @@ for k in list(out):
         if t['group'] == 'Εκτός': drop += 1; continue
         if BEACH.search(_n(x[2])): drop += 1; beach += 1; continue   # Log 371 · παραλίας/camping/φουσκωτό έξω (founder 16/12)
         if ACCESSORY.match(_n(x[2])): drop += 1; acc += 1; continue
-        if cheap_plastic(x[2], x[7]): drop += 1; plast += 1; continue   # founder 16/12: φθηνές πλαστικές καρέκλες έξω
+        if cheap_plastic(x[2], x[7], x[1]): drop += 1; plast += 1; continue   # founder 16/12: φθηνές πλαστικές καρέκλες έξω
         while len(x) < 13: x.append(0.0)
         if t['is_set']: x[11] = int(t['persons'] or 0)
         fl = t.get('filters') or {}
