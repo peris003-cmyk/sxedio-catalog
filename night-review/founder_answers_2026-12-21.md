@@ -19,3 +19,5 @@ Item-level answers: `founder_answers_2026-12-21.tsv` (59 rows, from the photo re
 | 9 | Pouf typing | Approved: type by body position + «πουφ / μαλακό» tag |
 | 10 | Duojoy 150Χ160 (14 colours) | Open: no height |
 | 11 | Materials | Two fields (main + frame) approved in principle; filter use under discussion |
+| 12 | Duojoy (14) | Merchant site also says «Διάμετρος 150 cm, Ύψος 160 cm» — photo shows a low lounger, so 160 is the length, not the height. No real height anywhere → leave out (never invent). Add sanity check: height > length on loungers/poufs → review |
+| 13 | Material filter | Approved: one filter = main material (tables: surface/top · seating: what you see and sit on); frame shown on product. Loose cushions/pillows are NOT the chair's material (upholstered seat is) |
