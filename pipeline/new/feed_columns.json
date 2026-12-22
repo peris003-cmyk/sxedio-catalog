@@ -1,6 +1,6 @@
 {
  "VidaXL.gr": {
-  "rows": 333565,
+  "rows": 333378,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -32,35 +32,35 @@
   },
   "samples": {
    "custom": [
-    "8721288977007,PVC",
-    "8721288977014,PVC"
+    "8721364733091,Μαλλί",
+    "8721364733114,Μαλλί"
    ],
    "size": [
-    "60 x 1000 εκ",
-    "60 x 2000 εκ"
+    "36 εκ",
+    "44 εκ"
    ],
    "availability": [
     "in stock"
    ],
    "gtin": [
-    "8721288977007",
-    "8721288977014"
+    "8721364733091",
+    "8721364733114"
    ],
    "part_number": [
-    "3394624",
-    "3394625"
+    "3422514",
+    "3422516"
    ]
   }
  },
  "designdrops": {
-  "rows": 174818,
+  "rows": 175078,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
    "part_number": 0.0,
    "model_name": 0.0,
    "product_name": 100.0,
-   "description": 93.3,
+   "description": 93.2,
    "category": 100.0,
    "brand_name": 97.4,
    "site_url": 100.0,
@@ -72,12 +72,12 @@
    "availability": 100.0,
    "currency": 0.0,
    "price": 100.0,
-   "full_price": 4.8,
+   "full_price": 4.7,
    "discount": 0.0,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
-   "size": 38.3,
+   "size": 38.2,
    "colour": 99.9,
    "custom": 100.0,
    "shipping": 0.0,
@@ -85,15 +85,15 @@
   },
   "samples": {
    "colour": [
-    "APRICOT",
-    "GREEN"
+    "WHITE",
+    "CREAM"
    ],
    "custom": [
     "new"
    ],
    "size": [
-    "Τριθέσιο",
-    "45X45"
+    "Υπέρδιπλο",
+    "Μονό"
    ],
    "availability": [
     "In Stock"
@@ -101,7 +101,7 @@
   }
  },
  "Katoikein": {
-  "rows": 22528,
+  "rows": 22530,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -109,7 +109,7 @@
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 99.9,
-   "category": 94.0,
+   "category": 94.1,
    "brand_name": 100.0,
    "site_url": 100.0,
    "tracking_url": 100.0,
@@ -127,26 +127,26 @@
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
-   "custom": 94.6,
+   "custom": 94.7,
    "shipping": 0.0,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
     "0.00kg",
-    "3.00kg"
+    "5.00kg"
    ],
    "availability": [
     "Παράδοση σε 4 - 10 ημέρες"
    ],
    "part_number": [
-    "203471",
-    "203466"
+    "81287",
+    "81298"
    ]
   }
  },
  "EasyU": {
-  "rows": 18217,
+  "rows": 18071,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -166,7 +166,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 14.3,
+   "discount": 14.2,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -178,21 +178,21 @@
   },
   "samples": {
    "availability": [
-    "2-3 Εργάσιμες",
-    "4-10 ημέρες"
+    "2-3 εργάσιμες",
+    "2-3 Εργάσιμες"
    ],
    "discount": [
-    "6",
-    "2.02"
+    "3",
+    "2.99"
    ],
    "part_number": [
-    "05552",
-    "06926"
+    "SN-MR000005",
+    "SN-MR000001"
    ]
   }
  },
  "esmarket": {
-  "rows": 12317,
+  "rows": 12309,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 99.9,
@@ -224,8 +224,8 @@
   },
   "samples": {
    "colour": [
-    "Λευκό",
-    "Καφέ"
+    "Καφέ",
+    "Λευκό"
    ],
    "custom": [
     "new,,3.90",
@@ -236,25 +236,25 @@
     "6,20"
    ],
    "availability": [
-    "Παράδοση σε 4-10 ημέρες",
-    "Άμεσα Διαθέσιμο"
+    "Άμεσα Διαθέσιμο",
+    "Παράδοση σε 1-3 ημέρες"
    ],
    "discount": [
     "41",
     "38"
    ],
    "barcode": [
-    "3253562145635",
-    "4001116723131"
+    "5200105451638",
+    "5200105450945"
    ],
    "part_number": [
-    "2-14-563",
-    "575501.0009"
+    "90312D",
+    "90013"
    ]
   }
  },
  "La Redoute": {
-  "rows": 24441,
+  "rows": 24449,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -286,41 +286,41 @@
   },
   "samples": {
    "colour": [
-    "ΓΚΡΙ",
-    "ΜΠΛΕ"
+    "ΜΠΕΖ",
+    "ΔΙΑΦΟΡΑ ΧΡΩΜΑΤΑ"
    ],
    "custom": [
-    ",3614855949994",
-    ",3614856498477"
+    ",3614856060100",
+    ",3614856053126"
    ],
    "model_name": [
     "La Redoute Interieurs",
-    "La Redoute Collections"
+    "AM.PM"
    ],
    "size": [
-    "240x220 cm, 200x200 cm, 260x240 cm, 140x200 cm, 200x210 cm, ",
-    "63x63 cm, 50x70 cm, 65x100 cm"
+    "Αριστερός",
+    "One size"
    ],
    "availability": [
-    "Διαθέσιμο από 7 έως 12 ημέρες",
-    "Παράδοση έως 30 ημέρες"
+    "Παράδοση έως 30 ημέρες",
+    "Διαθέσιμο από 7 έως 12 ημέρες"
    ],
    "discount": [
-    "35,01",
-    "49,98"
+    "49,98",
+    "49,99"
    ],
    "gtin": [
-    "3614855949994",
-    "3614856498477"
+    "3614856060100",
+    "3614856053126"
    ],
    "part_number": [
-    "3614855949994",
-    "3614856498477"
+    "3614856060100",
+    "3614856053126"
    ]
   }
  },
  "Agiovlasitishome": {
-  "rows": 17823,
+  "rows": 17845,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -352,21 +352,21 @@
   },
   "samples": {
    "availability": [
-    "Αποστολή σε 4 - 10 ημέρες",
+    "Αποστολή σε 3 - 7 ημέρες",
     "Σε απόθεμα"
    ],
    "discount": [
-    "10",
-    "15"
+    "40",
+    "20"
    ],
    "part_number": [
-    "230310",
-    "230289"
+    "AST421",
+    "AST423"
    ]
   }
  },
  "24home.gr": {
-  "rows": 21353,
+  "rows": 21330,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -398,35 +398,35 @@
   },
   "samples": {
    "colour": [
-    "Πετρόλ",
-    "Μπεζ"
+    "Μπεζ",
+    "Πετρόλ"
    ],
    "custom": [
-    ",ΜΠΑΝΙΟ&gt;Κουρτίνες Μπάνιου,12",
-    ",ΚΟΥΖΙΝΑ&gt;Ποτήρια ,42"
+    ",ΚΟΥΖΙΝΑ&gt;Κούπες - Φλυτζάνια,150",
+    ",ΚΟΥΖΙΝΑ&gt;Κούπες - Φλυτζάνια&gt;Κούπες,150"
    ],
    "model_name": [
-    "estia",
-    "CRYSPO TRIO"
+    "CRYSPO TRIO",
+    "ESPIEL"
    ],
    "size": [
     "Χωρίς Λάστιχο",
-    "8x12.5x2.8cm"
+    "πηρούνι φαγητού"
    ],
    "shipping": [
     "3,00"
    ],
    "availability": [
-    "Διαθέσιμο από 7 έως 12 ημέρες",
-    "Διαθέσιμο από 4 έως 6 ημέρες"
+    "Διαθέσιμο από 4 έως 6 ημέρες",
+    "Άμεσα διαθέσιμο"
    ],
    "discount": [
     "20",
-    "15"
+    "18"
    ],
    "part_number": [
-    "02-18085",
-    "52.504.50"
+    "25.743.17",
+    "47.700.25"
    ]
   }
  },
@@ -445,7 +445,7 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 49.5,
+   "extra_images": 49.6,
    "in_stock": 100.0,
    "availability": 100.0,
    "currency": 0.0,
@@ -463,44 +463,44 @@
   },
   "samples": {
    "colour": [
-    "Μπλέ",
+    "Λευκό",
     "Μπεζ"
    ],
    "custom": [
-    "1.00kg,4.90,4",
-    "0.30kg,4.90,7"
+    "0.10kg,4.90,7",
+    "20.50kg,0.00,4"
    ],
    "size": [
-    "10x10x25cm",
-    "10x10x8cm"
+    "20x10x70cm",
+    "62x56x83cm"
    ],
    "shipping": [
     "4,90",
-    "15,00"
+    "10,00"
    ],
    "availability": [
     "Άμεσα διαθέσιμο - Παράδοση σε 1 - 3 ημέρες"
    ],
    "discount": [
-    "25",
+    "20",
     "10"
    ],
    "barcode": [
-    "8719152854325-007",
-    "8720194573679-012"
+    "8720194456385",
+    "8720093384369"
    ],
    "part_number": [
-    "825569",
-    "825473"
+    "220701",
+    "367965"
    ]
   }
  },
  "Spitishop": {
-  "rows": 43324,
+  "rows": 50351,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
-   "part_number": 94.2,
+   "part_number": 95.0,
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 100.0,
@@ -510,38 +510,38 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 62.6,
+   "extra_images": 61.5,
    "in_stock": 100.0,
    "availability": 0.0,
    "currency": 0.0,
    "price": 100.0,
-   "full_price": 33.4,
-   "discount": 33.4,
+   "full_price": 32.4,
+   "discount": 32.4,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
    "custom": 100.0,
-   "shipping": 87.7,
+   "shipping": 85.6,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
-    "3.00,0.60 kg",
-    "0.00,0.40 kg"
+    "0.00,8.50 kg",
+    "0.00,6.00 kg"
    ],
    "shipping": [
     "3,00",
-    "1,50"
+    "4,00"
    ],
    "discount": [
-    "10.00",
-    "20.00"
+    "40.01",
+    "30.00"
    ],
    "part_number": [
-    "02-34054",
-    "90-403"
+    "111407",
+    "111989"
    ]
   }
  },
@@ -578,20 +578,20 @@
   },
   "samples": {
    "custom": [
-    "1.000000 kg",
-    "1.300000 kg"
+    "6.000000 kg",
+    "0.200000 kg"
    ],
    "availability": [
     "Διαθέσιμο από 1 έως 3 ημέρες",
     "Άμεσα διαθέσιμο"
    ],
    "barcode": [
-    "7736635767522",
-    "7735805767522"
+    "6900933501374",
+    "6900901700655"
    ],
    "part_number": [
-    "MG50859",
-    "MG25641-4"
+    "a385d7d1e52d",
+    "6900933501374"
    ]
   }
  }
