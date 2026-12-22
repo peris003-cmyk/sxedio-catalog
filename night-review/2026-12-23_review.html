@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night review 22/12</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1b;--mute:#6b6a66;--line:#e2e0da;--acc:#2f6f5e;--accink:#fff;--sel:#e3f0ec;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--card:#21211f;--ink:#ecebe7;--mute:#a3a29d;--line:#3a3936;--acc:#5fb39b;--accink:#0d1f1a;--sel:#1f3530;--warn:#f0b35a}}
+:root[data-theme="dark"]{--bg:#161615;--card:#21211f;--ink:#ecebe7;--mute:#a3a29d;--line:#3a3936;--acc:#5fb39b;--accink:#0d1f1a;--sel:#1f3530;--warn:#f0b35a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:1100px;margin:0 auto;padding:0 16px}
+header{padding-top:20px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 12px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 16px}
+nav a{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;color:var(--ink);text-decoration:none;background:var(--card)}
+section.group{margin:28px 0}
+.gq{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.gq h2{font-size:16px;margin:0 0 6px}
+.gq p{margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card.done{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.ph{display:block;background:#fff;aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:contain;display:block}
+.body{padding:10px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.t{font-weight:600}
+.meta{color:var(--mute);font-size:13px}
+.dims{font-size:13px}
+.note{font-size:13px;color:var(--warn)}
+.desc{font-size:12.5px;color:var(--mute);max-height:6.2em;overflow:auto}
+.btns{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;font-size:13px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.on{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+button.small{font-size:12px;padding:4px 8px}
+input.nt{width:100%;font:inherit;font-size:13px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+a.mu{font-size:13px;color:var(--acc)}
+#exp textarea{width:100%;min-height:180px;font:12px/1.4 ui-monospace,Menlo,monospace;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+footer{padding:24px 16px 48px;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>Night review — 23/12/2026</h1>
+<p class="sub">Products that need your answer, grouped by question. Your answers stay in this browser. When done, go to <a href="#exp">Export answers</a> and paste the text into a work chat.</p>
+<nav id="nav"></nav>
+</header>
+<main id="main"></main>
+<main>
+<section id="exp" class="group">
+<div class="gq"><h2>Export answers</h2><p><span id="cnt">0</span> answered. Tab-separated: key, group, title, choice, note.</p>
+<div class="bar"><button id="selall">Select / copy all</button><button id="dl">Download file</button><button id="clr">Clear all answers</button></div>
+<textarea id="out" readonly></textarea></div>
+</section>
+</main>
+<footer>Nothing on this page changes the catalogue. Photos load from the merchants' servers.</footer>
+<script>
+const D={"items": [{"k": "VidaXL.gr|8721012312395", "g": "Q3", "t": "vidaXL Καναπές Κήπου Διθέσιος με Σκαμπό Καφέ Συνθετικό Ρατάν", "m": "VidaXL.gr", "p": 303.99, "n": "", "img": "https://vdxl.im/8721012312395_a_en_hd_1.jpg?t=1737375099", "url": "https://www.vidaxl.gr/e/vidaXLΚαναπέςΚήπουΔιθέσιοςμεΣκαμπόΚαφέΣυνθετικόΡατάν/8721012312395.html", "dims": "size «122 x 65 x 62 εκ»", "snip": "size «122 x 65 x 62 εκ»", "note": "sofa sold with stool/table in one product (question 3 of 22/12, still open)", "desc": "Χαλαρώστε και απολαύστε τον εξωτερικό σας χώρο σε αυτόν τον άνετο καναπέ κήπου με υποπόδια! Ανθεκτικό υλικό: Το ρατάν πολυαιθυλενίου, γνωστό και ως συ", "seats": "", "typ": ""}, {"k": "VidaXL.gr|8721012312401", "g": "Q3", "t": "vidaXL Καναπές Κήπου Διθέσιος με Σκαμπό Μαύρος Συνθετικό Ρατάν", "m": "VidaXL.gr", "p": 326.99, "n": "", "img": "https://vdxl.im/8721012312401_a_en_hd_1.jpg?t=1737375089", "url": "https://www.vidaxl.gr/e/vidaXLΚαναπέςΚήπουΔιθέσιοςμεΣκαμπόΜαύροςΣυνθετικόΡατάν/8721012312401.html", "dims": "size «122 x 65 x 62 εκ»", "snip": "size «122 x 65 x 62 εκ»", "note": "sofa sold with stool/table in one product (question 3 of 22/12, still open)", "desc": "Χαλαρώστε και απολαύστε τον εξωτερικό σας χώρο σε αυτόν τον άνετο καναπέ κήπου με υποπόδια! Ανθεκτικό υλικό: Το ρατάν πολυαιθυλενίου, γνωστό και ως συ", "seats": "", "typ": ""}, {"k": "VidaXL.gr|8721012309470", "g": "Q3", "t": "vidaXL Καναπές Κήπου Γωνιακός Γκρι Συνθ. Ρατάν Τραπέζι + Μαξιλάρια", "m": "VidaXL.gr", "p": 300.99, "n": "", "img": "https://vdxl.im/8721012309470_a_en_hd_1.jpg?t=1737375496", "url": "https://www.vidaxl.gr/e/vidaXLΚαναπέςΚήπουΓωνιακόςΓκριΣυνθ.ΡατάνΤραπέζι+Μαξιλάρια/8721012309470.html", "dims": "size «170 x 120 x 72.5 εκ»", "snip": "size «170 x 120 x 72.5 εκ»", "note": "sofa sold with stool/table in one product (question 3 of 22/12, still open)", "desc": "Αυτός ο γωνιακός καναπές κήπου σχήματος είναι η ιδανική προσθήκη στην αυλή, τη βεράντα ή τον κήπο σας, παρέχοντας έναν άνετο και φιλόξενο χώρο για να", "seats": "", "typ": ""}, {"k": "VidaXL.gr|8721451528371", "g": "Q4", "t": "vidaXL Σετ Μπιστρό Κήπου 3 τμχ. Φυσικό Στερεό Ξύλο Τίκ", "m": "VidaXL.gr", "p": 410.99, "n": "", "img": "https://vdxl.im/8721451528371_wbg-an-m_en_px16_1.jpg?t=1772552090178", "url": "https://www.vidaxl.gr/e/vidaXLΣετΜπιστρόΚήπου3τμχ.ΦυσικόΣτερεόΞύλοΤίκ/8721451528371.html", "dims": "size «110 x 75 εκ»", "snip": "size «110 x 75 εκ»", "note": "only 2 numbers for the table (question 4, still open)", "desc": "Αυτό το σετ από μασίφ ξύλο teak περιλαμβάνει ένα αναδιπλούμενο τραπέζι και καρέκλες, απόλυτα κατάλληλο για κήπους, ταράτσες και βεράντες. Ο σχεδιασμός", "seats": "", "typ": ""}, {"k": "VidaXL.gr|8720845857134", "g": "QM", "t": "vidaXL Σετ Τραπεζαρίας Κήπου 7 Τεμαχίων Μαύρο Textilene & Ατσάλι", "m": "VidaXL.gr", "p": 610.99, "n": "", "img": "https://vdxl.im/8720845857134_a_en_hd_1.jpg?t=1750403552", "url": "https://www.vidaxl.gr/e/vidaXLΣετΤραπεζαρίαςΚήπου7ΤεμαχίωνΜαύροTextilene&Ατσάλι/8720845857134.html", "dims": "size «140 x 70 x 90 εκ»", "snip": "size «140 x 70 x 90 εκ»", "note": "140×70 looks like the table but 90 cm is not a dining-table height (chair back?)", "desc": "Χαλαρώστε και απολαύστε ένα απογευματινό τσάι ή το γεύμα σας με την οικογένεια και τους φίλους σας γύρω από αυτό το σετ τραπεζαρίας κήπου! Ανθεκτικό υ", "seats": "", "typ": ""}, {"k": "VidaXL.gr|8721012309852", "g": "QC", "t": "vidaXL Ξαπλώστρα Διπλή Γκρι Συνθετικό Ρατάν με Σκίαστρο και Μαξιλάρια", "m": "VidaXL.gr", "p": 379.99, "n": "", "img": "https://vdxl.im/8721012309852_a_en_hd_1.jpg?t=1717967020", "url": "https://www.vidaxl.gr/e/vidaXLΞαπλώστραΔιπλήΓκριΣυνθετικόΡατάνμεΣκίαστροκαιΜαξιλάρια/8721012309852.html", "dims": "110 × 201 × 149", "snip": "size «110 x 201 x 149 εκ»", "note": "double lounger with canopy: 149 cm is the height with the canopy up", "desc": "Χαλαρώστε και απολαύστε την ύπαιθρο σε αυτή την άνετη διπλή ξαπλώστρα! Ανθεκτικό υλικό: Το ρατάν πολυαιθυλενίου, γνωστό και ως συνθετικό ρατάν, είναι", "seats": "", "typ": "Σεζλόνγκ / ξαπλώστρα"}, {"k": "VidaXL.gr|8721012309869", "g": "QC", "t": "vidaXL Ξαπλώστρα Διπλή Καφέ Συνθετικό Ρατάν με Σκίαστρο και Μαξιλάρια", "m": "VidaXL.gr", "p": 403.99, "n": "", "img": "https://vdxl.im/8721012309869_a_en_hd_1.jpg?t=1717967033", "url": "https://www.vidaxl.gr/e/vidaXLΞαπλώστραΔιπλήΚαφέΣυνθετικόΡατάνμεΣκίαστροκαιΜαξιλάρια/8721012309869.html", "dims": "110 × 201 × 149", "snip": "size «110 x 201 x 149 εκ»", "note": "double lounger with canopy: 149 cm is the height with the canopy up", "desc": "Χαλαρώστε και απολαύστε την ύπαιθρο σε αυτή την άνετη διπλή ξαπλώστρα! Ανθεκτικό υλικό: Το ρατάν πολυαιθυλενίου, γνωστό και ως συνθετικό ρατάν, είναι", "seats": "", "typ": "Σεζλόνγκ / ξαπλώστρα"}], "groups": [{"id": "Q3", "q": "VidaXL sofa sold together with a stool or a table in one product (same as question 3 of 22/12, still open). The size given is the whole set. Leave out like other lounge sets, or show as Καναπές / Γωνιακός καναπές?", "opts": ["Leave out (lounge set)", "Καναπές / Γωνιακός by first word"], "n": 3}, {"id": "QC", "q": "Double rattan lounger with a canopy: 110 × 201 cm, and 149 cm high is the height with the canopy up. Show as Σεζλόνγκ / ξαπλώστρα with these dimensions, or leave out (too big for a balcony / garden item)?", "opts": ["Σεζλόνγκ, 110×201×149", "Leave out"], "n": 2}, {"id": "Q4", "q": "Only 2 numbers for the table (same as question 4 of 22/12, still open): «110 x 75 εκ». Is it a 110 cm table, 75 cm high? Accept as a 2-seat bistro set, or leave out?", "opts": ["Accept: table 110, H 75", "Leave out"], "n": 1}, {"id": "QM", "q": "Dining set «7 τεμ.» with size 140 × 70 × 90. 140×70 looks like the table, but 90 cm is not a dining-table height (probably the chair back). Accept with table 140×70 and height 74–75 unknown, or leave out?", "opts": ["Accept as 140×70 table (set height later)", "Leave out"], "n": 1}]};
+const KEY='sxedio-night-2026-12-23';
+let A={};
+try{A=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){A={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){} renderExport()}
+function el(tag,attrs,kids){const e=document.createElement(tag);for(const k in (attrs||{})){if(k==='text')e.textContent=attrs[k];else if(k==='cls')e.className=attrs[k];else e.setAttribute(k,attrs[k])}(kids||[]).forEach(c=>c&&e.appendChild(c));return e}
+const nav=document.getElementById('nav'),main=document.getElementById('main');
+const byG={};D.items.forEach(x=>{(byG[x.g]=byG[x.g]||[]).push(x)});
+D.groups.forEach((g,gi)=>{
+  nav.appendChild(el('a',{href:'#'+g.id,text:(gi+1)+'. '+g.id+' ('+g.n+')'}));
+  const sec=el('section',{cls:'group',id:g.id});
+  const head=el('div',{cls:'gq'},[el('h2',{text:(gi+1)+'. '+g.n+' product'+(g.n>1?'s':'')}),el('p',{text:g.q})]);
+  const all=el('div',{cls:'btns'});
+  g.opts.forEach(o=>{const b=el('button',{cls:'small',text:'All in this group → '+o});b.onclick=()=>{byG[g.id].forEach(x=>{A[x.k]=Object.assign(A[x.k]||{},{c:o})});save();refresh(g.id)};all.appendChild(b)});
+  head.appendChild(all);sec.appendChild(head);
+  const grid=el('div',{cls:'grid'});
+  byG[g.id].forEach(x=>{
+    const img=el('img',{src:x.img,alt:x.t,loading:'lazy'});
+    const ph=el('a',{cls:'ph',href:x.img,target:'_blank',rel:'noopener'},[img]);
+    const price='€'+Number(x.p).toFixed(2)+(x.n&&String(x.n).trim()?' · pack/set of '+x.n:'');
+    const body=el('div',{cls:'body'},[
+      el('div',{cls:'t',text:x.t}),
+      el('div',{cls:'meta',text:x.m+' · '+price+(x.seats!==''&&x.seats!=null?' · seats proposed '+x.seats:'')+(x.typ?' · '+x.typ:'')}),
+      el('div',{cls:'dims',text:'Dimensions read: '+x.dims+(x.snip?' ('+x.snip+')':'')}),
+      x.note?el('div',{cls:'note',text:x.note}):null,
+      x.desc?el('div',{cls:'desc',text:x.desc}):null,
+      x.url?el('a',{cls:'mu',href:x.url,target:'_blank',rel:'noopener',text:'Merchant page ↗'}):null]);
+    const btns=el('div',{cls:'btns'});
+    g.opts.forEach(o=>{const b=el('button',{text:o,'data-o':o});b.onclick=()=>{const cur=(A[x.k]||{}).c;A[x.k]=Object.assign(A[x.k]||{},{c:cur===o?'':o});save();paint(card,x)};btns.appendChild(b)});
+    const nt=el('input',{cls:'nt',placeholder:'Note (optional)',value:(A[x.k]||{}).n||''});
+    nt.oninput=()=>{A[x.k]=Object.assign(A[x.k]||{},{n:nt.value});save();paint(card,x)};
+    body.appendChild(btns);body.appendChild(nt);
+    const card=el('div',{cls:'card','data-k':x.k},[ph,body]);
+    paint(card,x);grid.appendChild(card);
+  });
+  sec.appendChild(grid);main.appendChild(sec);
+});
+function paint(card,x){const a=A[x.k]||{};card.querySelectorAll('button[data-o]').forEach(b=>b.classList.toggle('on',b.getAttribute('data-o')===a.c));card.classList.toggle('done',!!(a.c||a.n))}
+function refresh(g){byG[g].forEach(x=>{const c=document.querySelector('.card[data-k="'+CSS.escape(x.k)+'"]');if(c)paint(c,x)})}
+const byK={};D.items.forEach(x=>byK[x.k]=x);
+function tsv(s){return String(s||'').replace(/[\t\r\n]+/g,' ')}
+function renderExport(){const lines=['key\tgroup\ttitle\tchoice\tnote'];let n=0;D.items.forEach(x=>{const a=A[x.k];if(a&&(a.c||a.n)){n++;lines.push([x.k,x.g,x.t,a.c||'',a.n||''].map(tsv).join('\t'))}});document.getElementById('out').value=lines.join('\n');document.getElementById('cnt').textContent=n}
+document.getElementById('selall').onclick=()=>{const t=document.getElementById('out');t.focus();t.select();try{if(navigator.clipboard)navigator.clipboard.writeText(t.value).catch(()=>{});else document.execCommand('copy')}catch(e){}};
+document.getElementById('dl').onclick=()=>{const b=new Blob([document.getElementById('out').value],{type:'text/tab-separated-values'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='founder_answers_2026-12-23.tsv';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
+document.getElementById('clr').onclick=()=>{if(confirm('Clear all answers?')){A={};save();D.groups.forEach(g=>refresh(g.id))}};
+renderExport();
+</script>
+</body>
+</html>
