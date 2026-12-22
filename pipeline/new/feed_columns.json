@@ -32,23 +32,23 @@
   },
   "samples": {
    "custom": [
-    "8721158345974,Πολυεστέρας",
-    "8721158346001,Πολυεστέρας"
+    "8721288977007,PVC",
+    "8721288977014,PVC"
    ],
    "size": [
-    "145 x 230 εκ",
-    "160 x 230 εκ"
+    "60 x 1000 εκ",
+    "60 x 2000 εκ"
    ],
    "availability": [
     "in stock"
    ],
    "gtin": [
-    "8721158345974",
-    "8721158346001"
+    "8721288977007",
+    "8721288977014"
    ],
    "part_number": [
-    "4014296",
-    "4014299"
+    "3394624",
+    "3394625"
    ]
   }
  },
@@ -101,7 +101,7 @@
   }
  },
  "Katoikein": {
-  "rows": 22532,
+  "rows": 22528,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -133,15 +133,15 @@
   },
   "samples": {
    "custom": [
-    "4.50kg",
-    "14.00kg"
+    "0.00kg",
+    "3.00kg"
    ],
    "availability": [
     "Παράδοση σε 4 - 10 ημέρες"
    ],
    "part_number": [
-    "09.0073",
-    "09.0074"
+    "203471",
+    "203466"
    ]
   }
  },
@@ -192,7 +192,7 @@
   }
  },
  "esmarket": {
-  "rows": 12321,
+  "rows": 12317,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 99.9,
@@ -206,13 +206,13 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 36.2,
+   "extra_images": 36.3,
    "in_stock": 100.0,
    "availability": 100.0,
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 9.2,
+   "discount": 9.1,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -224,8 +224,8 @@
   },
   "samples": {
    "colour": [
-    "Μπλε",
-    "Λευκό"
+    "Λευκό",
+    "Καφέ"
    ],
    "custom": [
     "new,,3.90",
@@ -236,25 +236,25 @@
     "6,20"
    ],
    "availability": [
-    "Άμεσα Διαθέσιμο",
-    "Παράδοση σε 1-3 ημέρες"
+    "Παράδοση σε 4-10 ημέρες",
+    "Άμεσα Διαθέσιμο"
    ],
    "discount": [
-    "15",
-    "14"
+    "41",
+    "38"
    ],
    "barcode": [
-    "5205566478989",
-    "5205566479016"
+    "3253562145635",
+    "4001116723131"
    ],
    "part_number": [
-    "580106.0004",
-    "580106.0007"
+    "2-14-563",
+    "575501.0009"
    ]
   }
  },
  "La Redoute": {
-  "rows": 24449,
+  "rows": 24441,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -274,7 +274,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 8.0,
+   "discount": 7.9,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -286,41 +286,41 @@
   },
   "samples": {
    "colour": [
-    "ΜΠΕΖ",
-    "ΜΑΥΡΟ"
+    "ΓΚΡΙ",
+    "ΜΠΛΕ"
    ],
    "custom": [
-    ",3614854744316",
-    ",3614854748680"
+    ",3614855949994",
+    ",3614856498477"
    ],
    "model_name": [
-    "AM.PM",
-    "La Redoute Interieurs"
+    "La Redoute Interieurs",
+    "La Redoute Collections"
    ],
    "size": [
-    "4 θέσεις, 3 θέσεις",
-    "Αριστερός, Δεξιός"
+    "240x220 cm, 200x200 cm, 260x240 cm, 140x200 cm, 200x210 cm, ",
+    "63x63 cm, 50x70 cm, 65x100 cm"
    ],
    "availability": [
-    "Παράδοση έως 30 ημέρες",
-    "Διαθέσιμο από 7 έως 12 ημέρες"
+    "Διαθέσιμο από 7 έως 12 ημέρες",
+    "Παράδοση έως 30 ημέρες"
    ],
    "discount": [
-    "20,00",
-    "35,00"
+    "35,01",
+    "49,98"
    ],
    "gtin": [
-    "3614854744316",
-    "3614854748680"
+    "3614855949994",
+    "3614856498477"
    ],
    "part_number": [
-    "3614854744316",
-    "3614854748680"
+    "3614855949994",
+    "3614856498477"
    ]
   }
  },
  "Agiovlasitishome": {
-  "rows": 17818,
+  "rows": 17823,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -352,21 +352,86 @@
   },
   "samples": {
    "availability": [
-    "Αποστολή σε 3 - 7 ημέρες",
+    "Αποστολή σε 4 - 10 ημέρες",
     "Σε απόθεμα"
    ],
    "discount": [
-    "20",
-    "10"
+    "10",
+    "15"
    ],
    "part_number": [
-    "TVL105",
-    "24.4.48600"
+    "230310",
+    "230289"
+   ]
+  }
+ },
+ "24home.gr": {
+  "rows": 21353,
+  "fill_pct": {
+   "product_id": 100.0,
+   "barcode": 0.0,
+   "part_number": 100.0,
+   "model_name": 100.0,
+   "product_name": 100.0,
+   "description": 74.7,
+   "category": 100.0,
+   "brand_name": 100.0,
+   "site_url": 100.0,
+   "tracking_url": 100.0,
+   "thumb_url": 0.0,
+   "image_url": 100.0,
+   "extra_images": 0.0,
+   "in_stock": 100.0,
+   "availability": 100.0,
+   "currency": 0.0,
+   "price": 100.0,
+   "full_price": 100.0,
+   "discount": 0.1,
+   "times_bought": 0.0,
+   "program_id": 100.0,
+   "program_name": 100.0,
+   "size": 1.1,
+   "colour": 0.7,
+   "custom": 100.0,
+   "shipping": 77.6,
+   "gtin": 0.0
+  },
+  "samples": {
+   "colour": [
+    "Πετρόλ",
+    "Μπεζ"
+   ],
+   "custom": [
+    ",ΜΠΑΝΙΟ&gt;Κουρτίνες Μπάνιου,12",
+    ",ΚΟΥΖΙΝΑ&gt;Ποτήρια ,42"
+   ],
+   "model_name": [
+    "estia",
+    "CRYSPO TRIO"
+   ],
+   "size": [
+    "Χωρίς Λάστιχο",
+    "8x12.5x2.8cm"
+   ],
+   "shipping": [
+    "3,00"
+   ],
+   "availability": [
+    "Διαθέσιμο από 7 έως 12 ημέρες",
+    "Διαθέσιμο από 4 έως 6 ημέρες"
+   ],
+   "discount": [
+    "20",
+    "15"
+   ],
+   "part_number": [
+    "02-18085",
+    "52.504.50"
    ]
   }
  },
  "Dendron": {
-  "rows": 5749,
+  "rows": 5738,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 100.0,
@@ -398,109 +463,44 @@
   },
   "samples": {
    "colour": [
-    "Μονόχρωμο",
-    "Ρόζ"
+    "Μπλέ",
+    "Μπεζ"
    ],
    "custom": [
-    "0.20kg,4.90,2",
-    "0.10kg,4.90,1"
+    "1.00kg,4.90,4",
+    "0.30kg,4.90,7"
    ],
    "size": [
-    "200x160x0cm",
-    "200x120x0cm"
+    "10x10x25cm",
+    "10x10x8cm"
    ],
    "shipping": [
     "4,90",
-    "10,00"
+    "15,00"
    ],
    "availability": [
     "Άμεσα διαθέσιμο - Παράδοση σε 1 - 3 ημέρες"
    ],
    "discount": [
-    "20",
+    "25",
     "10"
    ],
    "barcode": [
-    "5206400181973",
-    "5206482029170"
+    "8719152854325-007",
+    "8720194573679-012"
    ],
    "part_number": [
-    "11555",
-    "25083"
-   ]
-  }
- },
- "24home.gr": {
-  "rows": 21355,
-  "fill_pct": {
-   "product_id": 100.0,
-   "barcode": 0.0,
-   "part_number": 100.0,
-   "model_name": 100.0,
-   "product_name": 100.0,
-   "description": 74.7,
-   "category": 100.0,
-   "brand_name": 100.0,
-   "site_url": 100.0,
-   "tracking_url": 100.0,
-   "thumb_url": 0.0,
-   "image_url": 100.0,
-   "extra_images": 0.0,
-   "in_stock": 100.0,
-   "availability": 100.0,
-   "currency": 0.0,
-   "price": 100.0,
-   "full_price": 100.0,
-   "discount": 0.1,
-   "times_bought": 0.0,
-   "program_id": 100.0,
-   "program_name": 100.0,
-   "size": 1.0,
-   "colour": 0.7,
-   "custom": 100.0,
-   "shipping": 77.6,
-   "gtin": 0.0
-  },
-  "samples": {
-   "colour": [
-    "Μπεζ",
-    "Πετρόλ"
-   ],
-   "custom": [
-    ",ΔΙΑΚΟΣΜΗΣΗ&gt;Σαλόνι&gt;Κουτιά - Καλάθια,1",
-    ",ΔΙΑΚΟΣΜΗΣΗ&gt;Σαλόνι&gt;Κουτιά - Καλάθια,12"
-   ],
-   "model_name": [
-    "ESPIEL",
-    "METALTEX"
-   ],
-   "size": [
-    "Χωρίς Λάστιχο",
-    "180x300εκ."
-   ],
-   "shipping": [
-    "3,00"
-   ],
-   "availability": [
-    "Άμεσα διαθέσιμο",
-    "Διαθέσιμο από 4 έως 6 ημέρες"
-   ],
-   "discount": [
-    "20",
-    "30"
-   ],
-   "part_number": [
-    "TAK218",
-    "TAK219"
+    "825569",
+    "825473"
    ]
   }
  },
  "Spitishop": {
-  "rows": 44364,
+  "rows": 43324,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
-   "part_number": 94.3,
+   "part_number": 94.2,
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 100.0,
@@ -510,38 +510,38 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 62.4,
+   "extra_images": 62.6,
    "in_stock": 100.0,
    "availability": 0.0,
    "currency": 0.0,
    "price": 100.0,
-   "full_price": 33.1,
-   "discount": 33.1,
+   "full_price": 33.4,
+   "discount": 33.4,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
    "custom": 100.0,
-   "shipping": 87.2,
+   "shipping": 87.7,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
-    "3.00,0.99 kg",
-    "3.00,0.70 kg"
+    "3.00,0.60 kg",
+    "0.00,0.40 kg"
    ],
    "shipping": [
     "3,00",
     "1,50"
    ],
    "discount": [
-    "30.00",
-    "10.00"
+    "10.00",
+    "20.00"
    ],
    "part_number": [
-    "217622",
-    "150166"
+    "02-34054",
+    "90-403"
    ]
   }
  },
