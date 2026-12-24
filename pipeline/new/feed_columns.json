@@ -53,14 +53,14 @@
   }
  },
  "designdrops": {
-  "rows": 175284,
+  "rows": 175369,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
    "part_number": 0.0,
    "model_name": 0.0,
    "product_name": 100.0,
-   "description": 93.2,
+   "description": 93.1,
    "category": 100.0,
    "brand_name": 97.4,
    "site_url": 100.0,
@@ -77,7 +77,7 @@
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
-   "size": 38.2,
+   "size": 38.1,
    "colour": 99.9,
    "custom": 100.0,
    "shipping": 0.0,
@@ -85,15 +85,15 @@
   },
   "samples": {
    "colour": [
-    "CAPPUCCINO",
-    "ECRU"
+    "YELLOW-GOLD",
+    "BORDO"
    ],
    "custom": [
     "new"
    ],
    "size": [
-    "Υπέρδιπλo",
-    "Διπλό"
+    "140X200cm",
+    "160X230cm"
    ],
    "availability": [
     "In Stock"
@@ -101,7 +101,7 @@
   }
  },
  "Katoikein": {
-  "rows": 22615,
+  "rows": 25087,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -109,7 +109,7 @@
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 99.9,
-   "category": 94.1,
+   "category": 94.8,
    "brand_name": 100.0,
    "site_url": 100.0,
    "tracking_url": 100.0,
@@ -127,33 +127,33 @@
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
-   "custom": 94.8,
+   "custom": 95.4,
    "shipping": 0.0,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
-    "1.00kg",
-    "19.00kg"
+    "0.00kg",
+    "3.70kg"
    ],
    "availability": [
     "Παράδοση σε 4 - 10 ημέρες"
    ],
    "part_number": [
-    "VIDAM31202",
-    "VIDAM71801"
+    "33034",
+    "33033"
    ]
   }
  },
  "EasyU": {
-  "rows": 18108,
+  "rows": 18066,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
    "part_number": 100.0,
    "model_name": 0.0,
    "product_name": 100.0,
-   "description": 99.6,
+   "description": 99.7,
    "category": 91.2,
    "brand_name": 99.9,
    "site_url": 100.0,
@@ -166,7 +166,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 14.2,
+   "discount": 14.3,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -178,21 +178,21 @@
   },
   "samples": {
    "availability": [
-    "2-3 εργάσιμες",
+    "4-10 ημέρες",
     "2-3 Εργάσιμες"
    ],
    "discount": [
-    "6",
-    "6.08"
+    "2",
+    "1.97"
    ],
    "part_number": [
-    "SN-214A",
-    "SN-1500"
+    "GP037-0330,2",
+    "6972222556707D"
    ]
   }
  },
  "esmarket": {
-  "rows": 12276,
+  "rows": 11922,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 99.9,
@@ -206,18 +206,18 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 36.5,
+   "extra_images": 37.9,
    "in_stock": 100.0,
    "availability": 100.0,
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 9.0,
+   "discount": 9.2,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
    "size": 0.0,
-   "colour": 25.7,
+   "colour": 26.5,
    "custom": 100.0,
    "shipping": 99.9,
    "gtin": 0.0
@@ -225,36 +225,36 @@
   "samples": {
    "colour": [
     "Καφέ",
-    "Πολύχρωμο"
+    "Λευκό"
    ],
    "custom": [
     "new,,3.90",
-    "new,,6.20"
+    "new,,8.50"
    ],
    "shipping": [
     "3,90",
-    "6,20"
+    "8,50"
    ],
    "availability": [
-    "Παράδοση σε 1-3 ημέρες",
-    "Άμεσα Διαθέσιμο"
+    "Άμεσα Διαθέσιμο",
+    "Παράδοση σε 1-3 ημέρες"
    ],
    "discount": [
-    "41",
-    "14"
+    "10",
+    "18"
    ],
    "barcode": [
-    "5201536011422",
-    "5201536130055"
+    "5052847037300",
+    "4048500696121"
    ],
    "part_number": [
-    "1142",
-    "0100-003005"
+    "110300896",
+    "696121921"
    ]
   }
  },
  "La Redoute": {
-  "rows": 24511,
+  "rows": 24820,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -274,7 +274,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 8.2,
+   "discount": 8.1,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -286,94 +286,48 @@
   },
   "samples": {
    "colour": [
-    "ΚΙΤΡΙΝΟ",
-    "ΠΡΑΣΙΝΟ"
+    "ΚΑΦΕ",
+    "ΜΠΕΖ"
    ],
    "custom": [
-    ",3614855430911",
-    ",3614856119631"
+    ",3614852717763",
+    ",3613959628224"
    ],
    "model_name": [
     "La Redoute Interieurs",
-    "La Redoute Collections"
+    "EMMANUEL GALLINA X AM.PM"
    ],
    "size": [
-    "140x190 cm, 90x190 cm, 160x200 cm, 180x200 cm, 140x200 cm",
-    "160x200 cm, 140x190 cm, 140x200 cm, 180x200 cm, 90x190 cm"
+    "3 θέσεις, 2 θέσεις",
+    "2 θέσεις, 3 θέσεις"
    ],
    "availability": [
-    "Διαθέσιμο από 7 έως 12 ημέρες",
-    "Άμεσα διαθέσιμο"
+    "Παράδοση έως 30 ημέρες",
+    "Διαθέσιμο από 7 έως 12 ημέρες"
    ],
    "discount": [
-    "35,01",
-    "49,99"
+    "35,00",
+    "69,99"
    ],
    "gtin": [
-    "3614855430911",
-    "3614856119631"
+    "3614852717763",
+    "3613959628224"
    ],
    "part_number": [
-    "3614855430911",
-    "3614856119631"
-   ]
-  }
- },
- "Agiovlasitishome": {
-  "rows": 17815,
-  "fill_pct": {
-   "product_id": 100.0,
-   "barcode": 0.0,
-   "part_number": 100.0,
-   "model_name": 0.0,
-   "product_name": 100.0,
-   "description": 0.0,
-   "category": 100.0,
-   "brand_name": 100.0,
-   "site_url": 100.0,
-   "tracking_url": 100.0,
-   "thumb_url": 0.0,
-   "image_url": 100.0,
-   "extra_images": 0.0,
-   "in_stock": 100.0,
-   "availability": 100.0,
-   "currency": 0.0,
-   "price": 100.0,
-   "full_price": 100.0,
-   "discount": 78.2,
-   "times_bought": 0.0,
-   "program_id": 100.0,
-   "program_name": 100.0,
-   "size": 0.0,
-   "colour": 0.0,
-   "custom": 0.0,
-   "shipping": 0.0,
-   "gtin": 0.0
-  },
-  "samples": {
-   "availability": [
-    "Αποστολή σε 4 - 10 ημέρες",
-    "Σε απόθεμα"
-   ],
-   "discount": [
-    "20",
-    "55"
-   ],
-   "part_number": [
-    "22-0064",
-    "09-1549"
+    "3614852717763",
+    "3613959628224"
    ]
   }
  },
  "24home.gr": {
-  "rows": 19788,
+  "rows": 20838,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
    "part_number": 100.0,
    "model_name": 100.0,
    "product_name": 100.0,
-   "description": 76.0,
+   "description": 75.0,
    "category": 100.0,
    "brand_name": 100.0,
    "site_url": 100.0,
@@ -391,47 +345,47 @@
    "program_id": 100.0,
    "program_name": 100.0,
    "size": 1.1,
-   "colour": 0.8,
+   "colour": 0.7,
    "custom": 100.0,
-   "shipping": 76.0,
+   "shipping": 75.3,
    "gtin": 0.0
   },
   "samples": {
    "colour": [
-    "Λευκό",
-    "o"
+    "Μπλε",
+    "Χρυσό"
    ],
    "custom": [
-    "10εκ., 14εκ.,ΚΟΥΖΙΝΑ&gt;Εργαλεία Κουζίνας ,34",
-    "12εκ., 14εκ., 16εκ.,ΚΟΥΖΙΝΑ&gt;Εργαλεία Κουζίνας &gt;Σουρωτή"
+    ",ΔΙΑΚΟΣΜΗΣΗ&gt;Σαλόνι&gt;Κεριά - Αρωματικά,34",
+    ",ΚΟΥΖΙΝΑ&gt;Σουπλά - Σουβέρ,21"
    ],
    "model_name": [
-    "METALTEX",
-    "VELTIHOME"
+    "Iliadis",
+    "ESPIEL"
    ],
    "size": [
-    "18εκ.",
-    "10εκ."
+    "170x250εκ.",
+    "πηρούνι φαγητού"
    ],
    "shipping": [
     "3,00"
    ],
    "availability": [
-    "Διαθέσιμο από 4 έως 6 ημέρες",
+    "Διαθέσιμο από 7 έως 12 ημέρες",
     "Άμεσα διαθέσιμο"
    ],
    "discount": [
-    "19",
-    "20"
+    "20",
+    "30"
    ],
    "part_number": [
-    "101618",
-    "112510"
+    "il_16026",
+    "il_76074"
    ]
   }
  },
  "Dendron": {
-  "rows": 5732,
+  "rows": 5721,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 100.0,
@@ -455,7 +409,7 @@
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
-   "size": 84.0,
+   "size": 84.1,
    "colour": 100.0,
    "custom": 100.0,
    "shipping": 96.9,
@@ -464,15 +418,15 @@
   "samples": {
    "colour": [
     "Μονόχρωμο",
-    "Κόκκινο"
+    "Πράσινο"
    ],
    "custom": [
-    "0.10kg,4.90,1",
-    "0.10kg,4.90,4"
+    "1.50kg,4.90,4",
+    "2.00kg,4.90,7"
    ],
    "size": [
-    "2.3x20x21.5cm",
-    "7.5x2.5x5cm"
+    "24x24x0cm",
+    "28x28x0cm"
    ],
    "shipping": [
     "4,90",
@@ -486,21 +440,21 @@
     "10"
    ],
    "barcode": [
-    "077802146922",
-    "077802146953"
+    "8015361100148",
+    "8015361160173"
    ],
    "part_number": [
-    "43.04.4506E",
-    "43.04.4509E"
+    "893173",
+    "893175"
    ]
   }
  },
  "Spitishop": {
-  "rows": 48590,
+  "rows": 49744,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
-   "part_number": 94.8,
+   "part_number": 95.0,
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 100.0,
@@ -510,38 +464,38 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 63.0,
+   "extra_images": 63.3,
    "in_stock": 100.0,
    "availability": 0.0,
    "currency": 0.0,
    "price": 100.0,
-   "full_price": 33.6,
-   "discount": 33.6,
+   "full_price": 33.9,
+   "discount": 33.9,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
    "custom": 100.0,
-   "shipping": 85.3,
+   "shipping": 84.7,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
-    "3.00,4.46 kg",
-    "3.00,5.00 kg"
+    "3.00,0.10 kg",
+    "3.00,0.50 kg"
    ],
    "shipping": [
     "3,00",
-    "2,50"
+    "9,00"
    ],
    "discount": [
-    "20.00",
-    "54.94"
+    "40.00",
+    "16.00"
    ],
    "part_number": [
-    "300-20012",
-    "06-21146"
+    "527045650914",
+    "527045650915"
    ]
   }
  },
@@ -578,20 +532,20 @@
   },
   "samples": {
    "custom": [
-    "1.000000 kg",
-    "1.300000 kg"
+    "6.000000 kg",
+    "0.200000 kg"
    ],
    "availability": [
     "Διαθέσιμο από 1 έως 3 ημέρες",
     "Άμεσα διαθέσιμο"
    ],
    "barcode": [
-    "7736635767522",
-    "7735805767522"
+    "6900933501374",
+    "6900901700655"
    ],
    "part_number": [
-    "MG50859",
-    "MG25641-4"
+    "a385d7d1e52d",
+    "6900933501374"
    ]
   }
  }
