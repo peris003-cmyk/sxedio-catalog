@@ -1,16 +1,16 @@
-# Αναφορά ανανέωσης καταλόγου · 2026-12-26 16:31
+# Αναφορά ανανέωσης καταλόγου · 2026-12-27 04:25
 
-Feed: `feed.csv` · 1,314,507 γραμμές · 321″
+Feed: `feed.csv` · 1,314,921 γραμμές · 160″
 
 Στήλες feed (27): `product_id`, `barcode`, `part_number`, `model_name`, `product_name`, `description`, `category`, `brand_name`, `site_url`, `tracking_url`, `thumb_url`, `image_url`, `extra_images`, `in_stock`, `availability`, `currency`, `price`, `full_price`, `discount`, `times_bought`, `program_id`, `program_name`, `size`, `colour`, `custom`, `shipping`, `gtin`
 
 Έμποροι του καταλόγου που **λείπουν ολόκληροι** από το feed: —
 
-Κατάλογος: **14,634 → 14,634** προϊόντα
+Κατάλογος: **14,634 → 14,636** προϊόντα
 
 | Έμπορος | Πριν | Ενημερώθηκαν | Αλλαγή τιμής | Λείπουν | Εκτός αποθέματος | Ελλιπή | Μετά | Πύλη |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VidaXL.gr | 10214 | 10214 | 0 | 0 | 0 | 0 | 10214 | ✓ |
+| VidaXL.gr | 10214 | 10212 | 0 | 2 | 0 | 0 | 10216 | ✓ |
 | designdrops | 2601 | 2601 | 0 | 0 | 0 | 0 | 2601 | ✓ |
 | Katoikein | 723 | 723 | 0 | 0 | 0 | 0 | 723 | ✓ |
 | EasyU | 407 | 407 | 0 | 0 | 0 | 0 | 407 | ✓ |
@@ -60,27 +60,27 @@ Feed: `feed.csv` · 1,314,507 γραμμές · 321″
 
 | Στήλη | Έμπορος | Παραδείγματα |
 | --- | --- | --- |
-| `colour` | designdrops | «SILVER» · «WHITE» |
-| `colour` | esmarket | «Καφέ» · «Χρυσό» |
-| `colour` | La Redoute | «ΜΠΛΕ» · «ΚΑΦΕ» |
-| `colour` | 24home.gr | «Μωβ» · «Γκρι» |
-| `colour` | Dendron | «Μονόχρωμο» · «Μαύρο» |
-| `custom` | VidaXL.gr | «8721288444912,Συνθετικό ρατάν» · «8721288444936,Συνθετικό ρατάν» |
+| `colour` | designdrops | «CREAM» · «LIGHT GREY» |
+| `colour` | esmarket | «Λευκό» · «Μαύρο» |
+| `colour` | La Redoute | «ΜΠΛΕ» · «ΚΟΚΚΙΝΟ» |
+| `colour` | 24home.gr | «Καφέ» · «Μπεζ» |
+| `colour` | Dendron | «Μονόχρωμο» · «Ανθρακί» |
+| `custom` | VidaXL.gr | «8719883865317,Ατσάλι» · «8719883865355,Ατσάλι» |
 | `custom` | designdrops | «new» |
 | `custom` | Katoikein | «0.00kg» · «0.35kg» |
-| `custom` | esmarket | «new,,3.90» · «new,,37.76» |
-| `custom` | La Redoute | «female,3614853663540» · «female,3614853663731» |
-| `custom` | 24home.gr | «,ΛΕΥΚΑ ΕΙΔΗ&gt;Υπνοδωμάτιο&gt;Σεντόνια Μονά - Ημίδιπλα,10» · «,ΛΕΥΚΑ ΕΙΔΗ&gt;Υπνοδωμάτιο&gt;Σεντόνια Διπλά - Υπέρδιπλα,1» |
-| `custom` | Dendron | «0.00kg,4.90,1» · «0.00kg,4.90,20» |
-| `custom` | Spitishop | «3.00,0.25 kg» · «3.00,3.30 kg» |
+| `custom` | esmarket | «new,,3.90» · «new,,6.20» |
+| `custom` | La Redoute | «,3614855242361» · «,3614853689885» |
+| `custom` | 24home.gr | «,ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ&gt;Λαμπάκια,197» · «,ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ&gt;Λαμπάκια,544» |
+| `custom` | Dendron | «0.10kg,4.90,4» · «0.20kg,4.90,9» |
+| `custom` | Spitishop | «3.00,0.11 kg» · «3.00,0.09 kg» |
 | `custom` | MagicStore | «1.000000 kg» · «1.300000 kg» |
-| `model_name` | La Redoute | «La Redoute Collections» · «La Redoute Interieurs» |
-| `model_name` | 24home.gr | «Guy Laroche» · «ISFA» |
-| `size` | VidaXL.gr | «110 x 55 x 71 εκ» · «100 x 100 x 71 εκ» |
-| `size` | designdrops | «16 cm» · «20cm» |
-| `size` | La Redoute | «46, 44, 40, 36, 48, 38, 42, 50» · «40, 42, 38, 44, 36, 46, 34, 48» |
-| `size` | 24home.gr | «XL» · «60cm» |
-| `size` | Dendron | «40x30x0cm» · «40x40x0cm» |
+| `model_name` | La Redoute | «EMMANUEL GALLINA X AM.PM» · «La Redoute Interieurs» |
+| `model_name` | 24home.gr | «Iliadis» · «ESPIEL» |
+| `size` | VidaXL.gr | «400 x 130 εκ» · «400 x 225 εκ» |
+| `size` | designdrops | «Μονό» · «Υπέρδιπλo» |
+| `size` | La Redoute | «One size» · «1 θέση» |
+| `size` | 24home.gr | «60ml» · «220ml» |
+| `size` | Dendron | «70x50x0cm» · «200x100x0cm» |
 
 #### Μεγαλύτερες αλλαγές τιμής
 
@@ -93,50 +93,53 @@ Feed: `feed.csv` · 1,314,507 γραμμές · 321″
 
 | Έμπορος | Άγνωστα | Σε κατηγορίες μας | Πλήρη | Πλήρη + διαστάσεις |
 | --- | --- | --- | --- | --- |
-| VidaXL.gr | 327,960 | 53,812 | 53,812 | 51,787 |
-| La Redoute | 24,678 | 4,876 | 4,876 | 1 |
+| VidaXL.gr | 327,889 | 53,814 | 53,814 | 51,782 |
+| La Redoute | 24,680 | 4,876 | 4,876 | 1 |
 | MagicStore | 7,105 | 1,102 | 1,102 | 88 |
-| designdrops | 172,382 | 798 | 798 | 500 |
-| esmarket | 10,550 | 253 | 33 | 20 |
+| designdrops | 172,383 | 798 | 798 | 500 |
+| esmarket | 10,549 | 252 | 33 | 20 |
 | Katoikein | 21,971 | 118 | 118 | 57 |
 | EasyU | 17,692 | 84 | 84 | 60 |
-| Dendron | 5,684 | 19 | 19 | 12 |
-| 24home.gr | 20,726 | 12 | 12 | 6 |
-| Spitishop | 49,529 | 4 | 4 | 3 |
-| Agiovlasitishome | 17,698 | 4 | 4 | 4 |
+| Dendron | 5,683 | 19 | 19 | 12 |
+| 24home.gr | 20,841 | 12 | 12 | 6 |
+| Spitishop | 49,484 | 4 | 4 | 3 |
+| Agiovlasitishome | 17,688 | 4 | 4 | 4 |
 
-**Νέα στη βάση σε αυτή την ανανέωση: 0** · αβέβαια σε αναμονή απόφασης: 2,845 (`pipeline/new/uncertain.json`)
+**Νέα στη βάση σε αυτή την ανανέωση: 4** · αβέβαια σε αναμονή απόφασης: 2,832 (`pipeline/new/uncertain.json`)
 
+- trapezi-fagitoy-8-theseon: +2
+- xaplostra-lounge-seiras: +1
+- trapezi-fagitoy-6-theseon: +1
 
 #### Γραμμές feed ανά πρόγραμμα (top 15)
 
 | Πρόγραμμα | Γραμμές |
 | --- | --- |
-| VidaXL.gr | 338,300 |
+| VidaXL.gr | 338,221 |
 | designdrops | 174,984 |
-| VNP | 171,973 |
+| VNP | 172,412 |
 | Kotsovolos | 75,584 |
 | Sticky | 70,737 |
 | Notos | 59,319 |
 | Inoxdesign | 59,144 |
-| Spitishop | 49,533 |
+| Spitishop | 49,488 |
 | Anesis Home | 41,570 |
 | Memorybox.gr | 31,068 |
 | Plus4u | 28,919 |
-| La Redoute | 24,914 |
+| La Redoute | 24,916 |
 | Katoikein | 22,697 |
 | HouseArt | 21,654 |
 | Carpetlinen | 21,034 |
 
 #### Περιγραφές
 
-Από το feed: 14,634 · άλλαξαν 0 · νέες 29 · σύνολο 14,753
-Έλεγχοι: 14121 προϊόντα σε 22 κουτιά
+Από το feed: 14,632 · άλλαξαν 0 · νέες 0 · σύνολο 14,753
+Έλεγχοι: 14123 προϊόντα σε 22 κουτιά
 #### Χρώμα και υλικό ανά έμπορο (attributes.py)
 
 | Έμπορος | Προϊόντα | Χρώμα (feed/τίτλος/περιγρ.) | Χρώμα % | Υλικό (feed/τίτλος/περιγρ.) | Υλικό % |
 | --- | --- | --- | --- | --- | --- |
-| VidaXL.gr | 9902 | 0/6612/0 | 66% | 9881/11/3 | 99% |
+| VidaXL.gr | 9904 | 0/6613/0 | 66% | 9745/133/14 | 99% |
 | designdrops | 2506 | 2356/20/0 | 94% | 0/432/1096 | 60% |
 | Katoikein | 715 | 0/394/14 | 57% | 0/446/182 | 87% |
 | EasyU | 385 | 0/361/1 | 94% | 0/378/0 | 98% |
