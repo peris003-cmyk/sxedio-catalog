@@ -1,20 +1,20 @@
-# Αναφορά ανανέωσης καταλόγου · 2026-12-29 17:02
+# Αναφορά ανανέωσης καταλόγου · 2026-12-30 05:03
 
-Feed: `feed.csv` · 1,308,739 γραμμές · 255″
+Feed: `feed.csv` · 1,220,024 γραμμές · 247″
 
 Στήλες feed (27): `product_id`, `barcode`, `part_number`, `model_name`, `product_name`, `description`, `category`, `brand_name`, `site_url`, `tracking_url`, `thumb_url`, `image_url`, `extra_images`, `in_stock`, `availability`, `currency`, `price`, `full_price`, `discount`, `times_bought`, `program_id`, `program_name`, `size`, `colour`, `custom`, `shipping`, `gtin`
 
 Έμποροι του καταλόγου που **λείπουν ολόκληροι** από το feed: —
 
-Κατάλογος: **14,637 → 14,642** προϊόντα
+Κατάλογος: **14,642 → 14,633** προϊόντα
 
 | Έμπορος | Πριν | Ενημερώθηκαν | Αλλαγή τιμής | Λείπουν | Εκτός αποθέματος | Ελλιπή | Μετά | Πύλη |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VidaXL.gr | 10224 | 10224 | 0 | 0 | 0 | 0 | 10224 | ✓ |
-| designdrops | 2601 | 2599 | 10 | 2 | 0 | 0 | 2606 | ✓ |
+| VidaXL.gr | 10224 | 10214 | 0 | 10 | 0 | 0 | 10216 | ✓ |
+| designdrops | 2606 | 2606 | 0 | 0 | 0 | 0 | 2606 | ✓ |
 | Katoikein | 723 | 723 | 2 | 0 | 0 | 0 | 723 | ✓ |
-| EasyU | 406 | 405 | 0 | 1 | 0 | 0 | 406 | ✓ |
-| esmarket | 317 | 317 | 7 | 0 | 0 | 0 | 317 | ✓ |
+| EasyU | 406 | 406 | 0 | 0 | 0 | 0 | 406 | ✓ |
+| esmarket | 317 | 316 | 0 | 0 | 1 | 0 | 316 | ✓ |
 | La Redoute | 234 | 234 | 0 | 0 | 0 | 0 | 234 | ✓ |
 | Agiovlasitishome | 87 | 87 | 0 | 0 | 0 | 0 | 87 | ✓ |
 | 24home.gr | 25 | 25 | 0 | 0 | 0 | 0 | 25 | ✓ |
@@ -40,13 +40,13 @@ Feed: `feed.csv` · 1,308,739 γραμμές · 255″
 | `tracking_url` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 | `thumb_url` | — | — | — | — | — | — | — | — | — | — | — |
 | `image_url` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
-| `extra_images` | — | — | — | — | 36% | — | — | — | 49% | 63% | — |
+| `extra_images` | — | — | — | — | 36% | — | — | — | 49% | 64% | — |
 | `in_stock` | — | — | 100% | 100% | 100% | — | 100% | 100% | 100% | 100% | 100% |
 | `availability` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | — | 100% |
 | `currency` | — | — | — | — | — | — | — | — | — | — | — |
 | `price` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
-| `full_price` | — | 5% | — | 100% | 100% | 100% | 100% | 100% | 100% | 33% | — |
-| `discount` | — | — | — | 13% | 10% | 8% | 78% | 0% | 5% | 33% | — |
+| `full_price` | — | 5% | — | 100% | 100% | 100% | 100% | 100% | 100% | 32% | — |
+| `discount` | — | — | — | 13% | 10% | 8% | 78% | 0% | 5% | 32% | — |
 | `times_bought` | — | — | — | — | — | — | — | — | — | — | — |
 | `program_id` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 | `program_name` | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
@@ -60,47 +60,34 @@ Feed: `feed.csv` · 1,308,739 γραμμές · 255″
 
 | Στήλη | Έμπορος | Παραδείγματα |
 | --- | --- | --- |
-| `colour` | designdrops | «PINK» · «MULTI» |
-| `colour` | esmarket | «Γκρι» · «Μαύρο» |
-| `colour` | La Redoute | «ΜΠΛΕ» · «ΠΡΑΣΙΝΟ» |
-| `colour` | 24home.gr | «Άμμος» · «Μπλε» |
-| `colour` | Dendron | «Κόκκινο» · «Πορτοκαλί» |
-| `custom` | VidaXL.gr | «8721158768728,Επεξεργασμένο ξύλο» · «8721158768735,Επεξεργασμένο ξύλο» |
+| `colour` | designdrops | «BLACK-WHITE» · «RED-WHITE» |
+| `colour` | esmarket | «Καφέ» · «Λευκό» |
+| `colour` | La Redoute | «ΜΠΕΖ» · «ΔΙΑΦΟΡΑ ΧΡΩΜΑΤΑ» |
+| `colour` | 24home.gr | «Λευκό» · «Κόκκινο» |
+| `colour` | Dendron | «Μονόχρωμο» · «Καφέ» |
+| `custom` | VidaXL.gr | «8721012416048,Πολυεστέρας» · «8721012416055,Πολυεστέρας» |
 | `custom` | designdrops | «new» |
-| `custom` | Katoikein | «0.00kg» · «23.10kg» |
+| `custom` | Katoikein | «0.00kg» · «3.00kg» |
 | `custom` | esmarket | «new,,3.90» · «new,,6.20» |
-| `custom` | La Redoute | «,3614854288124» · «,3614855865799» |
-| `custom` | 24home.gr | «,ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ&gt;Δέντρα,20» · «,ΧΡΙΣΤΟΥΓΕΝΝΙΑΤΙΚΑ&gt;Δέντρα,21» |
-| `custom` | Dendron | «0.50kg,4.90,1» · «0.40kg,4.90,3» |
-| `custom` | Spitishop | «3.00,0.20 kg» · «3.00,0.15 kg» |
+| `custom` | La Redoute | «,3614855927220» · «,3614855915531» |
+| `custom` | 24home.gr | «10εκ., 18εκ.,ΚΟΥΖΙΝΑ&gt;Εργαλεία Κουζίνας ,45» · «10εκ., 14εκ.,ΚΟΥΖΙΝΑ&gt;Εργαλεία Κουζίνας ,34» |
+| `custom` | Dendron | «0.50kg,4.90,1» · «5.00kg,10.00,1» |
+| `custom` | Spitishop | «1.50,3.50 kg» · «1.50,2.32 kg» |
 | `custom` | MagicStore | «1.000000 kg» · «1.300000 kg» |
-| `model_name` | La Redoute | «La Redoute Interieurs» · «AM.PM» |
-| `model_name` | 24home.gr | «Iliadis» · «CRYSPO TRIO» |
-| `size` | VidaXL.gr | «60 x 24 x 143 εκ» · «60 x 24 x 176 εκ» |
-| `size` | designdrops | «120X180cm» · «75X150cm» |
-| `size` | La Redoute | «160x200 cm, 140x190 cm, 140x200 cm, 90x190 cm, 80x200 cm, 12» · «160x200 cm, 140x190 cm, 90x190 cm, 80x200 cm, 140x200 cm, 12» |
-| `size` | 24home.gr | «50x90εκ.» · «75x145εκ.» |
-| `size` | Dendron | «200x100x0cm» · «180x0x180cm» |
+| `model_name` | La Redoute | «La Redoute Interieurs» · «ANNE WEYBURN» |
+| `model_name` | 24home.gr | «METALTEX» · «VELTIHOME» |
+| `size` | VidaXL.gr | «400 x 300 εκ» · «450 x 300 εκ» |
+| `size` | designdrops | «135X200cm» · «45X45» |
+| `size` | La Redoute | «One size» · «230x250 cm, 180x230 cm» |
+| `size` | 24home.gr | «14εκ.» · «18εκ.» |
+| `size` | Dendron | «260x240x0cm» · «220x160x0cm» |
 
 #### Μεγαλύτερες αλλαγές τιμής
 
 | Έμπορος | Προϊόν | Πριν | Τώρα |
 | --- | --- | --- | --- |
-| Katoikein | Μεταλλικό Παραλ/μο Τραπέζι Με Πλαίσιο Αλουμινίου 140 x 80 x  | 19.32 | 105.00 |
-| Katoikein | Πτυσσόμενη Πολυθρόνα Αλουμινίου Με Textilene Ύφασμα 57 x 57  | 19.32 | 44.00 |
-| designdrops | Καναπές Sleek HM6366.02 Διθέσιος 133x68x73cm Black | 72.17 | 93.33 |
-| designdrops | Πολυθρόνα Lounge Sleek HM6365.02 62x68x73cm Black | 38.16 | 46.62 |
-| designdrops | Πολυθρόνα Lounge Sleek HM6365.05 62x68x73cm Dark Olive | 38.16 | 46.62 |
-| designdrops | Πολυθρόνα Lounge Sleek HM6365.10 62x68x73cm Grey | 38.16 | 46.62 |
-| designdrops | Πολυθρόνα Lounge Sleek HM6365.01 62x68x73cm White | 38.16 | 46.62 |
-| designdrops | Πολυθρόνα Lounge Sleek HM6365.03 62x68x73cm Cappuccino | 38.16 | 46.62 |
-| designdrops | Πολυθρόνα Πολυπροπυλένιου Sleek HM6370.01 68x63x82,5cm White | 27.63 | 35.99 |
-| designdrops | Πολυθρόνα Πολυπροπυλένιου Sleek HM6370.05 68x63x82,5cm Dark  | 27.63 | 35.99 |
-| designdrops | Πολυθρόνα Πολυπροπυλένιου Sleek HM6370.02 68x63x82,5cm Black | 27.63 | 35.99 |
-| esmarket | Τραπέζι Catering Στρογγυλό ArteLibre TILIA Πτυσσόμενο (Βαλίτ | 96.05 | 89.86 |
-| designdrops | Πολυθρόνα Πολυπροπυλένιου Peggy HM6368.01 60x55x79cm White | 23.79 | 29.04 |
-| esmarket | Τραπέζι Catering Στρογγυλό ArteLibre TILIA Πτυσσόμενο (Βαλίτ | 60.64 | 56.73 |
-| esmarket | Τραπέζι Catering ArteLibre LIME Πτυσσόμενο (Βαλίτσα) Λευκό/Γ | 44.74 | 41.85 |
+| Katoikein | Μεταλλικό Παραλ/μο Τραπέζι Με Πλαίσιο Αλουμινίου 140 x 80 x  | 105.00 | 19.32 |
+| Katoikein | Πτυσσόμενη Πολυθρόνα Αλουμινίου Με Textilene Ύφασμα 57 x 57  | 44.00 | 19.32 |
 
 #### Νέα προϊόντα — μέτρηση (δεν μπαίνουν ακόμα στη μακέτα)
 
@@ -108,56 +95,56 @@ Feed: `feed.csv` · 1,308,739 γραμμές · 255″
 
 | Έμπορος | Άγνωστα | Σε κατηγορίες μας | Πλήρη | Πλήρη + διαστάσεις |
 | --- | --- | --- | --- | --- |
-| VidaXL.gr | 327,483 | 53,795 | 53,795 | 51,760 |
-| La Redoute | 24,656 | 4,876 | 4,876 | 1 |
+| VidaXL.gr | 327,232 | 53,787 | 53,787 | 51,758 |
+| La Redoute | 24,680 | 4,877 | 4,877 | 1 |
 | MagicStore | 7,105 | 1,102 | 1,102 | 88 |
-| designdrops | 172,091 | 803 | 803 | 505 |
-| esmarket | 10,497 | 254 | 32 | 20 |
-| Katoikein | 21,937 | 118 | 118 | 57 |
-| EasyU | 17,647 | 85 | 85 | 61 |
-| Dendron | 5,654 | 19 | 19 | 12 |
-| 24home.gr | 20,797 | 12 | 12 | 6 |
-| Spitishop | 49,269 | 4 | 4 | 3 |
-| Agiovlasitishome | 17,687 | 4 | 4 | 4 |
+| designdrops | 172,084 | 796 | 796 | 498 |
+| Katoikein | 21,947 | 511 | 511 | 422 |
+| esmarket | 10,458 | 254 | 32 | 20 |
+| EasyU | 17,646 | 84 | 84 | 60 |
+| Dendron | 5,649 | 19 | 19 | 12 |
+| 24home.gr | 20,791 | 12 | 12 | 6 |
+| Spitishop | 50,234 | 4 | 4 | 3 |
+| Agiovlasitishome | 17,682 | 4 | 4 | 4 |
 
-**Νέα στη βάση σε αυτή την ανανέωση: 8** · αβέβαια σε αναμονή απόφασης: 2,844 (`pipeline/new/uncertain.json`)
+**Νέα στη βάση σε αυτή την ανανέωση: 2** · αβέβαια σε αναμονή απόφασης: 2,847 (`pipeline/new/uncertain.json`)
 
-- polythrona-chalarosis: +4
-- skampo-mpar: +4
+- trapezi-fagitoy-2-theseon-bistro: +1
+- dithesios-kanapes: +1
 
 #### Γραμμές feed ανά πρόγραμμα (top 15)
 
 | Πρόγραμμα | Γραμμές |
 | --- | --- |
-| VidaXL.gr | 337,828 |
+| VidaXL.gr | 337,557 |
 | designdrops | 174,690 |
-| VNP | 169,726 |
-| Kotsovolos | 75,603 |
+| VNP | 170,180 |
 | Sticky | 70,737 |
 | Inoxdesign | 59,138 |
-| Notos | 58,454 |
-| Spitishop | 49,273 |
+| Spitishop | 50,238 |
+| Kotsovolos | 44,388 |
 | Anesis Home | 41,509 |
 | Memorybox.gr | 30,353 |
 | Plus4u | 28,844 |
-| La Redoute | 24,891 |
-| Katoikein | 22,663 |
+| La Redoute | 24,916 |
+| Katoikein | 22,673 |
 | HouseArt | 21,651 |
-| Carpetlinen | 21,035 |
+| Carpetlinen | 21,014 |
+| 24home.gr | 20,816 |
 
 #### Περιγραφές
 
-Από το feed: 14,634 · άλλαξαν 2 · νέες 1 · σύνολο 14,770
-Έλεγχοι: 14128 προϊόντα σε 22 κουτιά
+Από το feed: 14,632 · άλλαξαν 2 · νέες 8 · σύνολο 14,778
+Έλεγχοι: 14118 προϊόντα σε 22 κουτιά
 #### Χρώμα και υλικό ανά έμπορο (attributes.py)
 
 | Έμπορος | Προϊόντα | Χρώμα (feed/τίτλος/περιγρ.) | Χρώμα % | Υλικό (feed/τίτλος/περιγρ.) | Υλικό % |
 | --- | --- | --- | --- | --- | --- |
-| VidaXL.gr | 9910 | 0/6618/0 | 66% | 9755/132/14 | 99% |
-| designdrops | 2512 | 2355/25/0 | 94% | 0/432/1095 | 60% |
+| VidaXL.gr | 9901 | 0/6616/0 | 66% | 9745/132/14 | 99% |
+| designdrops | 2512 | 2360/20/0 | 94% | 0/432/1095 | 60% |
 | Katoikein | 715 | 0/394/14 | 57% | 0/446/182 | 87% |
 | EasyU | 384 | 0/360/1 | 94% | 0/377/0 | 98% |
-| esmarket | 303 | 296/3/0 | 98% | 297/5/0 | 99% |
+| esmarket | 302 | 295/3/0 | 98% | 296/5/0 | 99% |
 | La Redoute | 174 | 166/0/0 | 95% | 0/122/28 | 86% |
 | Agiovlasitishome | 87 | 0/71/0 | 81% | 0/11/0 | 12% |
 | 24home.gr | 25 | 0/25/0 | 100% | 0/25/0 | 100% |
