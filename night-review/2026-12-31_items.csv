@@ -1,0 +1,2 @@
+id,title,queue reason,proposal,type,pieces,seats,w,d,h,dimension snippet,confidence,note,rule,question group
+EasyU|967733,Καρέκλα Crafted PP πράσινο-αλουμίνιο γκρι,χωρίς διαστάσεις,ACCEPT,Καρέκλα,1,,55.0,50.0,83.0,Διαστάσεις προϊόντος: 50x55x83εκ,medium,"PP chair at €23.50 (above the €20 cheap-plastic line); title says Καρέκλα, text does not mention arms; dims missed because the parser does not know the word «προϊόντος»",,
