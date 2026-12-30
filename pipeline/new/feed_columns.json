@@ -53,7 +53,7 @@
   }
  },
  "designdrops": {
-  "rows": 174690,
+  "rows": 174629,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -72,7 +72,7 @@
    "availability": 100.0,
    "currency": 0.0,
    "price": 100.0,
-   "full_price": 4.5,
+   "full_price": 3.8,
    "discount": 0.0,
    "times_bought": 0.0,
    "program_id": 100.0,
@@ -85,15 +85,15 @@
   },
   "samples": {
    "colour": [
-    "BLACK-WHITE",
-    "RED-WHITE"
+    "GREY",
+    "WHITE"
    ],
    "custom": [
     "new"
    ],
    "size": [
-    "135X200cm",
-    "45X45"
+    "Small",
+    "Large"
    ],
    "availability": [
     "In Stock"
@@ -101,7 +101,7 @@
   }
  },
  "Katoikein": {
-  "rows": 22673,
+  "rows": 22616,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -127,26 +127,26 @@
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
-   "custom": 94.5,
+   "custom": 94.6,
    "shipping": 0.0,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
     "0.00kg",
-    "3.00kg"
+    "7.00kg"
    ],
    "availability": [
     "Παράδοση σε 4 - 10 ημέρες"
    ],
    "part_number": [
-    "5206480622557",
-    "5206480622731"
+    "220801104021",
+    "220801104022"
    ]
   }
  },
  "EasyU": {
-  "rows": 18052,
+  "rows": 17712,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -154,7 +154,7 @@
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 99.7,
-   "category": 91.2,
+   "category": 91.4,
    "brand_name": 99.8,
    "site_url": 100.0,
    "tracking_url": 100.0,
@@ -166,7 +166,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 13.4,
+   "discount": 13.3,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -179,20 +179,20 @@
   "samples": {
    "availability": [
     "2-3 Εργάσιμες",
-    "2-3 εργάσιμες"
+    "4-10 ημέρες"
    ],
    "discount": [
-    "2.94",
-    "3.02"
+    "19.99",
+    "2.99"
    ],
    "part_number": [
-    "05216",
-    "09819"
+    "913725",
+    "913726"
    ]
   }
  },
  "esmarket": {
-  "rows": 10775,
+  "rows": 10741,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 99.9,
@@ -206,7 +206,7 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 36.0,
+   "extra_images": 36.1,
    "in_stock": 100.0,
    "availability": 100.0,
    "currency": 0.0,
@@ -217,15 +217,15 @@
    "program_id": 100.0,
    "program_name": 100.0,
    "size": 0.0,
-   "colour": 28.8,
+   "colour": 28.7,
    "custom": 100.0,
    "shipping": 99.9,
    "gtin": 0.0
   },
   "samples": {
    "colour": [
-    "Καφέ",
-    "Λευκό"
+    "Μπλε",
+    "Πράσινο"
    ],
    "custom": [
     "new,,3.90",
@@ -236,25 +236,25 @@
     "6,20"
    ],
    "availability": [
-    "Παράδοση σε 1-3 ημέρες",
-    "Άμεσα Διαθέσιμο"
+    "Άμεσα Διαθέσιμο",
+    "Παράδοση σε 1-3 ημέρες"
    ],
    "discount": [
-    "38",
-    "44"
+    "14",
+    "15"
    ],
    "barcode": [
-    "4007219024229",
-    "4007219030008"
+    "8004360030822",
+    "8004360020656"
    ],
    "part_number": [
-    "3563023",
-    "3565541"
+    "00.30100",
+    "00.30101"
    ]
   }
  },
  "La Redoute": {
-  "rows": 24916,
+  "rows": 24906,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -286,41 +286,41 @@
   },
   "samples": {
    "colour": [
-    "ΜΠΕΖ",
-    "ΔΙΑΦΟΡΑ ΧΡΩΜΑΤΑ"
+    "ΠΡΑΣΙΝΟ",
+    "ΜΠΕΖ"
    ],
    "custom": [
-    ",3614855927220",
-    ",3614855915531"
+    ",3614856782934",
+    ",3614856782965"
    ],
    "model_name": [
     "La Redoute Interieurs",
-    "ANNE WEYBURN"
+    "EMMANUEL GALLINA X AM.PM"
    ],
    "size": [
-    "One size",
-    "230x250 cm, 180x230 cm"
+    "3P ang D",
+    "3P ang G"
    ],
    "availability": [
-    "Διαθέσιμο από 7 έως 12 ημέρες",
-    "Παράδοση έως 30 ημέρες"
+    "Παράδοση έως 30 ημέρες",
+    "Διαθέσιμο από 7 έως 12 ημέρες"
    ],
    "discount": [
     "35,00",
-    "49,99"
+    "50,00"
    ],
    "gtin": [
-    "3614855927220",
-    "3614855915531"
+    "3614856782934",
+    "3614856782965"
    ],
    "part_number": [
-    "3614855927220",
-    "3614855915531"
+    "3614856782934",
+    "3614856782965"
    ]
   }
  },
  "Agiovlasitishome": {
-  "rows": 17769,
+  "rows": 17765,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -352,28 +352,28 @@
   },
   "samples": {
    "availability": [
-    "Αποστολή σε 4 - 10 ημέρες",
-    "Αποστολή σε 3 - 7 ημέρες"
+    "Αποστολή σε 3 - 7 ημέρες",
+    "Σε απόθεμα"
    ],
    "discount": [
-    "30",
-    "20"
+    "20",
+    "62"
    ],
    "part_number": [
-    "358-0-368-39772-010",
-    "359-0-252-22373-261"
+    "HERONIA-11-0161",
+    "HERONIA-07-0036"
    ]
   }
  },
  "24home.gr": {
-  "rows": 20816,
+  "rows": 18203,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
    "part_number": 100.0,
    "model_name": 100.0,
    "product_name": 100.0,
-   "description": 74.9,
+   "description": 72.0,
    "category": 100.0,
    "brand_name": 100.0,
    "site_url": 100.0,
@@ -390,48 +390,48 @@
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
-   "size": 1.1,
-   "colour": 0.7,
+   "size": 1.2,
+   "colour": 0.8,
    "custom": 100.0,
-   "shipping": 75.1,
+   "shipping": 77.3,
    "gtin": 0.0
   },
   "samples": {
    "colour": [
-    "Λευκό",
-    "Κόκκινο"
+    "Άμμος",
+    "Μαύρο"
    ],
    "custom": [
-    "10εκ., 18εκ.,ΚΟΥΖΙΝΑ&gt;Εργαλεία Κουζίνας ,45",
-    "10εκ., 14εκ.,ΚΟΥΖΙΝΑ&gt;Εργαλεία Κουζίνας ,34"
+    ",ΕΙΔΗ ΟΙΚ. ΧΡΗΣΗΣ&gt;ΣΧΟΛΙΚΑ&gt;Γραφική Ύλη - Αναλώσιμα,58",
+    ",ΕΙΔΗ ΟΙΚ. ΧΡΗΣΗΣ&gt;ΣΧΟΛΙΚΑ&gt;Γραφική Ύλη - Αναλώσιμα,55"
    ],
    "model_name": [
-    "METALTEX",
-    "VELTIHOME"
+    "CARIOCA",
+    "J&amp;M HOME"
    ],
    "size": [
-    "14εκ.",
-    "18εκ."
+    "40x60εκ.",
+    "50x90εκ."
    ],
    "shipping": [
     "3,00"
    ],
    "availability": [
-    "Διαθέσιμο από 4 έως 6 ημέρες",
+    "Διαθέσιμο από 7 έως 12 ημέρες",
     "Άμεσα διαθέσιμο"
    ],
    "discount": [
-    "19",
-    "20"
+    "20",
+    "18"
    ],
    "part_number": [
-    "101614",
-    "101618"
+    "50-2197",
+    "60-728"
    ]
   }
  },
  "Dendron": {
-  "rows": 5662,
+  "rows": 5665,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 100.0,
@@ -445,7 +445,7 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 49.4,
+   "extra_images": 49.5,
    "in_stock": 100.0,
    "availability": 100.0,
    "currency": 0.0,
@@ -455,7 +455,7 @@
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
-   "size": 84.1,
+   "size": 84.2,
    "colour": 100.0,
    "custom": 100.0,
    "shipping": 96.9,
@@ -464,15 +464,15 @@
   "samples": {
    "colour": [
     "Μονόχρωμο",
-    "Καφέ"
+    "Χρυσό"
    ],
    "custom": [
-    "0.50kg,4.90,1",
-    "5.00kg,10.00,1"
+    "0.10kg,4.90,3",
+    "0.10kg,4.90,4"
    ],
    "size": [
-    "260x240x0cm",
-    "220x160x0cm"
+    "2x9.5x9cm",
+    "2.3x20x21.5cm"
    ],
    "shipping": [
     "4,90",
@@ -482,21 +482,21 @@
     "Άμεσα διαθέσιμο - Παράδοση σε 1 - 3 ημέρες"
    ],
    "discount": [
-    "10",
-    "12"
+    "20",
+    "10"
    ],
    "barcode": [
-    "5206482081116",
-    "5206482079809"
+    "4049775532121",
+    "077802116246"
    ],
    "part_number": [
-    "30297",
-    "32326"
+    "43.07.321Β",
+    "43.08.1555E"
    ]
   }
  },
  "Spitishop": {
-  "rows": 50238,
+  "rows": 50183,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -528,20 +528,20 @@
   },
   "samples": {
    "custom": [
-    "1.50,3.50 kg",
-    "1.50,2.32 kg"
+    "2.50,7.00 kg",
+    "2.50,7.19 kg"
    ],
    "shipping": [
-    "1,50",
-    "2,50"
+    "2,50",
+    "1,50"
    ],
    "discount": [
     "34.94",
-    "20.00"
+    "54.94"
    ],
    "part_number": [
-    "FANOKBL10G",
-    "06-30162"
+    "77-50628",
+    "77-50627"
    ]
   }
  },

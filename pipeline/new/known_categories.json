@@ -22,20 +22,20 @@
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Κούνιες κήπου-": 2,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Ξαπλώστρες-": 7,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Παγκάκια κήπου-": 8,
-"Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Πολυθρόνες κήπου-": 78,
+"Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Πολυθρόνες κήπου-": 77,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Πουφ παραλίας κήπου-": 2,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Σαλόνια κήπου-": 3,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Σετ τραπεζαρίας κήπου-": 136,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Σκαμπό κήπου-": 5,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Σκαμπό μπαρ κήπου-": 5,
-"Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Τραπέζια κήπου-": 86,
+"Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Τραπέζια κήπου-": 85,
 "Έπιπλα- Έπιπλα Εξωτερικού Χώρου- Τραπεζάκια σαλονιού κήπου-": 11
 },
 "Katoikein": {
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Καθίσματα &gt; Καρέκλες": 95,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Καθίσματα &gt; Καρέκλες Ξύλινες": 43,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Καθίσματα &gt; Καρέκλες Φερ Φορζέ": 9,
-"ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Καθίσματα &gt; Πολυθρόνες": 123,
+"ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Καθίσματα &gt; Πολυθρόνες": 124,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Καναπέδες": 19,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Κούνιες": 6,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Ξαπλώστρες": 45,
@@ -46,13 +46,11 @@
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπέζια Κήπου &gt; Pollywood": 16,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπέζια Κήπου &gt; Rattan": 24,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπέζια Κήπου &gt; Αλουμινίου": 31,
-"ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπέζια Κήπου &gt; Μεταλλικά": 172,
+"ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπέζια Κήπου &gt; Μεταλλικά": 173,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπέζια Κήπου &gt; Ξύλινα": 46,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπέζια Κήπου &gt; Πλαστικά": 29,
 "ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Έπιπλα Κήπου &gt; Τραπεζαρίες": 19,
-"ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Είδη Κήπου - Βεράντας &gt; Ντουλάπες": 21,
-"ΛΕΥΚΑ ΕΙΔΗ &gt; ΥΠΝΟΔΩΜΑΤΙΟ &gt; Σεντόνια &gt; Σεντόνια Μεμονωμένα Υπέρδιπλα": 1,
-"ΛΕΥΚΑ ΕΙΔΗ &gt; ΥΠΝΟΔΩΜΑΤΙΟ &gt; Σεντόνια &gt; Σεντόνια μεμονωμένα με Λάστιχο &gt; Υπέρδιπλα": 1
+"ΕΠΙΠΛΑ &gt; ΕΠΙΠΛΑ ΚΗΠΟΥ - ΒΕΡΑΝΤΑΣ &gt; Είδη Κήπου - Βεράντας &gt; Ντουλάπες": 21
 },
 "La Redoute": {
 "La Redoute for Business &gt; Έπιπλα &gt; Έπιπλα κήπου &gt; Σετ καθιστικού": 1,
@@ -81,12 +79,12 @@
 "Furniture &gt; Cabinets &amp; Storage &gt; Kitchen Cabinets": 1,
 "Furniture &gt; Cabinets &amp; Storage &gt; Storage Cabinets &amp; Lockers": 18,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Beds": 76,
-"Furniture &gt; Outdoor Furniture &gt; Outdoor Furniture Sets": 3303,
+"Furniture &gt; Outdoor Furniture &gt; Outdoor Furniture Sets": 3304,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Ottomans": 4,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Seating &gt; Outdoor Benches": 806,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Seating &gt; Outdoor Chairs": 3070,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Seating &gt; Outdoor Sectional Sofa Units": 43,
-"Furniture &gt; Outdoor Furniture &gt; Outdoor Seating &gt; Outdoor Sofas": 583,
+"Furniture &gt; Outdoor Furniture &gt; Outdoor Seating &gt; Outdoor Sofas": 584,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Seating &gt; Sunloungers": 837,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Storage Boxes": 227,
 "Furniture &gt; Outdoor Furniture &gt; Outdoor Tables": 1096,
@@ -99,7 +97,7 @@
 "designdrops": {
 "Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Εξωτερικού Χώρου": 852,
 "Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Εξωτερικού Χώρου &gt; Καναπέδες Εξωτερικού Χώρου": 12,
-"Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Εξωτερικού Χώρου &gt; Καρέκλες-Πολυθρόνες Εξωτερικού Χώρου": 1119,
+"Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Εξωτερικού Χώρου &gt; Καρέκλες-Πολυθρόνες Εξωτερικού Χώρου": 1118,
 "Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Εξωτερικού Χώρου &gt; Σετ Σαλόνια Κήπου - Βεράντας": 4,
 "Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Εξωτερικού Χώρου &gt; Σετ Τραπεζαρίας Εξωτερικού Χώρου": 170,
 "Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Εξωτερικού Χώρου &gt; Σκαμπό Μπαρ Εξωτερικού Χώρου": 16,
@@ -107,10 +105,10 @@
 "Έπιπλα Σαλονιού, Κουζίνας &amp; Κήπου &gt; Έπιπλα Σαλονιού &gt; Πουφ Σαλονιού": 159
 },
 "esmarket": {
-"Έπιπλα&gt;Furnishings&gt;Έπιπλα Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Furniture&gt;Καρέκλες Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Chairs": 85,
+"Έπιπλα&gt;Furnishings&gt;Έπιπλα Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Furniture&gt;Καρέκλες Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Chairs": 84,
 "Έπιπλα&gt;Furnishings&gt;Έπιπλα Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Furniture&gt;Κούνιες &amp; Αιώρες&gt;Cribs &amp; Hammocks": 2,
 "Έπιπλα&gt;Furnishings&gt;Έπιπλα Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Furniture&gt;Ντουλάπες Εξωτερικού Χώρου&gt;Outdoor Wardrobes": 12,
-"Έπιπλα&gt;Furnishings&gt;Έπιπλα Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Furniture&gt;Σαλόνια Κήπου &amp; Σετ Βεράντας &gt;Garden &amp; Terrace Furniture Set": 150,
+"Έπιπλα&gt;Furnishings&gt;Έπιπλα Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Furniture&gt;Σαλόνια Κήπου &amp; Σετ Βεράντας &gt;Garden &amp; Terrace Furniture Set": 136,
 "Έπιπλα&gt;Furnishings&gt;Έπιπλα Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Furniture&gt;Τραπέζια Κήπου &amp; Βεράντας&gt;Garden &amp; Terrace Tables": 68
 }
 }
