@@ -53,14 +53,14 @@
   }
  },
  "designdrops": {
-  "rows": 174629,
+  "rows": 174691,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
    "part_number": 0.0,
    "model_name": 0.0,
    "product_name": 100.0,
-   "description": 93.1,
+   "description": 92.9,
    "category": 100.0,
    "brand_name": 97.4,
    "site_url": 100.0,
@@ -72,7 +72,7 @@
    "availability": 100.0,
    "currency": 0.0,
    "price": 100.0,
-   "full_price": 3.8,
+   "full_price": 3.9,
    "discount": 0.0,
    "times_bought": 0.0,
    "program_id": 100.0,
@@ -85,15 +85,15 @@
   },
   "samples": {
    "colour": [
-    "GREY",
+    "PINK",
     "WHITE"
    ],
    "custom": [
     "new"
    ],
    "size": [
-    "Small",
-    "Large"
+    "Κούνιας",
+    "Λίκνου"
    ],
    "availability": [
     "In Stock"
@@ -101,7 +101,7 @@
   }
  },
  "Katoikein": {
-  "rows": 22613,
+  "rows": 22641,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -109,7 +109,7 @@
    "model_name": 0.0,
    "product_name": 100.0,
    "description": 99.9,
-   "category": 93.9,
+   "category": 93.8,
    "brand_name": 100.0,
    "site_url": 100.0,
    "tracking_url": 100.0,
@@ -127,26 +127,26 @@
    "program_name": 100.0,
    "size": 0.0,
    "colour": 0.0,
-   "custom": 94.6,
+   "custom": 94.5,
    "shipping": 0.0,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
-    "30.00kg",
-    "0.00kg"
+    "0.00kg",
+    "0.35kg"
    ],
    "availability": [
     "Παράδοση σε 4 - 10 ημέρες"
    ],
    "part_number": [
-    "40.0157",
-    "5206480645266"
+    "669357",
+    "669395"
    ]
   }
  },
  "EasyU": {
-  "rows": 17712,
+  "rows": 17758,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -166,7 +166,7 @@
    "currency": 0.0,
    "price": 100.0,
    "full_price": 100.0,
-   "discount": 13.3,
+   "discount": 13.1,
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
@@ -178,21 +178,21 @@
   },
   "samples": {
    "availability": [
-    "4-10 ημέρες",
-    "2-3 Εργάσιμες"
+    "2-3 Εργάσιμες",
+    "2-3 εργάσιμες"
    ],
    "discount": [
-    "1.99",
-    "2.01"
+    "6",
+    "2.02"
    ],
    "part_number": [
-    "066-000009",
-    "066-000008"
+    "CEC-01533",
+    "SN-FLSY23-03"
    ]
   }
  },
  "esmarket": {
-  "rows": 10732,
+  "rows": 10649,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 99.9,
@@ -206,7 +206,7 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 36.3,
+   "extra_images": 36.4,
    "in_stock": 100.0,
    "availability": 100.0,
    "currency": 0.0,
@@ -229,32 +229,32 @@
    ],
    "custom": [
     "new,,3.90",
-    "new,,6.20"
+    "new,,10.45"
    ],
    "shipping": [
     "3,90",
-    "6,20"
+    "10,45"
    ],
    "availability": [
-    "Παράδοση σε 1-3 ημέρες",
-    "Άμεσα Διαθέσιμο"
+    "Άμεσα Διαθέσιμο",
+    "Παράδοση σε 1-3 ημέρες"
    ],
    "discount": [
     "14",
-    "41"
+    "15"
    ],
    "barcode": [
-    "60016638",
-    "7702018621996"
+    "5203117853261",
+    "5203117853322"
    ],
    "part_number": [
-    "40-24-0131",
-    "40-25-0131"
+    "85326",
+    "85332"
    ]
   }
  },
  "La Redoute": {
-  "rows": 24922,
+  "rows": 24913,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -287,19 +287,19 @@
   "samples": {
    "colour": [
     "ΜΠΕΖ",
-    "ΛΕΥΚΟ"
+    "ΚΑΦΕ"
    ],
    "custom": [
-    ",3614853923217",
-    ",3614853935425"
+    ",3614855630328",
+    ",3614855468914"
    ],
    "model_name": [
     "La Redoute Interieurs",
-    "La Redoute Collections"
+    "AM.PM"
    ],
    "size": [
-    "One size",
-    "230x250 cm, 180x230 cm"
+    "80x200 cm, 90x190 cm, 90x200 cm, 80x190 cm, 160x200 cm, 180x",
+    "160x200 cm, 90x190 cm, 120x190 cm, 80x190 cm, 80x200 cm, 180"
    ],
    "availability": [
     "Διαθέσιμο από 7 έως 12 ημέρες",
@@ -307,20 +307,20 @@
    ],
    "discount": [
     "49,99",
-    "49,97"
+    "30,00"
    ],
    "gtin": [
-    "3614853923217",
-    "3614853935425"
+    "3614855630328",
+    "3614855468914"
    ],
    "part_number": [
-    "3614853923217",
-    "3614853935425"
+    "3614855630328",
+    "3614855468914"
    ]
   }
  },
  "Agiovlasitishome": {
-  "rows": 17755,
+  "rows": 17738,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -352,28 +352,28 @@
   },
   "samples": {
    "availability": [
-    "Σε απόθεμα",
-    "Αποστολή σε 4 - 10 ημέρες"
+    "Αποστολή σε 4 - 10 ημέρες",
+    "Σε απόθεμα"
    ],
    "discount": [
     "20",
-    "48"
+    "40"
    ],
    "part_number": [
-    "362500210",
-    "361770430"
+    "70016-001",
+    "70016-002"
    ]
   }
  },
  "24home.gr": {
-  "rows": 18204,
+  "rows": 20599,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
    "part_number": 100.0,
    "model_name": 100.0,
    "product_name": 100.0,
-   "description": 72.1,
+   "description": 73.7,
    "category": 100.0,
    "brand_name": 100.0,
    "site_url": 100.0,
@@ -390,28 +390,28 @@
    "times_bought": 0.0,
    "program_id": 100.0,
    "program_name": 100.0,
-   "size": 1.2,
-   "colour": 0.8,
+   "size": 1.1,
+   "colour": 0.7,
    "custom": 100.0,
-   "shipping": 77.3,
+   "shipping": 76.2,
    "gtin": 0.0
   },
   "samples": {
    "colour": [
-    "Ροζ",
-    "Πορτοκαλί"
+    "Μπεζ",
+    "Πετρόλ"
    ],
    "custom": [
-    ",ΛΕΥΚΑ ΕΙΔΗ&gt;Υπνοδωμάτιο&gt;Σεντόνια Διπλά - Υπέρδιπλα,10",
-    ",ΛΕΥΚΑ ΕΙΔΗ&gt;Υπνοδωμάτιο&gt;Παπλώματα Μονά - Ημίδιπλα,10"
+    ",ΛΕΥΚΑ ΕΙΔΗ&gt;Υπνοδωμάτιο&gt;Κουβερλί Μονά - Ημίδιπλα,50",
+    ",ΚΟΥΖΙΝΑ&gt;Κούπες - Φλυτζάνια&gt;Κούπες,149"
    ],
    "model_name": [
-    "Guy Laroche",
-    "Saint Clair"
+    "Le Blanc",
+    "CRYSPO TRIO"
    ],
    "size": [
-    "XL",
-    "60cm"
+    "Extra large",
+    "Χωρίς Λάστιχο"
    ],
    "shipping": [
     "3,00"
@@ -422,16 +422,16 @@
    ],
    "discount": [
     "20",
-    "19"
+    "18"
    ],
    "part_number": [
-    "5206480637209",
-    "5206480636066"
+    "7010389-19",
+    "7010389-20"
    ]
   }
  },
  "Dendron": {
-  "rows": 5662,
+  "rows": 5658,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 100.0,
@@ -464,15 +464,15 @@
   "samples": {
    "colour": [
     "Μονόχρωμο",
-    "Πράσινο"
+    "Ρόζ"
    ],
    "custom": [
-    "1.20kg,4.90,4",
-    "0.40kg,4.90,3"
+    "0.73kg,4.90,7",
+    "0.30kg,4.90,5"
    ],
    "size": [
-    "41x30x7cm",
-    "42.5x25.5x5cm"
+    "14x20x15cm",
+    "16x16x6cm"
    ],
    "shipping": [
     "4,90",
@@ -482,21 +482,21 @@
     "Άμεσα διαθέσιμο - Παράδοση σε 1 - 3 ημέρες"
    ],
    "discount": [
-    "20",
-    "10"
+    "10",
+    "20"
    ],
    "barcode": [
-    "8720725401136",
-    "8720725099623"
+    "8720725452831",
+    "8720725443075-011"
    ],
    "part_number": [
-    "863913",
-    "829703"
+    "877785",
+    "877794"
    ]
   }
  },
  "Spitishop": {
-  "rows": 50120,
+  "rows": 50520,
   "fill_pct": {
    "product_id": 100.0,
    "barcode": 0.0,
@@ -510,7 +510,7 @@
    "tracking_url": 100.0,
    "thumb_url": 0.0,
    "image_url": 100.0,
-   "extra_images": 63.6,
+   "extra_images": 63.8,
    "in_stock": 100.0,
    "availability": 0.0,
    "currency": 0.0,
@@ -523,25 +523,25 @@
    "size": 0.0,
    "colour": 0.0,
    "custom": 100.0,
-   "shipping": 84.5,
+   "shipping": 84.2,
    "gtin": 0.0
   },
   "samples": {
    "custom": [
-    "0.00,8.00 kg",
-    "0.00,5.00 kg"
+    "3.00,1.20 kg",
+    "3.00,1.00 kg"
    ],
    "shipping": [
     "3,00",
-    "9,00"
+    "4,00"
    ],
    "discount": [
-    "20.00",
-    "30.00"
+    "10.00",
+    "20.00"
    ],
    "part_number": [
-    "ΤΑΠΗΣ ACABA 520 5 DK GREY",
-    "ΤΑΠΗΣ ACABA 520 7 MINT"
+    "24260",
+    "20.004914"
    ]
   }
  },
